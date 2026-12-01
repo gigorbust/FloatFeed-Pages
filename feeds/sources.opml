@@ -2,7 +2,7 @@
 <opml version="2.0">
   <head>
     <title>FloatFeed Sources</title>
-    <dateCreated>Tue, 01 Dec 2026 12:39:11 GMT</dateCreated>
+    <dateCreated>Tue, 01 Dec 2026 18:35:00 GMT</dateCreated>
   </head>
   <body>
     <outline text="feed | recovered_from_paid_only_surface | DIY / Open Source / Onewheel Alternatives AI Feed" title="feed | recovered_from_paid_only_surface | DIY / Open Source / Onewheel Alternatives AI Feed">
@@ -248,7 +248,7 @@
       <outline text="bwees.io" title="bwees.io" type="rss" xmlUrl="https://bwees.io/index.xml" htmlUrl="https://bwees.io/" />
     </outline>
     <outline text="website_discovery | blocked_or_unreachable | feed | recovered_from_paid_only_surface | DIY / Open Source / Onewheel Alternatives AI Feed" title="website_discovery | blocked_or_unreachable | feed | recovered_from_paid_only_surface | DIY / Open Source / Onewheel Alternatives AI Feed">
-      <outline text="CNET (cnet.com)" title="CNET (cnet.com)" type="rss" xmlUrl="https://www.cnet.com/rss/all/" htmlUrl="https://www.cnet.com/" />
+      <outline text="CNET (Site feed)" title="CNET (Site feed)" type="rss" xmlUrl="https://www.cnet.com/feed/" htmlUrl="https://www.cnet.com/" />
     </outline>
     <outline text="feed | ok_nonempty | website_discovery | enabled | public.event_sources" title="feed | ok_nonempty | website_discovery | enabled | public.event_sources">
       <outline text="East Ride DE" title="East Ride DE" type="rss" xmlUrl="https://eastride.de/feed/" htmlUrl="https://eastride.de/" />
