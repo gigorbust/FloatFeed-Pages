@@ -2,7 +2,7 @@
 <opml version="2.0">
   <head>
     <title>FloatFeed Sources</title>
-    <dateCreated>Thu, 03 Dec 2026 00:58:47 GMT</dateCreated>
+    <dateCreated>Thu, 03 Dec 2026 06:46:30 GMT</dateCreated>
   </head>
   <body>
     <outline text="feed | recovered_from_paid_only_surface | DIY / Open Source / Onewheel Alternatives AI Feed" title="feed | recovered_from_paid_only_surface | DIY / Open Source / Onewheel Alternatives AI Feed">
@@ -177,13 +177,14 @@
       <outline text="law.com (law.com)" title="law.com (law.com)" type="rss" xmlUrl="http://www.law.com/rss/rss_newswire.xml" htmlUrl="https://feeds.feedblitz.com/www.law.com/" />
       <outline text="Snow Industry News RSS" title="Snow Industry News RSS" type="rss" xmlUrl="https://www.snowsportsnews.com/rss" htmlUrl="https://www.snowsportsnews.com/industry-news/" />
       <outline text="Bit Rebels" title="Bit Rebels" type="rss" xmlUrl="https://bitrebels.com/feed/" htmlUrl="https://bitrebels.com/" />
-      <outline text="cs.RO updates on arXiv.org" title="cs.RO updates on arXiv.org" type="rss" xmlUrl="https://export.arxiv.org/rss/cs.RO" htmlUrl="https://export.arxiv.org/rss/cs.RO" />
+      <outline text="cs.RO updates on arXiv.org (arxiv.org)" title="cs.RO updates on arXiv.org (arxiv.org)" type="rss" xmlUrl="http://arxiv.org/rss/cs.RO" htmlUrl="http://arxiv.org/rss/cs.RO" />
       <outline text="Electrek" title="Electrek" type="rss" xmlUrl="https://electrek.co/feed/" htmlUrl="https://electrek.co/" />
       <outline text="Frontiers in Neurorobotics | New and Recent Articles (journal.frontiersin.org)" title="Frontiers in Neurorobotics | New and Recent Articles (journal.frontiersin.org)" type="rss" xmlUrl="http://journal.frontiersin.org/journal/neurorobotics/rss" htmlUrl="https://www.frontiersin.org/journals/neurorobotics" />
       <outline text="Law360: Technology" title="Law360: Technology" type="rss" xmlUrl="https://www.law360.com/technology/rss" htmlUrl="https://www.law360.com/technology?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=section" />
       <outline text="MobileSyrup" title="MobileSyrup" type="rss" xmlUrl="https://mobilesyrup.com/feed/" htmlUrl="https://mobilesyrup.com/" />
       <outline text="PCMag Australia" title="PCMag Australia" type="rss" xmlUrl="https://au.pcmag.com/feed.xml" htmlUrl="https://au.pcmag.com/" />
       <outline text="RetailWire* (retailwire.com)" title="RetailWire* (retailwire.com)" type="rss" xmlUrl="http://www.retailwire.com/rss/091.xml" htmlUrl="https://retailwire.com/" />
+      <outline text="TREND HUNTER - The Latest Trends (trendhunter.com)" title="TREND HUNTER - The Latest Trends (trendhunter.com)" type="rss" xmlUrl="https://www.trendhunter.com/rss" htmlUrl="https://www.trendhunter.com/" />
       <outline text="You searched for onewheel - SUPrents (suprents.com)" title="You searched for onewheel - SUPrents (suprents.com)" type="rss" xmlUrl="https://suprents.com/search/onewheel/feed/rss2" htmlUrl="https://suprents.com/" />
       <outline text="ESK8UNITY" title="ESK8UNITY" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCflmMx9Gg_XBSC0icnulp2w" htmlUrl="https://www.youtube.com/channel/UCflmMx9Gg_XBSC0icnulp2w" />
     </outline>
@@ -249,6 +250,9 @@
     <outline text="website_discovery | blocked_or_unreachable | feed | recovered_from_paid_only_surface | DIY / Open Source / Onewheel Alternatives AI Feed" title="website_discovery | blocked_or_unreachable | feed | recovered_from_paid_only_surface | DIY / Open Source / Onewheel Alternatives AI Feed">
       <outline text="CNET (cnet.com)" title="CNET (cnet.com)" type="rss" xmlUrl="https://www.cnet.com/rss/all/" htmlUrl="https://www.cnet.com/" />
     </outline>
+    <outline text="feed | ok_nonempty | feed | recovered_from_paid_only_surface | Onewheel AI Feed" title="feed | ok_nonempty | feed | recovered_from_paid_only_surface | Onewheel AI Feed">
+      <outline text="cs.RO updates on arXiv.org (export.arxiv.org)" title="cs.RO updates on arXiv.org (export.arxiv.org)" type="rss" xmlUrl="https://export.arxiv.org/rss/cs.RO" htmlUrl="https://export.arxiv.org/rss/cs.RO" />
+    </outline>
     <outline text="feed | ok_nonempty | website_discovery | enabled | public.event_sources" title="feed | ok_nonempty | website_discovery | enabled | public.event_sources">
       <outline text="East Ride DE" title="East Ride DE" type="rss" xmlUrl="https://eastride.de/feed/" htmlUrl="https://eastride.de/" />
       <outline text="Wheel Life Rally" title="Wheel Life Rally" type="rss" xmlUrl="https://wheelliferally.com/feed/" htmlUrl="https://wheelliferally.com/" />
@@ -288,7 +292,7 @@
     </outline>
     <outline text="website_discovery | blocked_or_unreachable | feed | recovered_from_paid_only_surface | Onewheel AI Feed" title="website_discovery | blocked_or_unreachable | feed | recovered_from_paid_only_surface | Onewheel AI Feed">
       <outline text="Published Content Feed | Manufacturing.net" title="Published Content Feed | Manufacturing.net" type="rss" xmlUrl="https://www.manufacturing.net/feed/" htmlUrl="https://manufacturing.net/" />
-      <outline text="TREND HUNTER - The Latest Trends" title="TREND HUNTER - The Latest Trends" type="rss" xmlUrl="http://www.trendhunter.com/feed/" htmlUrl="https://www.trendhunter.com/" />
+      <outline text="TREND HUNTER - The Latest Trends (Site feed)" title="TREND HUNTER - The Latest Trends (Site feed)" type="rss" xmlUrl="http://www.trendhunter.com/feed/" htmlUrl="https://www.trendhunter.com/" />
     </outline>
     <outline text="feed | ok_nonempty | feed | recovered_from_paid_only_surface | Onewheel AI Feed | Onewheel AI Feed" title="feed | ok_nonempty | feed | recovered_from_paid_only_surface | Onewheel AI Feed | Onewheel AI Feed">
       <outline text="SGB Media Online" title="SGB Media Online" type="rss" xmlUrl="https://sgbonline.com/feed/" htmlUrl="https://sgbonline.com/" />
