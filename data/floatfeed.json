@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-03T12:40:54.127Z",
+  "generatedAt": "2026-12-03T18:34:41.102Z",
   "siteUrl": "https://gigorbust.github.io/FloatFeed-Pages/",
   "stats": {
     "currentArticles": 342,
-    "archiveArticles": 1326
+    "archiveArticles": 1328
   },
   "decks": [
     {
@@ -14,7 +14,7 @@
       "description": "Current Onewheel-community stories across every publishing topic.",
       "sourceCount": 131,
       "feedSourceCount": 129,
-      "articleCount": 1668,
+      "articleCount": 1670,
       "rssUrl": "/feeds/all.xml"
     },
     {
@@ -36,7 +36,7 @@
       "description": "Onewheel news, community discoveries, and publisher stories.",
       "sourceCount": 13,
       "feedSourceCount": 13,
-      "articleCount": 324,
+      "articleCount": 325,
       "rssUrl": "/feeds/news.xml"
     },
     {
@@ -47,7 +47,7 @@
       "description": "YouTube, media feeds, podcasts, and riding videos.",
       "sourceCount": 65,
       "feedSourceCount": 65,
-      "articleCount": 685,
+      "articleCount": 686,
       "rssUrl": "/feeds/video.xml"
     },
     {
@@ -866,7 +866,7 @@
       "kind": "feed",
       "sourcePlatform": "Publisher",
       "hasFeed": true,
-      "articleCount": 224,
+      "articleCount": 225,
       "sourceStatus": {
         "publisher": "unverified",
         "endpoint": "valid_feed",
@@ -2868,7 +2868,7 @@
       "kind": "video",
       "sourcePlatform": "YouTube",
       "hasFeed": true,
-      "articleCount": 48,
+      "articleCount": 49,
       "sourceStatus": {
         "publisher": "unverified",
         "endpoint": "valid_feed",
@@ -2969,6 +2969,50 @@
     }
   ],
   "articles": [
+    {
+      "id": "1llquw9-48s3eu",
+      "title": "Growler XR mini shred sesh 💜⚡️",
+      "description": "A stroll through the park on the Growler XR onewheel. This board really puts play into playtime! Woohùùw 💜⚡️",
+      "contentHtml": "<p>A stroll through the park on the Growler XR onewheel. This board really puts play into playtime! Woohùùw 💜⚡️</p>",
+      "url": "https://www.youtube.com/shorts/lMXpd6gjmeo",
+      "publishedAt": "2026-12-03T18:27:46.000Z",
+      "author": "Vinie Vizzle",
+      "videoId": "lMXpd6gjmeo",
+      "image": "https://i1.ytimg.com/vi/lMXpd6gjmeo/hqdefault.jpg",
+      "sourceId": "vinie-vizzle-7ackvr",
+      "source": "Vinie Vizzle",
+      "sourceDomain": "youtube.com",
+      "sourceKind": "video",
+      "deck": "video",
+      "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCr8p39gXe912ZG-jDWpCM_A",
+      "duplicateSourceIds": [
+        "vinie-vizzle-7ackvr"
+      ],
+      "mergedItemCount": 1
+    },
+    {
+      "id": "lxzb8p-1joxsrd",
+      "title": "Onewheel GT Lawsuit Filed After Recalled Electric Skateboard Suddenly Stopped and Threw Rider - AboutLawsuits.com",
+      "description": "Onewheel GT Lawsuit Filed After Recalled Electric Skateboard Suddenly Stopped and Threw Rider AboutLawsuits.com",
+      "contentHtml": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPYUNNeC1aeTNNbUNhTUpsUHVNanYxeGk5QUdzUmY5Rk9HMFd3RlZMVm1ORmloTWpxaVh1N0tHSTlLVlp1ZVNZbHh4NGNQSHhpN0MwamplRWR5MEJmVUxwUXJPWWNlMkwxUkRjLWJKX1BKOHJqSXpWdGRWN2gxMGxsZ1AxODFkaDZXems2MDlqeDBCQ0pKT2hFLVc2VHpvMk0?oc=5\" target=\"_blank\">Onewheel GT Lawsuit Filed After Recalled Electric Skateboard Suddenly Stopped and Threw Rider</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AboutLawsuits.com</font>",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYUNNeC1aeTNNbUNhTUpsUHVNanYxeGk5QUdzUmY5Rk9HMFd3RlZMVm1ORmloTWpxaVh1N0tHSTlLVlp1ZVNZbHh4NGNQSHhpN0MwamplRWR5MEJmVUxwUXJPWWNlMkwxUkRjLWJKX1BKOHJqSXpWdGRWN2gxMGxsZ1AxODFkaDZXems2MDlqeDBCQ0pKT2hFLVc2VHpvMk0?oc=5",
+      "publishedAt": "2026-12-03T13:00:00.000Z",
+      "author": "",
+      "videoId": "",
+      "image": "",
+      "sourceId": "onewheel-google-news-xwe1wh",
+      "source": "\"onewheel\" - Google News",
+      "sourceDomain": "news.google.com",
+      "sourceKind": "feed",
+      "deck": "news",
+      "feedUrl": "https://news.google.com/rss/search?q=%22onewheel%22&hl=en-US&gl=US&ceid=US:en",
+      "duplicateSourceIds": [
+        "onewheel-google-news-xwe1wh",
+        "onewheel-google-news-1xmgk0a",
+        "onewheel-google-news-p1u7u8"
+      ],
+      "mergedItemCount": 3
+    },
     {
       "id": "1q0byv0-1czfdl1",
       "title": "VESC firmware IMU overhaul: hardware comms and interrupt-driven sampling",
@@ -20397,7 +20441,7 @@
       "feedUrl": "https://thesidewaysmovement.com/feed/",
       "duplicateSourceIds": [
         "the-sideways-movement-4mideq",
-        "10-the-sideways-movement-https-thesidewaysmovement-com-onewheel-blog-sites-1031nqx",
+        "10-the-sideways-movement-https-thesidewaysmovement-com-onewheel-blog-sites-4mideq",
         "the-sideways-movement-1031nqx"
       ],
       "mergedItemCount": 3
@@ -22888,7 +22932,7 @@
       "feedUrl": "https://thesidewaysmovement.com/feed/",
       "duplicateSourceIds": [
         "the-sideways-movement-4mideq",
-        "10-the-sideways-movement-https-thesidewaysmovement-com-onewheel-blog-sites-1031nqx",
+        "10-the-sideways-movement-https-thesidewaysmovement-com-onewheel-blog-sites-4mideq",
         "the-sideways-movement-1031nqx"
       ],
       "mergedItemCount": 3
@@ -40167,7 +40211,7 @@
       "title": "Latest",
       "url": "/feeds/all.xml",
       "sourceCount": 131,
-      "articleCount": 1668
+      "articleCount": 1670
     },
     {
       "id": "onewheel",
@@ -40181,14 +40225,14 @@
       "title": "Onewheel news + blogs",
       "url": "/feeds/news.xml",
       "sourceCount": 13,
-      "articleCount": 324
+      "articleCount": 325
     },
     {
       "id": "video",
       "title": "Video + podcasts",
       "url": "/feeds/video.xml",
       "sourceCount": 65,
-      "articleCount": 685
+      "articleCount": 686
     },
     {
       "id": "gear",
