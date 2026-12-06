@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-06T12:28:59.230Z",
+  "generatedAt": "2026-12-06T18:26:43.245Z",
   "siteUrl": "https://gigorbust.github.io/FloatFeed-Pages/",
   "stats": {
-    "currentArticles": 341,
-    "archiveArticles": 1331
+    "currentArticles": 339,
+    "archiveArticles": 1333
   },
   "decks": [
     {
@@ -1165,11 +1165,11 @@
     },
     {
       "id": "east-ride-de-1mh6j40",
-      "title": "East Ride DE (Site feed)",
-      "displayName": "East Ride DE (Site feed)",
+      "title": "East Ride DE",
+      "displayName": "East Ride DE",
       "domain": "eastride.de",
       "siteUrl": "https://eastride.de/",
-      "feedUrl": "https://eastride.de/feed",
+      "feedUrl": "https://eastride.de/feed/",
       "deck": "onewheel",
       "kind": "feed",
       "sourcePlatform": "Publisher",
@@ -1177,13 +1177,13 @@
       "articleCount": 10,
       "sourceStatus": {
         "publisher": "unverified",
-        "endpoint": "fetch_failed",
-        "ingestion": "failed",
-        "cache": "fallback",
+        "endpoint": "valid_feed",
+        "ingestion": "succeeded",
+        "cache": "not_used",
         "content": "nonempty",
         "directoryOnly": false
       },
-      "fetchStatus": "cached_fallback"
+      "fetchStatus": "ok_nonempty"
     },
     {
       "id": "fallman-tech-onewheel-search-feed-onewheel-search-1k1p7f8",
@@ -2959,7 +2959,7 @@
       "articleCount": 2,
       "sourceStatus": {
         "publisher": "unverified",
-        "endpoint": "fetch_failed",
+        "endpoint": "auth_or_robots_block",
         "ingestion": "failed",
         "cache": "fallback",
         "content": "nonempty",
@@ -2972,11 +2972,11 @@
     {
       "id": "1atn8dh-s1ax57",
       "title": "Onewheel Photoshoot Thread",
-      "description": "This was yesterday while on a small road trip. A place called Thetford... From Google \"Thetford Castle (also known as Castle Hill) is a monumental Norman motte-and-bailey earthwork built within earlier Iron Age ramparts in Thetford, Norfolk\" The fibreglass steps are a relatively new addition to stop the wear from people climbing it but reports say the locals weren't that happy with it... 😏 IMG20261120150522 (1).jpeg",
-      "contentHtml": "<p dir=\"auto\"><a class=\"plugin-mentions-user plugin-mentions-a\" href=\"http://owforum.co.uk/uid/67\">@puzz360</a> Man driving 2500mi is no small feat! But well worth it if you guys got to some extra places like lake Balaton. Weather this year was super hot there all summer.. bouncing between 30C and 45C.. so no wonder the water temperature felt like in a thermal bath 😂</p>\n<p dir=\"auto\">On that note I really want to drive down with my onewheel and go around Budapest on all the routes/trails where I used to mountain bike. One day!</p>",
+      "description": "@puzz360 Luke would probably do a better job explaining it but it's a chair he made and then later modified to prop up his leg to help it heal after a gnarly spill. He actually makes and sells these chairs and is working on doing the same for the suspension builds. Combined, it's a wicked creation. He'll be flying on it and handling like an actual motorbike. If you're ever on midlands ride he's usually on a few and can give a demo.",
+      "contentHtml": "<p dir=\"auto\"><a class=\"plugin-mentions-user plugin-mentions-a\" href=\"http://owforum.co.uk/uid/67\">@puzz360</a> Luke would probably do a better job explaining it but it's a chair he made and then later modified to prop up his leg to help it heal after a gnarly spill. He actually makes and sells these chairs and is working on doing the same for the suspension builds.</p>\n<p dir=\"auto\">Combined, it's a wicked creation. He'll be flying on it and handling like an actual motorbike. If you're ever on midlands ride he's usually on a few and can give a demo.</p>",
       "url": "http://owforum.co.uk/topic/18/onewheel-photoshoot-thread",
-      "publishedAt": "2026-12-05T09:25:59.000Z",
-      "author": "Puzz360",
+      "publishedAt": "2026-12-06T16:31:34.000Z",
+      "author": "Lia",
       "videoId": "",
       "image": "",
       "sourceId": "onewheel-forum-recent-7x71yd",
@@ -26710,11 +26710,11 @@
       "videoId": "",
       "image": "",
       "sourceId": "east-ride-de-1mh6j40",
-      "source": "East Ride DE (Site feed)",
+      "source": "East Ride DE",
       "sourceDomain": "eastride.de",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://eastride.de/feed",
+      "feedUrl": "https://eastride.de/feed/",
       "duplicateSourceIds": [
         "east-ride-de-1mh6j40",
         "east-ride-de-1kl9s6n"
@@ -32953,11 +32953,11 @@
       "videoId": "",
       "image": "",
       "sourceId": "east-ride-de-1mh6j40",
-      "source": "East Ride DE (Site feed)",
+      "source": "East Ride DE",
       "sourceDomain": "eastride.de",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://eastride.de/feed",
+      "feedUrl": "https://eastride.de/feed/",
       "duplicateSourceIds": [
         "east-ride-de-1mh6j40",
         "east-ride-de-1kl9s6n"
@@ -33403,11 +33403,11 @@
       "videoId": "",
       "image": "",
       "sourceId": "east-ride-de-1mh6j40",
-      "source": "East Ride DE (Site feed)",
+      "source": "East Ride DE",
       "sourceDomain": "eastride.de",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://eastride.de/feed",
+      "feedUrl": "https://eastride.de/feed/",
       "duplicateSourceIds": [
         "east-ride-de-1mh6j40",
         "east-ride-de-1kl9s6n"
@@ -35163,11 +35163,11 @@
       "videoId": "",
       "image": "",
       "sourceId": "east-ride-de-1mh6j40",
-      "source": "East Ride DE (Site feed)",
+      "source": "East Ride DE",
       "sourceDomain": "eastride.de",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://eastride.de/feed",
+      "feedUrl": "https://eastride.de/feed/",
       "duplicateSourceIds": [
         "east-ride-de-1mh6j40",
         "east-ride-de-1kl9s6n"
@@ -35206,11 +35206,11 @@
       "videoId": "",
       "image": "",
       "sourceId": "east-ride-de-1mh6j40",
-      "source": "East Ride DE (Site feed)",
+      "source": "East Ride DE",
       "sourceDomain": "eastride.de",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://eastride.de/feed",
+      "feedUrl": "https://eastride.de/feed/",
       "duplicateSourceIds": [
         "east-ride-de-1mh6j40",
         "east-ride-de-1kl9s6n"
@@ -35347,11 +35347,11 @@
       "videoId": "",
       "image": "",
       "sourceId": "east-ride-de-1mh6j40",
-      "source": "East Ride DE (Site feed)",
+      "source": "East Ride DE",
       "sourceDomain": "eastride.de",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://eastride.de/feed",
+      "feedUrl": "https://eastride.de/feed/",
       "duplicateSourceIds": [
         "east-ride-de-1mh6j40",
         "east-ride-de-1kl9s6n"
@@ -36514,11 +36514,11 @@
       "videoId": "",
       "image": "",
       "sourceId": "east-ride-de-1mh6j40",
-      "source": "East Ride DE (Site feed)",
+      "source": "East Ride DE",
       "sourceDomain": "eastride.de",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://eastride.de/feed",
+      "feedUrl": "https://eastride.de/feed/",
       "duplicateSourceIds": [
         "east-ride-de-1mh6j40",
         "east-ride-de-1kl9s6n"
@@ -36729,11 +36729,11 @@
       "videoId": "",
       "image": "",
       "sourceId": "east-ride-de-1mh6j40",
-      "source": "East Ride DE (Site feed)",
+      "source": "East Ride DE",
       "sourceDomain": "eastride.de",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://eastride.de/feed",
+      "feedUrl": "https://eastride.de/feed/",
       "duplicateSourceIds": [
         "east-ride-de-1mh6j40",
         "east-ride-de-1kl9s6n"
@@ -36943,11 +36943,11 @@
       "videoId": "",
       "image": "",
       "sourceId": "east-ride-de-1mh6j40",
-      "source": "East Ride DE (Site feed)",
+      "source": "East Ride DE",
       "sourceDomain": "eastride.de",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://eastride.de/feed",
+      "feedUrl": "https://eastride.de/feed/",
       "duplicateSourceIds": [
         "east-ride-de-1mh6j40",
         "east-ride-de-1kl9s6n"
@@ -36986,11 +36986,11 @@
       "videoId": "",
       "image": "",
       "sourceId": "east-ride-de-1mh6j40",
-      "source": "East Ride DE (Site feed)",
+      "source": "East Ride DE",
       "sourceDomain": "eastride.de",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://eastride.de/feed",
+      "feedUrl": "https://eastride.de/feed/",
       "duplicateSourceIds": [
         "east-ride-de-1mh6j40",
         "east-ride-de-1kl9s6n"
