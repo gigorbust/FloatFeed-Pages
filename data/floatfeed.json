@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-05T18:27:17.564Z",
+  "generatedAt": "2026-12-06T00:46:58.753Z",
   "siteUrl": "https://gigorbust.github.io/FloatFeed-Pages/",
   "stats": {
-    "currentArticles": 342,
-    "archiveArticles": 1330
+    "currentArticles": 341,
+    "archiveArticles": 1331
   },
   "decks": [
     {
@@ -1165,11 +1165,11 @@
     },
     {
       "id": "east-ride-de-1mh6j40",
-      "title": "East Ride DE (Site feed)",
-      "displayName": "East Ride DE (Site feed)",
+      "title": "East Ride DE",
+      "displayName": "East Ride DE",
       "domain": "eastride.de",
       "siteUrl": "https://eastride.de/",
-      "feedUrl": "https://eastride.de/feed",
+      "feedUrl": "https://eastride.de/feed/",
       "deck": "onewheel",
       "kind": "feed",
       "sourcePlatform": "Publisher",
@@ -1331,13 +1331,13 @@
       "articleCount": 10,
       "sourceStatus": {
         "publisher": "unverified",
-        "endpoint": "fetch_failed",
-        "ingestion": "failed",
-        "cache": "fallback",
+        "endpoint": "valid_feed",
+        "ingestion": "succeeded",
+        "cache": "not_used",
         "content": "nonempty",
         "directoryOnly": false
       },
-      "fetchStatus": "cached_fallback"
+      "fetchStatus": "ok_nonempty"
     },
     {
       "id": "onewheel-tips-archives-the-sideways-movement-stokpg",
@@ -1353,13 +1353,13 @@
       "articleCount": 10,
       "sourceStatus": {
         "publisher": "unverified",
-        "endpoint": "fetch_failed",
-        "ingestion": "failed",
-        "cache": "fallback",
+        "endpoint": "valid_feed",
+        "ingestion": "succeeded",
+        "cache": "not_used",
         "content": "nonempty",
         "directoryOnly": false
       },
-      "fetchStatus": "cached_fallback"
+      "fetchStatus": "ok_nonempty"
     },
     {
       "id": "pev-dev-latest-posts-1cj89fa",
@@ -1419,13 +1419,13 @@
       "articleCount": 3,
       "sourceStatus": {
         "publisher": "unverified",
-        "endpoint": "fetch_failed",
-        "ingestion": "failed",
-        "cache": "fallback",
+        "endpoint": "valid_feed",
+        "ingestion": "succeeded",
+        "cache": "not_used",
         "content": "nonempty",
         "directoryOnly": false
       },
-      "fetchStatus": "cached_fallback"
+      "fetchStatus": "ok_nonempty"
     },
     {
       "id": "uneroo-fr-181vp5c",
@@ -2959,7 +2959,7 @@
       "articleCount": 2,
       "sourceStatus": {
         "publisher": "unverified",
-        "endpoint": "fetch_failed",
+        "endpoint": "auth_or_robots_block",
         "ingestion": "failed",
         "cache": "fallback",
         "content": "nonempty",
@@ -22201,7 +22201,9 @@
       "duplicateSourceIds": [
         "onewheel-tips-archives-the-sideways-movement-stokpg",
         "onewheel-tips-archives-the-sideways-movement-1e8oa5v",
-        "the-sideways-movement-4mideq"
+        "the-sideways-movement-4mideq",
+        "10-the-sideways-movement-https-thesidewaysmovement-com-onewheel-blog-sites-4mideq",
+        "the-sideways-movement-1031nqx"
       ],
       "mergedItemCount": 3
     },
@@ -26710,11 +26712,11 @@
       "videoId": "",
       "image": "",
       "sourceId": "east-ride-de-1mh6j40",
-      "source": "East Ride DE (Site feed)",
+      "source": "East Ride DE",
       "sourceDomain": "eastride.de",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://eastride.de/feed",
+      "feedUrl": "https://eastride.de/feed/",
       "duplicateSourceIds": [
         "east-ride-de-1mh6j40",
         "east-ride-de-1kl9s6n"
@@ -32953,11 +32955,11 @@
       "videoId": "",
       "image": "",
       "sourceId": "east-ride-de-1mh6j40",
-      "source": "East Ride DE (Site feed)",
+      "source": "East Ride DE",
       "sourceDomain": "eastride.de",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://eastride.de/feed",
+      "feedUrl": "https://eastride.de/feed/",
       "duplicateSourceIds": [
         "east-ride-de-1mh6j40",
         "east-ride-de-1kl9s6n"
@@ -33403,11 +33405,11 @@
       "videoId": "",
       "image": "",
       "sourceId": "east-ride-de-1mh6j40",
-      "source": "East Ride DE (Site feed)",
+      "source": "East Ride DE",
       "sourceDomain": "eastride.de",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://eastride.de/feed",
+      "feedUrl": "https://eastride.de/feed/",
       "duplicateSourceIds": [
         "east-ride-de-1mh6j40",
         "east-ride-de-1kl9s6n"
@@ -33652,7 +33654,9 @@
       "feedUrl": "https://news.google.com/rss/search?ceid=US%3Aen&gl=US&hl=en-US&q=%22future+motion%22",
       "duplicateSourceIds": [
         "future-motion-google-news-ftx3vn",
-        "onewheel-google-news-xwe1wh"
+        "onewheel-google-news-xwe1wh",
+        "onewheel-google-news-1xmgk0a",
+        "onewheel-google-news-p1u7u8"
       ],
       "mergedItemCount": 3
     },
@@ -35161,11 +35165,11 @@
       "videoId": "",
       "image": "",
       "sourceId": "east-ride-de-1mh6j40",
-      "source": "East Ride DE (Site feed)",
+      "source": "East Ride DE",
       "sourceDomain": "eastride.de",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://eastride.de/feed",
+      "feedUrl": "https://eastride.de/feed/",
       "duplicateSourceIds": [
         "east-ride-de-1mh6j40",
         "east-ride-de-1kl9s6n"
@@ -35204,11 +35208,11 @@
       "videoId": "",
       "image": "",
       "sourceId": "east-ride-de-1mh6j40",
-      "source": "East Ride DE (Site feed)",
+      "source": "East Ride DE",
       "sourceDomain": "eastride.de",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://eastride.de/feed",
+      "feedUrl": "https://eastride.de/feed/",
       "duplicateSourceIds": [
         "east-ride-de-1mh6j40",
         "east-ride-de-1kl9s6n"
@@ -35345,11 +35349,11 @@
       "videoId": "",
       "image": "",
       "sourceId": "east-ride-de-1mh6j40",
-      "source": "East Ride DE (Site feed)",
+      "source": "East Ride DE",
       "sourceDomain": "eastride.de",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://eastride.de/feed",
+      "feedUrl": "https://eastride.de/feed/",
       "duplicateSourceIds": [
         "east-ride-de-1mh6j40",
         "east-ride-de-1kl9s6n"
@@ -36512,11 +36516,11 @@
       "videoId": "",
       "image": "",
       "sourceId": "east-ride-de-1mh6j40",
-      "source": "East Ride DE (Site feed)",
+      "source": "East Ride DE",
       "sourceDomain": "eastride.de",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://eastride.de/feed",
+      "feedUrl": "https://eastride.de/feed/",
       "duplicateSourceIds": [
         "east-ride-de-1mh6j40",
         "east-ride-de-1kl9s6n"
@@ -36727,11 +36731,11 @@
       "videoId": "",
       "image": "",
       "sourceId": "east-ride-de-1mh6j40",
-      "source": "East Ride DE (Site feed)",
+      "source": "East Ride DE",
       "sourceDomain": "eastride.de",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://eastride.de/feed",
+      "feedUrl": "https://eastride.de/feed/",
       "duplicateSourceIds": [
         "east-ride-de-1mh6j40",
         "east-ride-de-1kl9s6n"
@@ -36941,11 +36945,11 @@
       "videoId": "",
       "image": "",
       "sourceId": "east-ride-de-1mh6j40",
-      "source": "East Ride DE (Site feed)",
+      "source": "East Ride DE",
       "sourceDomain": "eastride.de",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://eastride.de/feed",
+      "feedUrl": "https://eastride.de/feed/",
       "duplicateSourceIds": [
         "east-ride-de-1mh6j40",
         "east-ride-de-1kl9s6n"
@@ -36984,11 +36988,11 @@
       "videoId": "",
       "image": "",
       "sourceId": "east-ride-de-1mh6j40",
-      "source": "East Ride DE (Site feed)",
+      "source": "East Ride DE",
       "sourceDomain": "eastride.de",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://eastride.de/feed",
+      "feedUrl": "https://eastride.de/feed/",
       "duplicateSourceIds": [
         "east-ride-de-1mh6j40",
         "east-ride-de-1kl9s6n"
@@ -38345,7 +38349,8 @@
       "duplicateSourceIds": [
         "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
         "onewheel-diy-mods-archives-the-sideways-movement-15w4pkd",
-        "onewheel-tips-archives-the-sideways-movement-stokpg"
+        "onewheel-tips-archives-the-sideways-movement-stokpg",
+        "onewheel-tips-archives-the-sideways-movement-1e8oa5v"
       ],
       "mergedItemCount": 3
     },
