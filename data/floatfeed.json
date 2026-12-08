@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T12:32:08.537Z",
+  "generatedAt": "2026-12-08T18:30:23.896Z",
   "siteUrl": "https://gigorbust.github.io/FloatFeed-Pages/",
   "stats": {
-    "currentArticles": 338,
-    "archiveArticles": 1340
+    "currentArticles": 335,
+    "archiveArticles": 1343
   },
   "decks": [
     {
@@ -495,7 +495,7 @@
       "articleCount": 30,
       "sourceStatus": {
         "publisher": "unverified",
-        "endpoint": "rate_limited",
+        "endpoint": "not_found",
         "ingestion": "failed",
         "cache": "fallback",
         "content": "nonempty",
@@ -1143,8 +1143,8 @@
     },
     {
       "id": "cs-ro-updates-on-arxiv-org-nj0ygj",
-      "title": "cs.RO updates on arXiv.org (export.arxiv.org)",
-      "displayName": "cs.RO updates on arXiv.org (export.arxiv.org)",
+      "title": "cs.RO updates on arXiv.org",
+      "displayName": "cs.RO updates on arXiv.org",
       "domain": "export.arxiv.org",
       "siteUrl": "",
       "feedUrl": "https://export.arxiv.org/rss/cs.RO",
@@ -1155,13 +1155,13 @@
       "articleCount": 1,
       "sourceStatus": {
         "publisher": "unverified",
-        "endpoint": "auth_or_robots_block",
-        "ingestion": "failed",
-        "cache": "fallback",
+        "endpoint": "valid_feed",
+        "ingestion": "succeeded",
+        "cache": "not_used",
         "content": "nonempty",
         "directoryOnly": false
       },
-      "fetchStatus": "cached_fallback"
+      "fetchStatus": "ok_nonempty"
     },
     {
       "id": "east-ride-de-1mh6j40",
@@ -1209,11 +1209,11 @@
     },
     {
       "id": "fallmantech-1ir0tvi",
-      "title": "FallmanTech",
-      "displayName": "FallmanTech",
+      "title": "FallmanTech (Site feed)",
+      "displayName": "FallmanTech (Site feed)",
       "domain": "fallman.tech",
       "siteUrl": "https://fallman.tech/",
-      "feedUrl": "https://fallman.tech/feed/",
+      "feedUrl": "https://fallman.tech/feed",
       "deck": "onewheel",
       "kind": "feed",
       "sourcePlatform": "Publisher",
@@ -1221,13 +1221,13 @@
       "articleCount": 9,
       "sourceStatus": {
         "publisher": "unverified",
-        "endpoint": "valid_feed",
-        "ingestion": "succeeded",
-        "cache": "not_used",
+        "endpoint": "fetch_failed",
+        "ingestion": "failed",
+        "cache": "fallback",
         "content": "nonempty",
         "directoryOnly": false
       },
-      "fetchStatus": "ok_nonempty"
+      "fetchStatus": "cached_fallback"
     },
     {
       "id": "float-gang-1a19hmu",
@@ -9624,13 +9624,14 @@
       "videoId": "",
       "image": "",
       "sourceId": "cs-ro-updates-on-arxiv-org-nj0ygj",
-      "source": "cs.RO updates on arXiv.org (export.arxiv.org)",
+      "source": "cs.RO updates on arXiv.org",
       "sourceDomain": "export.arxiv.org",
       "sourceKind": "feed",
       "deck": "onewheel",
       "feedUrl": "https://export.arxiv.org/rss/cs.RO",
       "duplicateSourceIds": [
-        "cs-ro-updates-on-arxiv-org-nj0ygj"
+        "cs-ro-updates-on-arxiv-org-nj0ygj",
+        "cs-ro-updates-on-arxiv-org-mrldls"
       ],
       "mergedItemCount": 2
     },
@@ -13674,15 +13675,13 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2022/04/Riding-the-Onewheel-Backwards-1024x536.jpg",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech",
+      "source": "FallmanTech (Site feed)",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed/",
+      "feedUrl": "https://fallman.tech/feed",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi",
-        "fallman-tech-onewheel-search-feed-1dn64sj",
-        "fallmantech-1dn64sj"
+        "fallmantech-1ir0tvi"
       ],
       "mergedItemCount": 4
     },
@@ -14084,15 +14083,13 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2026/08/image-1-1024x499.png",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech",
+      "source": "FallmanTech (Site feed)",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed/",
+      "feedUrl": "https://fallman.tech/feed",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi",
-        "fallman-tech-onewheel-search-feed-1dn64sj",
-        "fallmantech-1dn64sj"
+        "fallmantech-1ir0tvi"
       ],
       "mergedItemCount": 4
     },
@@ -14172,15 +14169,13 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2026/08/Race-for-the-Rail-Boards-history-vertical-v2.jpg",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech",
+      "source": "FallmanTech (Site feed)",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed/",
+      "feedUrl": "https://fallman.tech/feed",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi",
-        "fallman-tech-onewheel-search-feed-1dn64sj",
-        "fallmantech-1dn64sj"
+        "fallmantech-1ir0tvi"
       ],
       "mergedItemCount": 4
     },
@@ -14237,15 +14232,13 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2022/02/Onewheel-Wobble-1024x536.jpg",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech",
+      "source": "FallmanTech (Site feed)",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed/",
+      "feedUrl": "https://fallman.tech/feed",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi",
-        "fallman-tech-onewheel-search-feed-1dn64sj",
-        "fallmantech-1dn64sj"
+        "fallmantech-1ir0tvi"
       ],
       "mergedItemCount": 4
     },
@@ -14396,15 +14389,13 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2021/12/Onewheel-Pint-on-pavement-1024x310.jpg",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech",
+      "source": "FallmanTech (Site feed)",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed/",
+      "feedUrl": "https://fallman.tech/feed",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi",
-        "fallman-tech-onewheel-search-feed-1dn64sj",
-        "fallmantech-1dn64sj"
+        "fallmantech-1ir0tvi"
       ],
       "mergedItemCount": 4
     },
@@ -14464,15 +14455,13 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2026/07/image-4.png",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech",
+      "source": "FallmanTech (Site feed)",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed/",
+      "feedUrl": "https://fallman.tech/feed",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi",
-        "fallman-tech-onewheel-search-feed-1dn64sj",
-        "fallmantech-1dn64sj"
+        "fallmantech-1ir0tvi"
       ],
       "mergedItemCount": 4
     },
@@ -14508,15 +14497,13 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2026/07/image-2-1024x683.png",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech",
+      "source": "FallmanTech (Site feed)",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed/",
+      "feedUrl": "https://fallman.tech/feed",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi",
-        "fallman-tech-onewheel-search-feed-1dn64sj",
-        "fallmantech-1dn64sj"
+        "fallmantech-1ir0tvi"
       ],
       "mergedItemCount": 4
     },
@@ -14552,15 +14539,13 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2026/07/race-for-the-rail-picture.png",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech",
+      "source": "FallmanTech (Site feed)",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed/",
+      "feedUrl": "https://fallman.tech/feed",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi",
-        "fallman-tech-onewheel-search-feed-1dn64sj",
-        "fallmantech-1dn64sj"
+        "fallmantech-1ir0tvi"
       ],
       "mergedItemCount": 4
     },
@@ -14623,15 +14608,13 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2023/08/TSG-Pass-Pro-riding-on-field-1024x768.jpg",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech",
+      "source": "FallmanTech (Site feed)",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed/",
+      "feedUrl": "https://fallman.tech/feed",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi",
-        "fallman-tech-onewheel-search-feed-1dn64sj",
-        "fallmantech-1dn64sj"
+        "fallmantech-1ir0tvi"
       ],
       "mergedItemCount": 4
     },
@@ -20593,7 +20576,7 @@
       "feedUrl": "https://thesidewaysmovement.com/feed/",
       "duplicateSourceIds": [
         "the-sideways-movement-4mideq",
-        "10-the-sideways-movement-https-thesidewaysmovement-com-onewheel-blog-sites-1031nqx",
+        "10-the-sideways-movement-https-thesidewaysmovement-com-onewheel-blog-sites-4mideq",
         "the-sideways-movement-1031nqx"
       ],
       "mergedItemCount": 3
@@ -23084,7 +23067,7 @@
       "feedUrl": "https://thesidewaysmovement.com/feed/",
       "duplicateSourceIds": [
         "the-sideways-movement-4mideq",
-        "10-the-sideways-movement-https-thesidewaysmovement-com-onewheel-blog-sites-1031nqx",
+        "10-the-sideways-movement-https-thesidewaysmovement-com-onewheel-blog-sites-4mideq",
         "the-sideways-movement-1031nqx"
       ],
       "mergedItemCount": 3
@@ -30982,30 +30965,6 @@
       "embedHeightFetchedAt": "2026-09-17T18:47:11.271Z"
     },
     {
-      "id": "18a4tc9-1k6th9l",
-      "title": "All Onewheel e-skateboards are recalled after reported deaths - NPR",
-      "description": "All Onewheel e-skateboards are recalled after reported deaths npr.org",
-      "contentHtml": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1DRnNqTWg3Z0hRUmhvOWRUZUwzVjhfSmN1OEFrRXpFbWl3OWZqOHVJRjU2UFdpNjBJV19rNWo1SUhYaThkZF9VQ3N0Rkt2MXo4dTVLOTNMUkd0M0ZMQ00ybmVMRmxLWEhFTjdFUHh4VXhCSHNnN3Y4TUZn?oc=5\" target=\"_blank\">All Onewheel e-skateboards are recalled after reported deaths</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">npr.org</font>",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DRnNqTWg3Z0hRUmhvOWRUZUwzVjhfSmN1OEFrRXpFbWl3OWZqOHVJRjU2UFdpNjBJV19rNWo1SUhYaThkZF9VQ3N0Rkt2MXo4dTVLOTNMUkd0M0ZMQ00ybmVMRmxLWEhFTjdFUHh4VXhCSHNnN3Y4TUZn?oc=5",
-      "publishedAt": "2023-09-30T07:00:00.000Z",
-      "author": "",
-      "videoId": "",
-      "image": "",
-      "sourceId": "future-motion-google-news-ftx3vn",
-      "source": "\"future motion\" - Google News",
-      "sourceDomain": "news.google.com",
-      "sourceKind": "feed",
-      "deck": "news",
-      "feedUrl": "https://news.google.com/rss/search?ceid=US%3Aen&gl=US&hl=en-US&q=%22future+motion%22",
-      "duplicateSourceIds": [
-        "future-motion-google-news-ftx3vn",
-        "onewheel-google-news-xwe1wh",
-        "onewheel-google-news-1xmgk0a",
-        "onewheel-google-news-p1u7u8"
-      ],
-      "mergedItemCount": 3
-    },
-    {
       "id": "19ixlje-1joxsrd",
       "title": "Onewheel recall notice issued by CPSC after 4 deaths linked to self-balancing electric skateboard - ABC7 Los Angeles",
       "description": "Onewheel recall notice issued by CPSC after 4 deaths linked to self-balancing electric skateboard ABC7 Los Angeles",
@@ -31028,6 +30987,30 @@
         "onewheel-google-news-p1u7u8"
       ],
       "mergedItemCount": 4
+    },
+    {
+      "id": "18a4tc9-1k6th9l",
+      "title": "All Onewheel e-skateboards are recalled after reported deaths - NPR",
+      "description": "All Onewheel e-skateboards are recalled after reported deaths npr.org",
+      "contentHtml": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1DRnNqTWg3Z0hRUmhvOWRUZUwzVjhfSmN1OEFrRXpFbWl3OWZqOHVJRjU2UFdpNjBJV19rNWo1SUhYaThkZF9VQ3N0Rkt2MXo4dTVLOTNMUkd0M0ZMQ00ybmVMRmxLWEhFTjdFUHh4VXhCSHNnN3Y4TUZn?oc=5\" target=\"_blank\">All Onewheel e-skateboards are recalled after reported deaths</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">npr.org</font>",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DRnNqTWg3Z0hRUmhvOWRUZUwzVjhfSmN1OEFrRXpFbWl3OWZqOHVJRjU2UFdpNjBJV19rNWo1SUhYaThkZF9VQ3N0Rkt2MXo4dTVLOTNMUkd0M0ZMQ00ybmVMRmxLWEhFTjdFUHh4VXhCSHNnN3Y4TUZn?oc=5",
+      "publishedAt": "2023-09-30T07:00:00.000Z",
+      "author": "",
+      "videoId": "",
+      "image": "",
+      "sourceId": "future-motion-google-news-ftx3vn",
+      "source": "\"future motion\" - Google News",
+      "sourceDomain": "news.google.com",
+      "sourceKind": "feed",
+      "deck": "news",
+      "feedUrl": "https://news.google.com/rss/search?ceid=US%3Aen&gl=US&hl=en-US&q=%22future+motion%22",
+      "duplicateSourceIds": [
+        "future-motion-google-news-ftx3vn",
+        "onewheel-google-news-xwe1wh",
+        "onewheel-google-news-1xmgk0a",
+        "onewheel-google-news-p1u7u8"
+      ],
+      "mergedItemCount": 3
     },
     {
       "id": "1pbqzc-1joxsrd",
@@ -33713,7 +33696,7 @@
       "mergedItemCount": 2
     },
     {
-      "id": "eqp1ks-1k6th9l",
+      "id": "eqp1ks-1joxsrd",
       "title": "Recall: Future Motion Onewheel Electric Skateboards - SGB Media Online",
       "description": "Recall: Future Motion Onewheel Electric Skateboards SGB Media Online",
       "contentHtml": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE12VS1takxHLWdkMl9YTmVmcGlhNUZmak43bDcwRFVKckI2RTZwMzFHSEI3LVFuNm9TSVhSMW93YnlVQXZkTzlPbE5OVlZwcnhYTGNMN3BRZ3h1Y1ZFa2pXNGVmUTFqQ1pWeVgtWml2ZzV6YlhWNG5SS1BxYTZ4QQ?oc=5\" target=\"_blank\">Recall: Future Motion Onewheel Electric Skateboards</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SGB Media Online</font>",
@@ -33722,17 +33705,17 @@
       "author": "",
       "videoId": "",
       "image": "",
-      "sourceId": "future-motion-google-news-ftx3vn",
-      "source": "\"future motion\" - Google News",
+      "sourceId": "onewheel-google-news-xwe1wh",
+      "source": "\"onewheel\" - Google News",
       "sourceDomain": "news.google.com",
       "sourceKind": "feed",
       "deck": "news",
-      "feedUrl": "https://news.google.com/rss/search?ceid=US%3Aen&gl=US&hl=en-US&q=%22future+motion%22",
+      "feedUrl": "https://news.google.com/rss/search?q=%22onewheel%22&hl=en-US&gl=US&ceid=US:en",
       "duplicateSourceIds": [
-        "future-motion-google-news-ftx3vn",
         "onewheel-google-news-xwe1wh",
         "onewheel-google-news-1xmgk0a",
-        "onewheel-google-news-p1u7u8"
+        "onewheel-google-news-p1u7u8",
+        "future-motion-google-news-ftx3vn"
       ],
       "mergedItemCount": 3
     },
