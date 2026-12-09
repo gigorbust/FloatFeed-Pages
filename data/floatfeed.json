@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T18:30:23.896Z",
+  "generatedAt": "2026-12-09T00:45:17.077Z",
   "siteUrl": "https://gigorbust.github.io/FloatFeed-Pages/",
   "stats": {
-    "currentArticles": 335,
-    "archiveArticles": 1343
+    "currentArticles": 336,
+    "archiveArticles": 1344
   },
   "decks": [
     {
@@ -14,7 +14,7 @@
       "description": "Current Onewheel-community stories across every publishing topic.",
       "sourceCount": 131,
       "feedSourceCount": 129,
-      "articleCount": 1678,
+      "articleCount": 1680,
       "rssUrl": "/feeds/all.xml"
     },
     {
@@ -47,7 +47,7 @@
       "description": "YouTube, media feeds, podcasts, and riding videos.",
       "sourceCount": 65,
       "feedSourceCount": 65,
-      "articleCount": 691,
+      "articleCount": 693,
       "rssUrl": "/feeds/video.xml"
     },
     {
@@ -495,7 +495,7 @@
       "articleCount": 30,
       "sourceStatus": {
         "publisher": "unverified",
-        "endpoint": "not_found",
+        "endpoint": "rate_limited",
         "ingestion": "failed",
         "cache": "fallback",
         "content": "nonempty",
@@ -1209,11 +1209,11 @@
     },
     {
       "id": "fallmantech-1ir0tvi",
-      "title": "FallmanTech (Site feed)",
-      "displayName": "FallmanTech (Site feed)",
+      "title": "FallmanTech",
+      "displayName": "FallmanTech",
       "domain": "fallman.tech",
       "siteUrl": "https://fallman.tech/",
-      "feedUrl": "https://fallman.tech/feed",
+      "feedUrl": "https://fallman.tech/feed/",
       "deck": "onewheel",
       "kind": "feed",
       "sourcePlatform": "Publisher",
@@ -1221,13 +1221,13 @@
       "articleCount": 9,
       "sourceStatus": {
         "publisher": "unverified",
-        "endpoint": "fetch_failed",
-        "ingestion": "failed",
-        "cache": "fallback",
+        "endpoint": "valid_feed",
+        "ingestion": "succeeded",
+        "cache": "not_used",
         "content": "nonempty",
         "directoryOnly": false
       },
-      "fetchStatus": "cached_fallback"
+      "fetchStatus": "ok_nonempty"
     },
     {
       "id": "float-gang-1a19hmu",
@@ -2450,7 +2450,7 @@
       "kind": "video",
       "sourcePlatform": "YouTube",
       "hasFeed": true,
-      "articleCount": 80,
+      "articleCount": 82,
       "sourceStatus": {
         "publisher": "unverified",
         "endpoint": "valid_feed",
@@ -2970,6 +2970,48 @@
   ],
   "articles": [
     {
+      "id": "pvklv2-1mfabo8",
+      "title": "Would you ride your Onewheel here? #onewheel #trailriding #exploremore",
+      "description": "",
+      "contentHtml": "",
+      "url": "https://www.youtube.com/shorts/7XJpPcDtxX8",
+      "publishedAt": "2026-12-08T23:20:40.000Z",
+      "author": "Onewheel",
+      "videoId": "7XJpPcDtxX8",
+      "image": "https://i4.ytimg.com/vi/7XJpPcDtxX8/hqdefault.jpg",
+      "sourceId": "onewheel-youtube-feed-fm-6kqsk4",
+      "source": "Onewheel",
+      "sourceDomain": "youtube.com",
+      "sourceKind": "video",
+      "deck": "video",
+      "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCCZMFqngWIbTcX_zPWPIJkg",
+      "duplicateSourceIds": [
+        "onewheel-youtube-feed-fm-6kqsk4"
+      ],
+      "mergedItemCount": 1
+    },
+    {
+      "id": "qnp7ik-1mfabo8",
+      "title": "Have you ever taken your Onewheel camping? #onewheel #camping #roadtrip #lifehack #campinghacks",
+      "description": "",
+      "contentHtml": "",
+      "url": "https://www.youtube.com/shorts/NuxaZGsUKd4",
+      "publishedAt": "2026-12-08T22:36:19.000Z",
+      "author": "Onewheel",
+      "videoId": "NuxaZGsUKd4",
+      "image": "https://i3.ytimg.com/vi/NuxaZGsUKd4/hqdefault.jpg",
+      "sourceId": "onewheel-youtube-feed-fm-6kqsk4",
+      "source": "Onewheel",
+      "sourceDomain": "youtube.com",
+      "sourceKind": "video",
+      "deck": "video",
+      "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCCZMFqngWIbTcX_zPWPIJkg",
+      "duplicateSourceIds": [
+        "onewheel-youtube-feed-fm-6kqsk4"
+      ],
+      "mergedItemCount": 1
+    },
+    {
       "id": "1ne6zt9-1mfabo8",
       "title": "This or that? 🤷🏼‍♂️ #onewheel #escooter #holiday #shopping #xmas",
       "description": "",
@@ -3099,7 +3141,7 @@
     },
     {
       "id": "1bhd64x-1mfabo8",
-      "title": "We Modded a Mobility Scooter",
+      "title": "Onewheel Motor Swapped Mobility Scooter",
       "description": "In classic Antics and Mayhem fashion Kyle set his sights on modifying a mobility scooter to do things it wasn't designed for. Watch, learn, and enjoy the shenanigans. _____________________________ Check us out at www.Onewheel.com and grab yourself a board today! Onewheel Accessories: https://onewheel.com/pages/all-accessories DESTROY BOREDOM WITH US Instagram: https://www.instagram.com/onewheel/ TikTok: https://www.tiktok.com/@onewheel Twitter: https://twitter.com/rideonewheel?lang=en Facebook: https://www.facebook.com/OnewheelOfficial/ SUBSCRIBE TO THE ONEWHEEL NEWSLETTER https://onewheel.com/pages/newsletter-subscribe New to the channel? Check out some of our playlists! The Onewheel Podcast: https://youtube.com/playlist?list=PLwHhGWG1Ijyv_16ptqZQTD_1M_a3C22Ko Onewheel Shred Series: https://youtube.com/playlist?list=PLwHhGWG1IjysqE-qfjkd0JkU_ouoSLERC #onewheel #onewheelgt #onewheelpintx",
       "contentHtml": "<p>In classic Antics and Mayhem fashion Kyle set his sights on modifying a mobility scooter to do things it wasn&#39;t designed for. Watch, learn, and enjoy the shenanigans.<br><br>_____________________________<br>Check us out at www.Onewheel.com and grab yourself a board today!<br>Onewheel Accessories: https://onewheel.com/pages/all-accessories<br><br>DESTROY BOREDOM WITH US<br>Instagram: https://www.instagram.com/onewheel/<br>TikTok: https://www.tiktok.com/@onewheel<br>Twitter: https://twitter.com/rideonewheel?lang=en<br>Facebook: https://www.facebook.com/OnewheelOfficial/<br><br>SUBSCRIBE TO THE ONEWHEEL NEWSLETTER<br>https://onewheel.com/pages/newsletter-subscribe<br><br>New to the channel? Check out some of our playlists!<br><br>The Onewheel Podcast: https://youtube.com/playlist?list=PLwHhGWG1Ijyv_16ptqZQTD_1M_a3C22Ko<br><br>Onewheel Shred Series: https://youtube.com/playlist?list=PLwHhGWG1IjysqE-qfjkd0JkU_ouoSLERC<br><br><br>#onewheel #onewheelgt #onewheelpintx</p>",
       "url": "https://www.youtube.com/watch?v=au8PpIc55l8",
@@ -13675,13 +13717,15 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2022/04/Riding-the-Onewheel-Backwards-1024x536.jpg",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech (Site feed)",
+      "source": "FallmanTech",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed",
+      "feedUrl": "https://fallman.tech/feed/",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi"
+        "fallmantech-1ir0tvi",
+        "fallman-tech-onewheel-search-feed-1dn64sj",
+        "fallmantech-1dn64sj"
       ],
       "mergedItemCount": 4
     },
@@ -14083,13 +14127,15 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2026/08/image-1-1024x499.png",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech (Site feed)",
+      "source": "FallmanTech",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed",
+      "feedUrl": "https://fallman.tech/feed/",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi"
+        "fallmantech-1ir0tvi",
+        "fallman-tech-onewheel-search-feed-1dn64sj",
+        "fallmantech-1dn64sj"
       ],
       "mergedItemCount": 4
     },
@@ -14169,13 +14215,15 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2026/08/Race-for-the-Rail-Boards-history-vertical-v2.jpg",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech (Site feed)",
+      "source": "FallmanTech",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed",
+      "feedUrl": "https://fallman.tech/feed/",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi"
+        "fallmantech-1ir0tvi",
+        "fallman-tech-onewheel-search-feed-1dn64sj",
+        "fallmantech-1dn64sj"
       ],
       "mergedItemCount": 4
     },
@@ -14232,13 +14280,15 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2022/02/Onewheel-Wobble-1024x536.jpg",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech (Site feed)",
+      "source": "FallmanTech",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed",
+      "feedUrl": "https://fallman.tech/feed/",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi"
+        "fallmantech-1ir0tvi",
+        "fallman-tech-onewheel-search-feed-1dn64sj",
+        "fallmantech-1dn64sj"
       ],
       "mergedItemCount": 4
     },
@@ -14389,13 +14439,15 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2021/12/Onewheel-Pint-on-pavement-1024x310.jpg",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech (Site feed)",
+      "source": "FallmanTech",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed",
+      "feedUrl": "https://fallman.tech/feed/",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi"
+        "fallmantech-1ir0tvi",
+        "fallman-tech-onewheel-search-feed-1dn64sj",
+        "fallmantech-1dn64sj"
       ],
       "mergedItemCount": 4
     },
@@ -14455,13 +14507,15 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2026/07/image-4.png",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech (Site feed)",
+      "source": "FallmanTech",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed",
+      "feedUrl": "https://fallman.tech/feed/",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi"
+        "fallmantech-1ir0tvi",
+        "fallman-tech-onewheel-search-feed-1dn64sj",
+        "fallmantech-1dn64sj"
       ],
       "mergedItemCount": 4
     },
@@ -14497,13 +14551,15 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2026/07/image-2-1024x683.png",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech (Site feed)",
+      "source": "FallmanTech",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed",
+      "feedUrl": "https://fallman.tech/feed/",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi"
+        "fallmantech-1ir0tvi",
+        "fallman-tech-onewheel-search-feed-1dn64sj",
+        "fallmantech-1dn64sj"
       ],
       "mergedItemCount": 4
     },
@@ -14539,13 +14595,15 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2026/07/race-for-the-rail-picture.png",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech (Site feed)",
+      "source": "FallmanTech",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed",
+      "feedUrl": "https://fallman.tech/feed/",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi"
+        "fallmantech-1ir0tvi",
+        "fallman-tech-onewheel-search-feed-1dn64sj",
+        "fallmantech-1dn64sj"
       ],
       "mergedItemCount": 4
     },
@@ -14608,13 +14666,15 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2023/08/TSG-Pass-Pro-riding-on-field-1024x768.jpg",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech (Site feed)",
+      "source": "FallmanTech",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed",
+      "feedUrl": "https://fallman.tech/feed/",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi"
+        "fallmantech-1ir0tvi",
+        "fallman-tech-onewheel-search-feed-1dn64sj",
+        "fallmantech-1dn64sj"
       ],
       "mergedItemCount": 4
     },
@@ -20576,7 +20636,7 @@
       "feedUrl": "https://thesidewaysmovement.com/feed/",
       "duplicateSourceIds": [
         "the-sideways-movement-4mideq",
-        "10-the-sideways-movement-https-thesidewaysmovement-com-onewheel-blog-sites-4mideq",
+        "10-the-sideways-movement-https-thesidewaysmovement-com-onewheel-blog-sites-1031nqx",
         "the-sideways-movement-1031nqx"
       ],
       "mergedItemCount": 3
@@ -23067,7 +23127,7 @@
       "feedUrl": "https://thesidewaysmovement.com/feed/",
       "duplicateSourceIds": [
         "the-sideways-movement-4mideq",
-        "10-the-sideways-movement-https-thesidewaysmovement-com-onewheel-blog-sites-4mideq",
+        "10-the-sideways-movement-https-thesidewaysmovement-com-onewheel-blog-sites-1031nqx",
         "the-sideways-movement-1031nqx"
       ],
       "mergedItemCount": 3
@@ -33737,9 +33797,7 @@
       "feedUrl": "https://news.google.com/rss/search?ceid=US%3Aen&gl=US&hl=en-US&q=%22future+motion%22",
       "duplicateSourceIds": [
         "future-motion-google-news-ftx3vn",
-        "onewheel-google-news-xwe1wh",
-        "onewheel-google-news-1xmgk0a",
-        "onewheel-google-news-p1u7u8"
+        "onewheel-google-news-xwe1wh"
       ],
       "mergedItemCount": 3
     },
@@ -36257,27 +36315,6 @@
       "mergedItemCount": 4
     },
     {
-      "id": "g7fh15-1k6th9l",
-      "title": "Onewheel® Maker Future Motion Introduces Two Next Generation Products, Onewheel GT And Onewheel Pint X, Advancing Urban Transportation And Digital Boardsports - PR Newswire",
-      "description": "Onewheel® Maker Future Motion Introduces Two Next Generation Products, Onewheel GT And Onewheel Pint X, Advancing Urban Transportation And Digital Boardsports prnewswire.com",
-      "contentHtml": "<a href=\"https://news.google.com/rss/articles/CBMitgJBVV95cUxNUTRZeGtfblpUSmg5U0U5bXprZzN5RW5YbkFqa2pjMDVMSDlHZFAtTGdyTUlhREtlaEpsSFVWSE9Va1NoaU90R2VJRWVCMnBpRHVDZUNyTWh2TDRuWDNmdk16QmxONXFJRzU2UVVzMTJ4UWNjYU9xOC1BY1d5NWtEYTNmYWhmZHVWdnZPOEZyQkJuMlpXNEV4SU40VlZwUHVibTk0MTFCcDB0bXRCU08yeGR0ZVhJR1pyVVpoZDNmVGRwbTQ4Q1dXQ2FOVHU0VGJNY2tLYzFsMDAzamQwRzh1eUhWTzF4Yml1bHlkbW9CODB4d2o1dUJjZDJKakFKcUtjcURlaGVGc0ktblVfdDhDLTl2eEszNzZBYjV6TFBCa3htYktBNkNVMFhKSHpWcjd6eVhfQ0VR?oc=5\" target=\"_blank\">Onewheel® Maker Future Motion Introduces Two Next Generation Products, Onewheel GT And Onewheel Pint X, Advancing Urban Transportation And Digital Boardsports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">prnewswire.com</font>",
-      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNUTRZeGtfblpUSmg5U0U5bXprZzN5RW5YbkFqa2pjMDVMSDlHZFAtTGdyTUlhREtlaEpsSFVWSE9Va1NoaU90R2VJRWVCMnBpRHVDZUNyTWh2TDRuWDNmdk16QmxONXFJRzU2UVVzMTJ4UWNjYU9xOC1BY1d5NWtEYTNmYWhmZHVWdnZPOEZyQkJuMlpXNEV4SU40VlZwUHVibTk0MTFCcDB0bXRCU08yeGR0ZVhJR1pyVVpoZDNmVGRwbTQ4Q1dXQ2FOVHU0VGJNY2tLYzFsMDAzamQwRzh1eUhWTzF4Yml1bHlkbW9CODB4d2o1dUJjZDJKakFKcUtjcURlaGVGc0ktblVfdDhDLTl2eEszNzZBYjV6TFBCa3htYktBNkNVMFhKSHpWcjd6eVhfQ0VR?oc=5",
-      "publishedAt": "2021-10-27T07:00:00.000Z",
-      "author": "",
-      "videoId": "",
-      "image": "",
-      "sourceId": "future-motion-google-news-ftx3vn",
-      "source": "\"future motion\" - Google News",
-      "sourceDomain": "news.google.com",
-      "sourceKind": "feed",
-      "deck": "news",
-      "feedUrl": "https://news.google.com/rss/search?ceid=US%3Aen&gl=US&hl=en-US&q=%22future+motion%22",
-      "duplicateSourceIds": [
-        "future-motion-google-news-ftx3vn"
-      ],
-      "mergedItemCount": 2
-    },
-    {
       "id": "13wsk49-1k6th9l",
       "title": "Onewheel launches two new self-balancing electric boards, pushing physics to the limits - Electrek",
       "description": "Onewheel launches two new self-balancing electric boards, pushing physics to the limits electrek.co",
@@ -36323,6 +36360,27 @@
         "onewheel-google-news-p1u7u8"
       ],
       "mergedItemCount": 3
+    },
+    {
+      "id": "g7fh15-1k6th9l",
+      "title": "Onewheel® Maker Future Motion Introduces Two Next Generation Products, Onewheel GT And Onewheel Pint X, Advancing Urban Transportation And Digital Boardsports - PR Newswire",
+      "description": "Onewheel® Maker Future Motion Introduces Two Next Generation Products, Onewheel GT And Onewheel Pint X, Advancing Urban Transportation And Digital Boardsports prnewswire.com",
+      "contentHtml": "<a href=\"https://news.google.com/rss/articles/CBMitgJBVV95cUxNUTRZeGtfblpUSmg5U0U5bXprZzN5RW5YbkFqa2pjMDVMSDlHZFAtTGdyTUlhREtlaEpsSFVWSE9Va1NoaU90R2VJRWVCMnBpRHVDZUNyTWh2TDRuWDNmdk16QmxONXFJRzU2UVVzMTJ4UWNjYU9xOC1BY1d5NWtEYTNmYWhmZHVWdnZPOEZyQkJuMlpXNEV4SU40VlZwUHVibTk0MTFCcDB0bXRCU08yeGR0ZVhJR1pyVVpoZDNmVGRwbTQ4Q1dXQ2FOVHU0VGJNY2tLYzFsMDAzamQwRzh1eUhWTzF4Yml1bHlkbW9CODB4d2o1dUJjZDJKakFKcUtjcURlaGVGc0ktblVfdDhDLTl2eEszNzZBYjV6TFBCa3htYktBNkNVMFhKSHpWcjd6eVhfQ0VR?oc=5\" target=\"_blank\">Onewheel® Maker Future Motion Introduces Two Next Generation Products, Onewheel GT And Onewheel Pint X, Advancing Urban Transportation And Digital Boardsports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">prnewswire.com</font>",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNUTRZeGtfblpUSmg5U0U5bXprZzN5RW5YbkFqa2pjMDVMSDlHZFAtTGdyTUlhREtlaEpsSFVWSE9Va1NoaU90R2VJRWVCMnBpRHVDZUNyTWh2TDRuWDNmdk16QmxONXFJRzU2UVVzMTJ4UWNjYU9xOC1BY1d5NWtEYTNmYWhmZHVWdnZPOEZyQkJuMlpXNEV4SU40VlZwUHVibTk0MTFCcDB0bXRCU08yeGR0ZVhJR1pyVVpoZDNmVGRwbTQ4Q1dXQ2FOVHU0VGJNY2tLYzFsMDAzamQwRzh1eUhWTzF4Yml1bHlkbW9CODB4d2o1dUJjZDJKakFKcUtjcURlaGVGc0ktblVfdDhDLTl2eEszNzZBYjV6TFBCa3htYktBNkNVMFhKSHpWcjd6eVhfQ0VR?oc=5",
+      "publishedAt": "2021-10-27T07:00:00.000Z",
+      "author": "",
+      "videoId": "",
+      "image": "",
+      "sourceId": "future-motion-google-news-ftx3vn",
+      "source": "\"future motion\" - Google News",
+      "sourceDomain": "news.google.com",
+      "sourceKind": "feed",
+      "deck": "news",
+      "feedUrl": "https://news.google.com/rss/search?ceid=US%3Aen&gl=US&hl=en-US&q=%22future+motion%22",
+      "duplicateSourceIds": [
+        "future-motion-google-news-ftx3vn"
+      ],
+      "mergedItemCount": 2
     },
     {
       "id": "plmocs-1joxsrd",
@@ -40383,7 +40441,7 @@
       "title": "Latest",
       "url": "/feeds/all.xml",
       "sourceCount": 131,
-      "articleCount": 1678
+      "articleCount": 1680
     },
     {
       "id": "onewheel",
@@ -40404,7 +40462,7 @@
       "title": "Video + podcasts",
       "url": "/feeds/video.xml",
       "sourceCount": 65,
-      "articleCount": 691
+      "articleCount": 693
     },
     {
       "id": "gear",
