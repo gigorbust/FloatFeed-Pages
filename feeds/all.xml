@@ -5,7 +5,7 @@
     <description>Current Onewheel-community stories across every publishing topic.</description>
     <link>https://gigorbust.github.io/FloatFeed-Pages/</link>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://gigorbust.github.io/FloatFeed-Pages/feeds/all.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 00:45:17 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:43:17 GMT</lastBuildDate>
     <generator>FloatFeed static publisher</generator>
     <item>
       <title><![CDATA[Would you ride your Onewheel here? #onewheel #trailriding #exploremore]]></title>
@@ -3545,7 +3545,7 @@
 
 
       <dc:creator>Merve Atasever, Alfredo Reina Corona, Zhuochen Liu, Qingpei Li, Akshay Hitendra Shah, Hans Walker, Jyotirmoy V. Deshmukh, Rahul Jain</dc:creator>
-      <source url="https://export.arxiv.org/rss/cs.RO">cs.RO updates on arXiv.org</source>
+      <source url="https://export.arxiv.org/rss/cs.RO">cs.RO updates on arXiv.org (export.arxiv.org)</source>
     </item>
     <item>
       <title><![CDATA[Floatwheel atom water resistance?]]></title>
@@ -5782,14 +5782,14 @@
     <item>
       <title><![CDATA[Vesc Conversion Status (Rose/Mika)]]></title>
       <link>http://owforum.co.uk/topic/300/vesc-conversion-status-rose-mika</link>
-      <guid isPermaLink="false">67duel-s1ax57</guid>
+      <guid isPermaLink="false">67duel-lmaomx</guid>
       <pubDate>Mon, 10 Aug 2026 06:04:28 GMT</pubDate>
       <description><![CDATA[<p>Well, I&apos;m still alive!.... somehow So, how is my board doing? Well, actually! I haven&apos;t had many issues with it, and it&apos;s been fine. I re-did the o-rings on the axle, and I&apos;ve done some small tweaking to the foot hooks. Thanks and shoutout to VOW for the free foothook design, and Onewheel Parts for hooking me up with their quickies, those things are indestructible. Since last July, I&apos;ve had to replace my footpad sensor twice. Great, and I had to buy one for a higher price from someone else since StokedStock is no longer with us. I am now considering either a magnetic-style footpad, or using on</p>]]></description>
       <content:encoded><![CDATA[<p>Well, I'm still alive!....<br />&#10;somehow</p>&#10;<p>So, how is my board doing?<br />&#10;Well, actually! I haven't had many issues with it, and it's been fine. I re-did the o-rings on the axle, and I've done some small tweaking to the foot hooks. Thanks and shoutout to VOW for the free foothook design, and Onewheel Parts for hooking me up with their quickies, those things are indestructible.</p>&#10;<p>Since last July, I've had to replace my footpad sensor twice. Great, and I had to buy one for a higher price from someone else since StokedStock is no longer with us.<br />&#10;I am now considering either a magnetic-style footpad, or using one of those pressure sensors for car seats<br />&#10;755dcde4-1c46-4c86-ab43-61a56a8adf7a-image.png<br />&#10;(cursed)</p>&#10;<p>Apparently, the VESC peeps engineered a way to use a little magnet that you tie to your ankle as a way to activate and deactivate your footpad. It uses a mangetic sensor, and it's pretty neato<br />&#10;To dwell on this further later</p>&#10;<p>Troque Box is holding up, but i may need to 3D print a new battery box or shell out the cash for the torque box 2</p>&#10;<p>New tire too. The Thundercat didn't last as long as the previous tires, the sidewall probably gave out around mid-feb, lasting about 7-ish months before it would loose air. By the time I decided i was done re-airing the tire every few days, it was mid-june and the tire would go flat over the course of a 90 minute lecture.<br />&#10;6cf05611-0b05-4689-a09e-ad1ff232a66f-image.png</p>&#10;<p>I am going to replace the battery soon. 18s2p would be the easy and sensible route, but since I'm going to college near a major city now, I can actually go to group rides weekly!<br />&#10;<strong>THESE PEOPLE ARE FAST AND CRAZY AND I CAN BARELY KEEP UP</strong><br />&#10;but they are pretty cool<br />&#10;also I've found that while I have mellowed out in the past year or two and I'm not trying to hit 80-80 duty cycle, I'd like some more headroom. 26s1p was on the table for a bit because of my 120V Ennoid, but I was told that I'd have to charge my board no more than 4.09V, nullifying the need for the battery. 24s2p split pack scares the hell out of me (My old ride group had a couple split pack issues and one fire from one), and 24s2p with 18650 using a SuperSpeed Box would be VERY expensive, and with that kind of money, I'd already be going for the fifth option. Fourth Option was a 24s1P pack made for PintV, but my gut didn't like that one.<br />&#10;Fifth option?</p>&#10;<p>337e3d3f-33db-4d16-b73e-e5990ec3917c-image.png</p>&#10;<p>I may have gone a little insane since I last spoke here<br />&#10;Uhm..<br />&#10;I decided after talking with some engineering buddies I know and people who can handle money better than I can that spending more money now on a much better setup is worth it in the long term.<br />&#10;I am going to have to get a 150V Ennoid. I was told to contact Ennoid about seeing what can be done about my 120V, but apparently he's on vacation until next week, so I'll have to wait.</p>&#10;<p>30S1P on RS50 should give me similar range as my ME4T pack, but an exponentially more amount of the pucker factor in terms of raw power.<br />&#10;I'm still in shock that I'm even ORDERING a 30s1p pack, let alone going to install one.</p>&#10;<p>So, yay<br />&#10;Probably time to start looking at Leatt gear and to probably get life insurance.</p>&#10;<p>final notes?</p>&#10;<p>186c834d-f0da-4de3-ac53-985e67c0e6b5-image.png<br />&#10;Using the quickies from OneWheelParts, I'm designing a clip that bolts onto the unused holes so I can carry around the board like a duffel bag. Supposed to be a one day print, but my printer (Now a heavily modified SV08 which could honestly have it's own form post) is tempermental about ASA.<br />&#10;If I get it done tonight or tomorrow, I will share pictures</p>&#10;<p>i think i'm slowly going insane</p>]]></content:encoded>
 
 
       <dc:creator>LOAF</dc:creator>
-      <source url="https://owforum.co.uk/recent.rss">Onewheel Forum Recent</source>
+      <source url="https://owforum.co.uk/popular/alltime.rss">Popular Topics (owforum.co.uk)</source>
     </item>
     <item>
       <title><![CDATA[Just wasn't my day for this Onewheel Jump 😅😂]]></title>
@@ -10265,7 +10265,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2025/02/Onewheels-In-Snow.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement (Category)</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement</source>
     </item>
     <item>
       <title><![CDATA[Is Snowboarding Better Than Onewheel???]]></title>
@@ -11537,7 +11537,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2024/09/Onewheel-Maintenance.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement (Category)</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement</source>
     </item>
     <item>
       <title><![CDATA[Andrew Stroh rides the new Onewheel GTS and his thoughts on it. Winman’s 2024]]></title>
@@ -16421,7 +16421,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2022/12/3-ton-Arbor-Press-Onewheel-Bearing-Press-.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement (Category)</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement</source>
     </item>
     <item>
       <title><![CDATA[Floatwheel ADV, l’alternative au Onewheel ?]]></title>
@@ -16520,18 +16520,6 @@
       <source url="https://news.google.com/rss/search?q=%22onewheel%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">&quot;onewheel&quot; - Google News</source>
     </item>
     <item>
-      <title><![CDATA[Future Motion Refuses to Recall Onewheel Skateboards After Deaths - CNET]]></title>
-      <link>https://news.google.com/rss/articles/CBMipAFBVV95cUxNX1VYS2hSakl0dXYxOTBGaVRDUER5M0FZVlhyeWFNMzYzOUpfUV8yTWJNNjByMUcweTdHR3ZRb19Ta2lpMnktREFndDFYWko3T3VEQkdhSVFpQWwtdUMtZk5BWnFRcU1qSThmS2ViakYyaExJMFA5YkpGUG9QTi14X1BwZ0wwN1N0eFZqNGVNeFdLcW4tZXVORzluZjJsNHRBOW4xbw?oc=5</link>
-      <guid isPermaLink="false">1cu4ic6-1k6th9l</guid>
-      <pubDate>Fri, 18 Nov 2022 08:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Future Motion Refuses to Recall Onewheel Skateboards After Deaths cnet.com</p>]]></description>
-      <content:encoded><![CDATA[<a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxNX1VYS2hSakl0dXYxOTBGaVRDUER5M0FZVlhyeWFNMzYzOUpfUV8yTWJNNjByMUcweTdHR3ZRb19Ta2lpMnktREFndDFYWko3T3VEQkdhSVFpQWwtdUMtZk5BWnFRcU1qSThmS2ViakYyaExJMFA5YkpGUG9QTi14X1BwZ0wwN1N0eFZqNGVNeFdLcW4tZXVORzluZjJsNHRBOW4xbw?oc=5" target="_blank" rel="noopener noreferrer">Future Motion Refuses to Recall Onewheel Skateboards After Deaths</a>  cnet.com]]></content:encoded>
-
-
-
-      <source url="https://news.google.com/rss/search?ceid=US%3Aen&amp;gl=US&amp;hl=en-US&amp;q=%22future+motion%22">&quot;future motion&quot; - Google News</source>
-    </item>
-    <item>
       <title><![CDATA[How hard is it to ride a Onewheel? And are they safe for kids? - KSL News]]></title>
       <link>https://news.google.com/rss/articles/CBMisAFBVV95cUxPbnY3ZVJ3LTdHZFJwWWh3MnUzaGcwNm10dWoyelIxS2tEWHN0QkM5aVFWeWFsSnJVcVFTc1JsRFJzQi1hTE9KSGlXQmY5NWpEeERybElIVENiUFFFMkljcjIyQzFTdTZDRy02RTRiRWt5NnB3SGV3RXpvNmNXWnU0cS1JWGFnVEZKdm16alFkR3RBcjF5Mi1ORWcxaHNYcXlnc3czX0hWSmFiWW1XazR4cw?oc=5</link>
       <guid isPermaLink="false">qztwll-1joxsrd</guid>
@@ -16542,6 +16530,18 @@
 
 
       <source url="https://news.google.com/rss/search?q=%22onewheel%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">&quot;onewheel&quot; - Google News</source>
+    </item>
+    <item>
+      <title><![CDATA[Future Motion Refuses to Recall Onewheel Skateboards After Deaths - CNET]]></title>
+      <link>https://news.google.com/rss/articles/CBMipAFBVV95cUxNX1VYS2hSakl0dXYxOTBGaVRDUER5M0FZVlhyeWFNMzYzOUpfUV8yTWJNNjByMUcweTdHR3ZRb19Ta2lpMnktREFndDFYWko3T3VEQkdhSVFpQWwtdUMtZk5BWnFRcU1qSThmS2ViakYyaExJMFA5YkpGUG9QTi14X1BwZ0wwN1N0eFZqNGVNeFdLcW4tZXVORzluZjJsNHRBOW4xbw?oc=5</link>
+      <guid isPermaLink="false">1cu4ic6-1k6th9l</guid>
+      <pubDate>Fri, 18 Nov 2022 08:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Future Motion Refuses to Recall Onewheel Skateboards After Deaths cnet.com</p>]]></description>
+      <content:encoded><![CDATA[<a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxNX1VYS2hSakl0dXYxOTBGaVRDUER5M0FZVlhyeWFNMzYzOUpfUV8yTWJNNjByMUcweTdHR3ZRb19Ta2lpMnktREFndDFYWko3T3VEQkdhSVFpQWwtdUMtZk5BWnFRcU1qSThmS2ViakYyaExJMFA5YkpGUG9QTi14X1BwZ0wwN1N0eFZqNGVNeFdLcW4tZXVORzluZjJsNHRBOW4xbw?oc=5" target="_blank" rel="noopener noreferrer">Future Motion Refuses to Recall Onewheel Skateboards After Deaths</a>  cnet.com]]></content:encoded>
+
+
+
+      <source url="https://news.google.com/rss/search?ceid=US%3Aen&amp;gl=US&amp;hl=en-US&amp;q=%22future+motion%22">&quot;future motion&quot; - Google News</source>
     </item>
     <item>
       <title><![CDATA[Federal regulator issues warning for Santa Cruz-based Onewheel - Monterey Herald]]></title>
@@ -17513,7 +17513,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2022/02/Onewheel-Trial-Etiquette.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement (Category)</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement</source>
     </item>
     <item>
       <title><![CDATA[One Man's Treasure]]></title>
@@ -17969,7 +17969,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2021/10/Onewheel-Balance-Board-1.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement (Category)</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement</source>
     </item>
     <item>
       <title><![CDATA[WCGW if I ride my onewheel on some offroad trails while playing a saxophone?]]></title>
@@ -18269,7 +18269,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2022/02/How-Much-Does-A-Onewheel-Weigh.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement (Category)</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement</source>
     </item>
     <item>
       <title><![CDATA[Wheelistic - Lesie Touat -France]]></title>
@@ -18449,7 +18449,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2021/02/ChiBatterySystems-Chargers-and-Battery-Upgrade-For-Onewheel.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement (Category)</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement</source>
     </item>
     <item>
       <title><![CDATA[The Arborist]]></title>
@@ -18617,7 +18617,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2021/01/Waterproofing-Onewheel-Shoes.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement (Category)</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement</source>
     </item>
     <item>
       <title><![CDATA[Jack Mitrani]]></title>
@@ -18809,7 +18809,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/10/Installing-FlightFins-FlightFrame.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement (Category)</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement</source>
     </item>
     <item>
       <title><![CDATA[#2 SHRED SESSION AT : Lac du Salagou Onewheel trail France]]></title>
@@ -18857,7 +18857,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/09/Building-A-Onewheel-Fun-Box.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement (Category)</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement</source>
     </item>
     <item>
       <title><![CDATA[TFL x TFW Onewheel Group Ride Downtown Sacramento]]></title>
@@ -18929,7 +18929,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/08/Fluxskinz-Design-Your-Own-Onewheel-Sole-Tape-Grip-Art.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement (Category)</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement</source>
     </item>
     <item>
       <title><![CDATA[Subreddit Information & Discord Server]]></title>
@@ -18977,7 +18977,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/07/Onewheel-Rail-Badge-%E2%80%93-Logo-%E2%80%93-Emblem.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement (Category)</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement</source>
     </item>
     <item>
       <title><![CDATA[Female Onewheel Riders!!]]></title>
@@ -19109,7 +19109,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/05/Onewheel-Lights-Not-Working-%E2%80%93-Flickering.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement (Category)</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement</source>
     </item>
     <item>
       <title><![CDATA[Painting Your Onewheel Footpad]]></title>
@@ -19121,7 +19121,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/04/Wood-Stain-Painting-Your-Onewheel-Footpad.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement (Category)</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement</source>
     </item>
     <item>
       <title><![CDATA[$250 3d printed DIY Onewheel!]]></title>
@@ -19169,7 +19169,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2019/11/Onewheel-Blogs.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement (Category)</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement</source>
     </item>
     <item>
       <title><![CDATA[DIY OW Rim Assembly]]></title>
@@ -19217,7 +19217,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2019/08/Unboxing-And-First-Look-At-The-New-Onewheel-Pint-.jpg?resize=945%2C756&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement (Category)</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement</source>
     </item>
     <item>
       <title><![CDATA[Onewheel riders take sport to new level at Northstar - Sierra Sun]]></title>
@@ -19277,7 +19277,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2019/06/Early-Hands-On-Reviews-Of-The.jpg?resize=945%2C756&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement (Category)</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement</source>
     </item>
     <item>
       <title><![CDATA[Different Terrain You Can Ride On A Onewheel]]></title>
@@ -19289,7 +19289,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2019/05/Different-Terrain-You-Can-Ride-On-A-Onewheel.jpg?resize=945%2C756&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement (Category)</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement</source>
     </item>
     <item>
       <title><![CDATA[Hold my beer while ride a Onewheel with a samurai sword.]]></title>
@@ -19325,7 +19325,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2019/05/Why-You-Need-A-Onewheel-Pint.jpg?resize=945%2C756&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement (Category)</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement</source>
     </item>
     <item>
       <title><![CDATA[Onewheel+ XR Review - TechGearLab]]></title>

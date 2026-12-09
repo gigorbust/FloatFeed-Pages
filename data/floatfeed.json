@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09T00:45:17.077Z",
+  "generatedAt": "2026-12-09T06:43:17.759Z",
   "siteUrl": "https://gigorbust.github.io/FloatFeed-Pages/",
   "stats": {
-    "currentArticles": 336,
-    "archiveArticles": 1344
+    "currentArticles": 335,
+    "archiveArticles": 1345
   },
   "decks": [
     {
@@ -866,7 +866,7 @@
       "kind": "feed",
       "sourcePlatform": "Publisher",
       "hasFeed": true,
-      "articleCount": 227,
+      "articleCount": 228,
       "sourceStatus": {
         "publisher": "unverified",
         "endpoint": "valid_feed",
@@ -1143,8 +1143,8 @@
     },
     {
       "id": "cs-ro-updates-on-arxiv-org-nj0ygj",
-      "title": "cs.RO updates on arXiv.org",
-      "displayName": "cs.RO updates on arXiv.org",
+      "title": "cs.RO updates on arXiv.org (export.arxiv.org)",
+      "displayName": "cs.RO updates on arXiv.org (export.arxiv.org)",
       "domain": "export.arxiv.org",
       "siteUrl": "",
       "feedUrl": "https://export.arxiv.org/rss/cs.RO",
@@ -1155,13 +1155,13 @@
       "articleCount": 1,
       "sourceStatus": {
         "publisher": "unverified",
-        "endpoint": "valid_feed",
-        "ingestion": "succeeded",
-        "cache": "not_used",
+        "endpoint": "auth_or_robots_block",
+        "ingestion": "failed",
+        "cache": "fallback",
         "content": "nonempty",
         "directoryOnly": false
       },
-      "fetchStatus": "ok_nonempty"
+      "fetchStatus": "cached_fallback"
     },
     {
       "id": "east-ride-de-1mh6j40",
@@ -1319,8 +1319,8 @@
     },
     {
       "id": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "title": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
-      "displayName": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
+      "title": "Onewheel DIY Mods Archives - The Sideways Movement",
+      "displayName": "Onewheel DIY Mods Archives - The Sideways Movement",
       "domain": "thesidewaysmovement.com",
       "siteUrl": "https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/",
       "feedUrl": "https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/",
@@ -1331,18 +1331,18 @@
       "articleCount": 10,
       "sourceStatus": {
         "publisher": "unverified",
-        "endpoint": "fetch_failed",
-        "ingestion": "failed",
-        "cache": "fallback",
+        "endpoint": "valid_feed",
+        "ingestion": "succeeded",
+        "cache": "not_used",
         "content": "nonempty",
         "directoryOnly": false
       },
-      "fetchStatus": "cached_fallback"
+      "fetchStatus": "ok_nonempty"
     },
     {
       "id": "onewheel-tips-archives-the-sideways-movement-stokpg",
-      "title": "Onewheel Tips Archives - The Sideways Movement (Category)",
-      "displayName": "Onewheel Tips Archives - The Sideways Movement (Category)",
+      "title": "Onewheel Tips Archives - The Sideways Movement",
+      "displayName": "Onewheel Tips Archives - The Sideways Movement",
       "domain": "thesidewaysmovement.com",
       "siteUrl": "https://thesidewaysmovement.com/category/onewheel/onewheel-tips/",
       "feedUrl": "https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/",
@@ -1353,13 +1353,13 @@
       "articleCount": 10,
       "sourceStatus": {
         "publisher": "unverified",
-        "endpoint": "fetch_failed",
-        "ingestion": "failed",
-        "cache": "fallback",
+        "endpoint": "valid_feed",
+        "ingestion": "succeeded",
+        "cache": "not_used",
         "content": "nonempty",
         "directoryOnly": false
       },
-      "fetchStatus": "cached_fallback"
+      "fetchStatus": "ok_nonempty"
     },
     {
       "id": "pev-dev-latest-posts-1cj89fa",
@@ -1419,13 +1419,13 @@
       "articleCount": 3,
       "sourceStatus": {
         "publisher": "unverified",
-        "endpoint": "fetch_failed",
-        "ingestion": "failed",
-        "cache": "fallback",
+        "endpoint": "valid_feed",
+        "ingestion": "succeeded",
+        "cache": "not_used",
         "content": "nonempty",
         "directoryOnly": false
       },
-      "fetchStatus": "cached_fallback"
+      "fetchStatus": "ok_nonempty"
     },
     {
       "id": "uneroo-fr-181vp5c",
@@ -2959,7 +2959,7 @@
       "articleCount": 2,
       "sourceStatus": {
         "publisher": "unverified",
-        "endpoint": "auth_or_robots_block",
+        "endpoint": "fetch_failed",
         "ingestion": "failed",
         "cache": "fallback",
         "content": "nonempty",
@@ -2988,7 +2988,7 @@
       "duplicateSourceIds": [
         "onewheel-youtube-feed-fm-6kqsk4"
       ],
-      "mergedItemCount": 1
+      "mergedItemCount": 2
     },
     {
       "id": "qnp7ik-1mfabo8",
@@ -3009,7 +3009,7 @@
       "duplicateSourceIds": [
         "onewheel-youtube-feed-fm-6kqsk4"
       ],
-      "mergedItemCount": 1
+      "mergedItemCount": 2
     },
     {
       "id": "1ne6zt9-1mfabo8",
@@ -9666,14 +9666,13 @@
       "videoId": "",
       "image": "",
       "sourceId": "cs-ro-updates-on-arxiv-org-nj0ygj",
-      "source": "cs.RO updates on arXiv.org",
+      "source": "cs.RO updates on arXiv.org (export.arxiv.org)",
       "sourceDomain": "export.arxiv.org",
       "sourceKind": "feed",
       "deck": "onewheel",
       "feedUrl": "https://export.arxiv.org/rss/cs.RO",
       "duplicateSourceIds": [
-        "cs-ro-updates-on-arxiv-org-nj0ygj",
-        "cs-ro-updates-on-arxiv-org-mrldls"
+        "cs-ro-updates-on-arxiv-org-nj0ygj"
       ],
       "mergedItemCount": 2
     },
@@ -14074,7 +14073,7 @@
       "mergedItemCount": 3
     },
     {
-      "id": "67duel-s1ax57",
+      "id": "67duel-lmaomx",
       "title": "Vesc Conversion Status (Rose/Mika)",
       "description": "Well, I'm still alive!.... somehow So, how is my board doing? Well, actually! I haven't had many issues with it, and it's been fine. I re-did the o-rings on the axle, and I've done some small tweaking to the foot hooks. Thanks and shoutout to VOW for the free foothook design, and Onewheel Parts for hooking me up with their quickies, those things are indestructible. Since last July, I've had to replace my footpad sensor twice. Great, and I had to buy one for a higher price from someone else since StokedStock is no longer with us. I am now considering either a magnetic-style footpad, or using on",
       "contentHtml": "<p dir=\"auto\">Well, I'm still alive!....<br />\nsomehow</p>\n<p dir=\"auto\">So, how is my board doing?<br />\nWell, actually! I haven't had many issues with it, and it's been fine. I re-did the o-rings on the axle, and I've done some small tweaking to the foot hooks. Thanks and shoutout to VOW for the free foothook design, and Onewheel Parts for hooking me up with their quickies, those things are indestructible.</p>\n<p dir=\"auto\">Since last July, I've had to replace my footpad sensor twice. Great, and I had to buy one for a higher price from someone else since StokedStock is no longer with us.<br />\nI am now considering either a magnetic-style footpad, or using one of those pressure sensors for car seats<br />\n755dcde4-1c46-4c86-ab43-61a56a8adf7a-image.png<br />\n(cursed)</p>\n<p dir=\"auto\">Apparently, the VESC peeps engineered a way to use a little magnet that you tie to your ankle as a way to activate and deactivate your footpad. It uses a mangetic sensor, and it's pretty neato<br />\nTo dwell on this further later</p>\n<p dir=\"auto\">Troque Box is holding up, but i may need to 3D print a new battery box or shell out the cash for the torque box 2</p>\n<p dir=\"auto\">New tire too. The Thundercat didn't last as long as the previous tires, the sidewall probably gave out around mid-feb, lasting about 7-ish months before it would loose air. By the time I decided i was done re-airing the tire every few days, it was mid-june and the tire would go flat over the course of a 90 minute lecture.<br />\n6cf05611-0b05-4689-a09e-ad1ff232a66f-image.png</p>\n<p dir=\"auto\">I am going to replace the battery soon. 18s2p would be the easy and sensible route, but since I'm going to college near a major city now, I can actually go to group rides weekly!<br />\n<strong>THESE PEOPLE ARE FAST AND CRAZY AND I CAN BARELY KEEP UP</strong><br />\nbut they are pretty cool<br />\nalso I've found that while I have mellowed out in the past year or two and I'm not trying to hit 80-80 duty cycle, I'd like some more headroom. 26s1p was on the table for a bit because of my 120V Ennoid, but I was told that I'd have to charge my board no more than 4.09V, nullifying the need for the battery. 24s2p split pack scares the hell out of me (My old ride group had a couple split pack issues and one fire from one), and 24s2p with 18650 using a SuperSpeed Box would be VERY expensive, and with that kind of money, I'd already be going for the fifth option. Fourth Option was a 24s1P pack made for PintV, but my gut didn't like that one.<br />\nFifth option?</p>\n<p dir=\"auto\">337e3d3f-33db-4d16-b73e-e5990ec3917c-image.png</p>\n<p dir=\"auto\">I may have gone a little insane since I last spoke here<br />\nUhm..<br />\nI decided after talking with some engineering buddies I know and people who can handle money better than I can that spending more money now on a much better setup is worth it in the long term.<br />\nI am going to have to get a 150V Ennoid. I was told to contact Ennoid about seeing what can be done about my 120V, but apparently he's on vacation until next week, so I'll have to wait.</p>\n<p dir=\"auto\">30S1P on RS50 should give me similar range as my ME4T pack, but an exponentially more amount of the pucker factor in terms of raw power.<br />\nI'm still in shock that I'm even ORDERING a 30s1p pack, let alone going to install one.</p>\n<p dir=\"auto\">So, yay<br />\nProbably time to start looking at Leatt gear and to probably get life insurance.</p>\n<p dir=\"auto\">final notes?</p>\n<p dir=\"auto\">186c834d-f0da-4de3-ac53-985e67c0e6b5-image.png<br />\nUsing the quickies from OneWheelParts, I'm designing a clip that bolts onto the unused holes so I can carry around the board like a duffel bag. Supposed to be a one day print, but my printer (Now a heavily modified SV08 which could honestly have it's own form post) is tempermental about ASA.<br />\nIf I get it done tonight or tomorrow, I will share pictures</p>\n<p dir=\"auto\">i think i'm slowly going insane</p>",
@@ -14083,15 +14082,15 @@
       "author": "LOAF",
       "videoId": "",
       "image": "",
-      "sourceId": "onewheel-forum-recent-7x71yd",
-      "source": "Onewheel Forum Recent",
+      "sourceId": "popular-topics-li2s6i",
+      "source": "Popular Topics (owforum.co.uk)",
       "sourceDomain": "owforum.co.uk",
       "sourceKind": "feed",
       "deck": "community",
-      "feedUrl": "https://owforum.co.uk/recent.rss",
+      "feedUrl": "https://owforum.co.uk/popular/alltime.rss",
       "duplicateSourceIds": [
-        "onewheel-forum-recent-7x71yd",
-        "popular-topics-li2s6i"
+        "popular-topics-li2s6i",
+        "onewheel-forum-recent-7x71yd"
       ],
       "mergedItemCount": 3
     },
@@ -20636,7 +20635,7 @@
       "feedUrl": "https://thesidewaysmovement.com/feed/",
       "duplicateSourceIds": [
         "the-sideways-movement-4mideq",
-        "10-the-sideways-movement-https-thesidewaysmovement-com-onewheel-blog-sites-1031nqx",
+        "10-the-sideways-movement-https-thesidewaysmovement-com-onewheel-blog-sites-4mideq",
         "the-sideways-movement-1031nqx"
       ],
       "mergedItemCount": 3
@@ -22342,7 +22341,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2025/02/Onewheels-In-Snow.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-tips-archives-the-sideways-movement-stokpg",
-      "source": "Onewheel Tips Archives - The Sideways Movement (Category)",
+      "source": "Onewheel Tips Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -22350,7 +22349,9 @@
       "duplicateSourceIds": [
         "onewheel-tips-archives-the-sideways-movement-stokpg",
         "onewheel-tips-archives-the-sideways-movement-1e8oa5v",
-        "the-sideways-movement-4mideq"
+        "the-sideways-movement-4mideq",
+        "10-the-sideways-movement-https-thesidewaysmovement-com-onewheel-blog-sites-4mideq",
+        "the-sideways-movement-1031nqx"
       ],
       "mergedItemCount": 3
     },
@@ -23127,7 +23128,7 @@
       "feedUrl": "https://thesidewaysmovement.com/feed/",
       "duplicateSourceIds": [
         "the-sideways-movement-4mideq",
-        "10-the-sideways-movement-https-thesidewaysmovement-com-onewheel-blog-sites-1031nqx",
+        "10-the-sideways-movement-https-thesidewaysmovement-com-onewheel-blog-sites-4mideq",
         "the-sideways-movement-1031nqx"
       ],
       "mergedItemCount": 3
@@ -24706,7 +24707,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2024/09/Onewheel-Maintenance.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-tips-archives-the-sideways-movement-stokpg",
-      "source": "Onewheel Tips Archives - The Sideways Movement (Category)",
+      "source": "Onewheel Tips Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -33591,7 +33592,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2022/12/3-ton-Arbor-Press-Onewheel-Bearing-Press-.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "source": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
+      "source": "Onewheel DIY Mods Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -33777,29 +33778,7 @@
         "onewheel-google-news-p1u7u8",
         "future-motion-google-news-ftx3vn"
       ],
-      "mergedItemCount": 3
-    },
-    {
-      "id": "1cu4ic6-1k6th9l",
-      "title": "Future Motion Refuses to Recall Onewheel Skateboards After Deaths - CNET",
-      "description": "Future Motion Refuses to Recall Onewheel Skateboards After Deaths cnet.com",
-      "contentHtml": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNX1VYS2hSakl0dXYxOTBGaVRDUER5M0FZVlhyeWFNMzYzOUpfUV8yTWJNNjByMUcweTdHR3ZRb19Ta2lpMnktREFndDFYWko3T3VEQkdhSVFpQWwtdUMtZk5BWnFRcU1qSThmS2ViakYyaExJMFA5YkpGUG9QTi14X1BwZ0wwN1N0eFZqNGVNeFdLcW4tZXVORzluZjJsNHRBOW4xbw?oc=5\" target=\"_blank\">Future Motion Refuses to Recall Onewheel Skateboards After Deaths</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">cnet.com</font>",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX1VYS2hSakl0dXYxOTBGaVRDUER5M0FZVlhyeWFNMzYzOUpfUV8yTWJNNjByMUcweTdHR3ZRb19Ta2lpMnktREFndDFYWko3T3VEQkdhSVFpQWwtdUMtZk5BWnFRcU1qSThmS2ViakYyaExJMFA5YkpGUG9QTi14X1BwZ0wwN1N0eFZqNGVNeFdLcW4tZXVORzluZjJsNHRBOW4xbw?oc=5",
-      "publishedAt": "2022-11-18T08:00:00.000Z",
-      "author": "",
-      "videoId": "",
-      "image": "",
-      "sourceId": "future-motion-google-news-ftx3vn",
-      "source": "\"future motion\" - Google News",
-      "sourceDomain": "news.google.com",
-      "sourceKind": "feed",
-      "deck": "news",
-      "feedUrl": "https://news.google.com/rss/search?ceid=US%3Aen&gl=US&hl=en-US&q=%22future+motion%22",
-      "duplicateSourceIds": [
-        "future-motion-google-news-ftx3vn",
-        "onewheel-google-news-xwe1wh"
-      ],
-      "mergedItemCount": 3
+      "mergedItemCount": 4
     },
     {
       "id": "qztwll-1joxsrd",
@@ -33821,6 +33800,28 @@
         "onewheel-google-news-xwe1wh",
         "onewheel-google-news-1xmgk0a",
         "onewheel-google-news-p1u7u8"
+      ],
+      "mergedItemCount": 3
+    },
+    {
+      "id": "1cu4ic6-1k6th9l",
+      "title": "Future Motion Refuses to Recall Onewheel Skateboards After Deaths - CNET",
+      "description": "Future Motion Refuses to Recall Onewheel Skateboards After Deaths cnet.com",
+      "contentHtml": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNX1VYS2hSakl0dXYxOTBGaVRDUER5M0FZVlhyeWFNMzYzOUpfUV8yTWJNNjByMUcweTdHR3ZRb19Ta2lpMnktREFndDFYWko3T3VEQkdhSVFpQWwtdUMtZk5BWnFRcU1qSThmS2ViakYyaExJMFA5YkpGUG9QTi14X1BwZ0wwN1N0eFZqNGVNeFdLcW4tZXVORzluZjJsNHRBOW4xbw?oc=5\" target=\"_blank\">Future Motion Refuses to Recall Onewheel Skateboards After Deaths</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">cnet.com</font>",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX1VYS2hSakl0dXYxOTBGaVRDUER5M0FZVlhyeWFNMzYzOUpfUV8yTWJNNjByMUcweTdHR3ZRb19Ta2lpMnktREFndDFYWko3T3VEQkdhSVFpQWwtdUMtZk5BWnFRcU1qSThmS2ViakYyaExJMFA5YkpGUG9QTi14X1BwZ0wwN1N0eFZqNGVNeFdLcW4tZXVORzluZjJsNHRBOW4xbw?oc=5",
+      "publishedAt": "2022-11-18T08:00:00.000Z",
+      "author": "",
+      "videoId": "",
+      "image": "",
+      "sourceId": "future-motion-google-news-ftx3vn",
+      "source": "\"future motion\" - Google News",
+      "sourceDomain": "news.google.com",
+      "sourceKind": "feed",
+      "deck": "news",
+      "feedUrl": "https://news.google.com/rss/search?ceid=US%3Aen&gl=US&hl=en-US&q=%22future+motion%22",
+      "duplicateSourceIds": [
+        "future-motion-google-news-ftx3vn",
+        "onewheel-google-news-xwe1wh"
       ],
       "mergedItemCount": 3
     },
@@ -33956,9 +33957,12 @@
       "deck": "news",
       "feedUrl": "https://news.google.com/rss/search?ceid=US%3Aen&gl=US&hl=en-US&q=%22future+motion%22",
       "duplicateSourceIds": [
-        "future-motion-google-news-ftx3vn"
+        "future-motion-google-news-ftx3vn",
+        "onewheel-google-news-xwe1wh",
+        "onewheel-google-news-1xmgk0a",
+        "onewheel-google-news-p1u7u8"
       ],
-      "mergedItemCount": 2
+      "mergedItemCount": 3
     },
     {
       "id": "119sooa-1joxsrd",
@@ -35604,7 +35608,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2022/02/Onewheel-Trial-Etiquette.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-tips-archives-the-sideways-movement-stokpg",
-      "source": "Onewheel Tips Archives - The Sideways Movement (Category)",
+      "source": "Onewheel Tips Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -36437,7 +36441,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2021/10/Onewheel-Balance-Board-1.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "source": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
+      "source": "Onewheel DIY Mods Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -36982,7 +36986,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2022/02/How-Much-Does-A-Onewheel-Weigh.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-tips-archives-the-sideways-movement-stokpg",
-      "source": "Onewheel Tips Archives - The Sideways Movement (Category)",
+      "source": "Onewheel Tips Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -37303,7 +37307,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2021/02/ChiBatterySystems-Chargers-and-Battery-Upgrade-For-Onewheel.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "source": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
+      "source": "Onewheel DIY Mods Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -37598,7 +37602,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2021/01/Waterproofing-Onewheel-Shoes.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "source": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
+      "source": "Onewheel DIY Mods Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -37941,7 +37945,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/10/Installing-FlightFins-FlightFrame.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "source": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
+      "source": "Onewheel DIY Mods Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -38026,7 +38030,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/09/Building-A-Onewheel-Fun-Box.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "source": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
+      "source": "Onewheel DIY Mods Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -38153,7 +38157,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/08/Fluxskinz-Design-Your-Own-Onewheel-Sole-Tape-Grip-Art.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "source": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
+      "source": "Onewheel DIY Mods Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -38249,7 +38253,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/07/Onewheel-Rail-Badge-%E2%80%93-Logo-%E2%80%93-Emblem.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "source": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
+      "source": "Onewheel DIY Mods Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -38505,7 +38509,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/05/Onewheel-Lights-Not-Working-%E2%80%93-Flickering.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "source": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
+      "source": "Onewheel DIY Mods Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -38513,7 +38517,8 @@
       "duplicateSourceIds": [
         "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
         "onewheel-diy-mods-archives-the-sideways-movement-15w4pkd",
-        "onewheel-tips-archives-the-sideways-movement-stokpg"
+        "onewheel-tips-archives-the-sideways-movement-stokpg",
+        "onewheel-tips-archives-the-sideways-movement-1e8oa5v"
       ],
       "mergedItemCount": 3
     },
@@ -38528,7 +38533,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/04/Wood-Stain-Painting-Your-Onewheel-Footpad.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "source": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
+      "source": "Onewheel DIY Mods Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -38617,7 +38622,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2019/11/Onewheel-Blogs.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-tips-archives-the-sideways-movement-stokpg",
-      "source": "Onewheel Tips Archives - The Sideways Movement (Category)",
+      "source": "Onewheel Tips Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -38704,7 +38709,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2019/08/Unboxing-And-First-Look-At-The-New-Onewheel-Pint-.jpg?resize=945%2C756&ssl=1",
       "sourceId": "onewheel-tips-archives-the-sideways-movement-stokpg",
-      "source": "Onewheel Tips Archives - The Sideways Movement (Category)",
+      "source": "Onewheel Tips Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -38816,7 +38821,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2019/06/Early-Hands-On-Reviews-Of-The.jpg?resize=945%2C756&ssl=1",
       "sourceId": "onewheel-tips-archives-the-sideways-movement-stokpg",
-      "source": "Onewheel Tips Archives - The Sideways Movement (Category)",
+      "source": "Onewheel Tips Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -38838,7 +38843,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2019/05/Different-Terrain-You-Can-Ride-On-A-Onewheel.jpg?resize=945%2C756&ssl=1",
       "sourceId": "onewheel-tips-archives-the-sideways-movement-stokpg",
-      "source": "Onewheel Tips Archives - The Sideways Movement (Category)",
+      "source": "Onewheel Tips Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -38906,7 +38911,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2019/05/Why-You-Need-A-Onewheel-Pint.jpg?resize=945%2C756&ssl=1",
       "sourceId": "onewheel-tips-archives-the-sideways-movement-stokpg",
-      "source": "Onewheel Tips Archives - The Sideways Movement (Category)",
+      "source": "Onewheel Tips Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
