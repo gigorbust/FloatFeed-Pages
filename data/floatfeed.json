@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-09T06:43:17.759Z",
+  "generatedAt": "2026-12-09T12:36:52.252Z",
   "siteUrl": "https://gigorbust.github.io/FloatFeed-Pages/",
   "stats": {
-    "currentArticles": 335,
+    "currentArticles": 336,
     "archiveArticles": 1345
   },
   "decks": [
@@ -14,7 +14,7 @@
       "description": "Current Onewheel-community stories across every publishing topic.",
       "sourceCount": 131,
       "feedSourceCount": 129,
-      "articleCount": 1680,
+      "articleCount": 1681,
       "rssUrl": "/feeds/all.xml"
     },
     {
@@ -25,7 +25,7 @@
       "description": "Primary FloatFeed lane: Onewheel, Floatwheel, EUC, e-skate, VESC, and rider culture.",
       "sourceCount": 15,
       "feedSourceCount": 14,
-      "articleCount": 124,
+      "articleCount": 125,
       "rssUrl": "/feeds/onewheel.xml"
     },
     {
@@ -1143,8 +1143,8 @@
     },
     {
       "id": "cs-ro-updates-on-arxiv-org-nj0ygj",
-      "title": "cs.RO updates on arXiv.org (export.arxiv.org)",
-      "displayName": "cs.RO updates on arXiv.org (export.arxiv.org)",
+      "title": "cs.RO updates on arXiv.org",
+      "displayName": "cs.RO updates on arXiv.org",
       "domain": "export.arxiv.org",
       "siteUrl": "",
       "feedUrl": "https://export.arxiv.org/rss/cs.RO",
@@ -1152,16 +1152,16 @@
       "kind": "feed",
       "sourcePlatform": "Publisher",
       "hasFeed": true,
-      "articleCount": 1,
+      "articleCount": 2,
       "sourceStatus": {
         "publisher": "unverified",
-        "endpoint": "auth_or_robots_block",
-        "ingestion": "failed",
-        "cache": "fallback",
+        "endpoint": "valid_feed",
+        "ingestion": "succeeded",
+        "cache": "not_used",
         "content": "nonempty",
         "directoryOnly": false
       },
-      "fetchStatus": "cached_fallback"
+      "fetchStatus": "ok_nonempty"
     },
     {
       "id": "east-ride-de-1mh6j40",
@@ -2969,6 +2969,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "poxcjx-1gekltp",
+      "title": "EMPIRE: Explicit Manipulation Planning as a Learnable Intermediate Representation for Egocentric Hand-Motion Forecasting",
+      "description": "arXiv:2608.22449v2 Announce Type: replace Abstract: Forecasting dexterous hand motions from egocentric observations is fundamental to intelligent interactive systems. Existing VLM-based methods typically map observations directly to future motions, overlooking the underlying manipulation process that governs hand-object interactions. Moreover, end-to-end optimization couples manipulation learning with motion synthesis, causing motion-generation gradients to interfere with the pre-learned manipulation-aware representations. To overcome these limitations, we propose EMPIRE, a two-stage framework",
+      "contentHtml": "arXiv:2608.22449v2 Announce Type: replace \nAbstract: Forecasting dexterous hand motions from egocentric observations is fundamental to intelligent interactive systems. Existing VLM-based methods typically map observations directly to future motions, overlooking the underlying manipulation process that governs hand-object interactions. Moreover, end-to-end optimization couples manipulation learning with motion synthesis, causing motion-generation gradients to interfere with the pre-learned manipulation-aware representations. To overcome these limitations, we propose EMPIRE, a two-stage framework that introduces Explicit Manipulation Planning as an Intermediate Representation for Egocentric hand-motion forecasting. Stage I: Learn to Plan. EMPIRE first learns explicit manipulation plans from multimodal context to capture the progression of hand-object interactions. Stage II: Learn to Act. A motion generator synthesizes future bimanual hand motions conditioned on frozen planner representations, preventing motion-generation gradients from affecting manipulation planning. To support our method, we further construct EMPIRE-651K, a bimanual hand-motion forecasting dataset comprising 650,910 training windows across 111 tasks, each paired with an explicit per-hand manipulation plan. Under identical training and evaluation protocols, EMPIRE achieves state-of-the-art forecasting accuracy, with an MPJPE of 84.53 mm and a finger-relative error of 38.97mm. We release the code and dataset at https://github.com/wangwen-banban/EMPIRE.",
+      "url": "https://arxiv.org/abs/2608.22449",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "author": "Wen Wang, Ruibing Hou, Hong Chang, Shiguang Shan, Xilin Chen",
+      "videoId": "",
+      "image": "",
+      "sourceId": "cs-ro-updates-on-arxiv-org-nj0ygj",
+      "source": "cs.RO updates on arXiv.org",
+      "sourceDomain": "export.arxiv.org",
+      "sourceKind": "feed",
+      "deck": "onewheel",
+      "feedUrl": "https://export.arxiv.org/rss/cs.RO",
+      "duplicateSourceIds": [
+        "cs-ro-updates-on-arxiv-org-nj0ygj",
+        "cs-ro-updates-on-arxiv-org-mrldls"
+      ],
+      "mergedItemCount": 2
+    },
     {
       "id": "pvklv2-1mfabo8",
       "title": "Would you ride your Onewheel here? #onewheel #trailriding #exploremore",
@@ -9666,13 +9688,14 @@
       "videoId": "",
       "image": "",
       "sourceId": "cs-ro-updates-on-arxiv-org-nj0ygj",
-      "source": "cs.RO updates on arXiv.org (export.arxiv.org)",
+      "source": "cs.RO updates on arXiv.org",
       "sourceDomain": "export.arxiv.org",
       "sourceKind": "feed",
       "deck": "onewheel",
       "feedUrl": "https://export.arxiv.org/rss/cs.RO",
       "duplicateSourceIds": [
-        "cs-ro-updates-on-arxiv-org-nj0ygj"
+        "cs-ro-updates-on-arxiv-org-nj0ygj",
+        "cs-ro-updates-on-arxiv-org-mrldls"
       ],
       "mergedItemCount": 2
     },
@@ -30868,11 +30891,11 @@
       "mergedItemCount": 3
     },
     {
-      "id": "1he8fki-1joxsrd",
-      "title": "Onewheel electric skateboards recalled after multiple reports of death, injury - FOX19 | Cincinnati",
-      "description": "Onewheel electric skateboards recalled after multiple reports of death, injury FOX19 | Cincinnati",
-      "contentHtml": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPMDlDRDBmdDFjU1gteFJLMVd0Y2tTcE5VanpOYWdUNjdZelZ2eTlUMmNSRVBsZ0dmajhJQkZKN0JHbUMtZ3NkRE1xYk1UNk1zQTY2dHJ3bGl4SG9KYXF2Q1R2b2FJRlNJb1Y5VGxqa01nSDNKWVJUdzNRckpIYXhzRFItWDlRLWFBY29qWVZPOWVWSjlOYzdpVzNTQ2VPc24xUTVLS0stckc5MDdV0gHAAUFVX3lxTFBIWXhvQnM4R3J0ZlhvU2VNN05SQklYdDZWTk5XRWVySlcyeWp1N0FvSjM2SUVucDVhcGZ3bllCWHJ1ZXBvZHpUTko2SFJTa1V0TWxtZEYtLXQ4Ymd6aE5lVURtcFEtcGNNSEhlZklBYjc0eVo0TlFQbThhR1VnRzB6TzZ1VThUTUM4MWMybE51RXRFVFdKaGU1OERodWpqRllmeHVGQ1BXQTUyclBXLWdweWdxSHpUT1J2S1dZSGJBSw?oc=5\" target=\"_blank\">Onewheel electric skateboards recalled after multiple reports of death, injury</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FOX19 | Cincinnati</font>",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMDlDRDBmdDFjU1gteFJLMVd0Y2tTcE5VanpOYWdUNjdZelZ2eTlUMmNSRVBsZ0dmajhJQkZKN0JHbUMtZ3NkRE1xYk1UNk1zQTY2dHJ3bGl4SG9KYXF2Q1R2b2FJRlNJb1Y5VGxqa01nSDNKWVJUdzNRckpIYXhzRFItWDlRLWFBY29qWVZPOWVWSjlOYzdpVzNTQ2VPc24xUTVLS0stckc5MDdV0gHAAUFVX3lxTFBIWXhvQnM4R3J0ZlhvU2VNN05SQklYdDZWTk5XRWVySlcyeWp1N0FvSjM2SUVucDVhcGZ3bllCWHJ1ZXBvZHpUTko2SFJTa1V0TWxtZEYtLXQ4Ymd6aE5lVURtcFEtcGNNSEhlZklBYjc0eVo0TlFQbThhR1VnRzB6TzZ1VThUTUM4MWMybE51RXRFVFdKaGU1OERodWpqRllmeHVGQ1BXQTUyclBXLWdweWdxSHpUT1J2S1dZSGJBSw?oc=5",
+      "id": "1ate0jg-1joxsrd",
+      "title": "After 4 deaths, Onewheel electric skateboards recalled for crash hazards - SILive.com",
+      "description": "After 4 deaths, Onewheel electric skateboards recalled for crash hazards SILive.com",
+      "contentHtml": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPUTI5Mm0zUU1SUmVpSm5ZVEVMUThVdnVXako0cU1SWWZtZUpoaVFhMHJGS19MNFNKLVZyNlVjb1BxMmRaSWRLeVpwZzBUYjlvUW9rX3dOcTFGeHgxUTdNZUNIVk5GSXpyWjd3VWQxX2dQdUxNVjU1QXJoSGpWcmpDYnk4LW03eGpzd3U0R0tVWGpoSEIzWTZFSUkzQWRQWVVjV0s0X2w3cnFPVG1LOFdha2JB0gHGAUFVX3lxTE9fZDVSYjZ1T3kzcGpacHhLOXN5YXY5NlRaMVU0NHpxWTJEQlFQNUNsdzZhTDlGU3VQNks3YnRhNHhqZVdKd2dfSHc5Q0tNQkwzeXJnVDhwcXgxV0p0UzRtbmRySTdzdzVxbTBYWXpZNzhUSXBOakhpN2dtYkNmMFgwbVZ0YUdUWHdDV0NPZjdLQ2JzU0VId0V6UFZONlgzeEdJaFpvcmNRdnVXaVE1RFBCc0twMGlWS05wMW1QVFJsajFCUWZNQQ?oc=5\" target=\"_blank\">After 4 deaths, Onewheel electric skateboards recalled for crash hazards</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SILive.com</font>",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUTI5Mm0zUU1SUmVpSm5ZVEVMUThVdnVXako0cU1SWWZtZUpoaVFhMHJGS19MNFNKLVZyNlVjb1BxMmRaSWRLeVpwZzBUYjlvUW9rX3dOcTFGeHgxUTdNZUNIVk5GSXpyWjd3VWQxX2dQdUxNVjU1QXJoSGpWcmpDYnk4LW03eGpzd3U0R0tVWGpoSEIzWTZFSUkzQWRQWVVjV0s0X2w3cnFPVG1LOFdha2JB?oc=5",
       "publishedAt": "2023-10-01T07:00:00.000Z",
       "author": "",
       "videoId": "",
@@ -30891,11 +30914,11 @@
       "mergedItemCount": 3
     },
     {
-      "id": "1ate0jg-1joxsrd",
-      "title": "After 4 deaths, Onewheel electric skateboards recalled for crash hazards - SILive.com",
-      "description": "After 4 deaths, Onewheel electric skateboards recalled for crash hazards SILive.com",
-      "contentHtml": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPUTI5Mm0zUU1SUmVpSm5ZVEVMUThVdnVXako0cU1SWWZtZUpoaVFhMHJGS19MNFNKLVZyNlVjb1BxMmRaSWRLeVpwZzBUYjlvUW9rX3dOcTFGeHgxUTdNZUNIVk5GSXpyWjd3VWQxX2dQdUxNVjU1QXJoSGpWcmpDYnk4LW03eGpzd3U0R0tVWGpoSEIzWTZFSUkzQWRQWVVjV0s0X2w3cnFPVG1LOFdha2JB0gHGAUFVX3lxTE9fZDVSYjZ1T3kzcGpacHhLOXN5YXY5NlRaMVU0NHpxWTJEQlFQNUNsdzZhTDlGU3VQNks3YnRhNHhqZVdKd2dfSHc5Q0tNQkwzeXJnVDhwcXgxV0p0UzRtbmRySTdzdzVxbTBYWXpZNzhUSXBOakhpN2dtYkNmMFgwbVZ0YUdUWHdDV0NPZjdLQ2JzU0VId0V6UFZONlgzeEdJaFpvcmNRdnVXaVE1RFBCc0twMGlWS05wMW1QVFJsajFCUWZNQQ?oc=5\" target=\"_blank\">After 4 deaths, Onewheel electric skateboards recalled for crash hazards</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SILive.com</font>",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUTI5Mm0zUU1SUmVpSm5ZVEVMUThVdnVXako0cU1SWWZtZUpoaVFhMHJGS19MNFNKLVZyNlVjb1BxMmRaSWRLeVpwZzBUYjlvUW9rX3dOcTFGeHgxUTdNZUNIVk5GSXpyWjd3VWQxX2dQdUxNVjU1QXJoSGpWcmpDYnk4LW03eGpzd3U0R0tVWGpoSEIzWTZFSUkzQWRQWVVjV0s0X2w3cnFPVG1LOFdha2JB?oc=5",
+      "id": "1he8fki-1joxsrd",
+      "title": "Onewheel electric skateboards recalled after multiple reports of death, injury - FOX19 | Cincinnati",
+      "description": "Onewheel electric skateboards recalled after multiple reports of death, injury FOX19 | Cincinnati",
+      "contentHtml": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPMDlDRDBmdDFjU1gteFJLMVd0Y2tTcE5VanpOYWdUNjdZelZ2eTlUMmNSRVBsZ0dmajhJQkZKN0JHbUMtZ3NkRE1xYk1UNk1zQTY2dHJ3bGl4SG9KYXF2Q1R2b2FJRlNJb1Y5VGxqa01nSDNKWVJUdzNRckpIYXhzRFItWDlRLWFBY29qWVZPOWVWSjlOYzdpVzNTQ2VPc24xUTVLS0stckc5MDdV0gHAAUFVX3lxTFBIWXhvQnM4R3J0ZlhvU2VNN05SQklYdDZWTk5XRWVySlcyeWp1N0FvSjM2SUVucDVhcGZ3bllCWHJ1ZXBvZHpUTko2SFJTa1V0TWxtZEYtLXQ4Ymd6aE5lVURtcFEtcGNNSEhlZklBYjc0eVo0TlFQbThhR1VnRzB6TzZ1VThUTUM4MWMybE51RXRFVFdKaGU1OERodWpqRllmeHVGQ1BXQTUyclBXLWdweWdxSHpUT1J2S1dZSGJBSw?oc=5\" target=\"_blank\">Onewheel electric skateboards recalled after multiple reports of death, injury</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FOX19 | Cincinnati</font>",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMDlDRDBmdDFjU1gteFJLMVd0Y2tTcE5VanpOYWdUNjdZelZ2eTlUMmNSRVBsZ0dmajhJQkZKN0JHbUMtZ3NkRE1xYk1UNk1zQTY2dHJ3bGl4SG9KYXF2Q1R2b2FJRlNJb1Y5VGxqa01nSDNKWVJUdzNRckpIYXhzRFItWDlRLWFBY29qWVZPOWVWSjlOYzdpVzNTQ2VPc24xUTVLS0stckc5MDdV0gHAAUFVX3lxTFBIWXhvQnM4R3J0ZlhvU2VNN05SQklYdDZWTk5XRWVySlcyeWp1N0FvSjM2SUVucDVhcGZ3bllCWHJ1ZXBvZHpUTko2SFJTa1V0TWxtZEYtLXQ4Ymd6aE5lVURtcFEtcGNNSEhlZklBYjc0eVo0TlFQbThhR1VnRzB6TzZ1VThUTUM4MWMybE51RXRFVFdKaGU1OERodWpqRllmeHVGQ1BXQTUyclBXLWdweWdxSHpUT1J2S1dZSGJBSw?oc=5",
       "publishedAt": "2023-10-01T07:00:00.000Z",
       "author": "",
       "videoId": "",
@@ -40446,14 +40469,14 @@
       "title": "Latest",
       "url": "/feeds/all.xml",
       "sourceCount": 131,
-      "articleCount": 1680
+      "articleCount": 1681
     },
     {
       "id": "onewheel",
       "title": "ONEWHEEL FEED",
       "url": "/feeds/onewheel.xml",
       "sourceCount": 15,
-      "articleCount": 124
+      "articleCount": 125
     },
     {
       "id": "news",
