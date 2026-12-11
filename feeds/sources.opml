@@ -2,7 +2,7 @@
 <opml version="2.0">
   <head>
     <title>FloatFeed Sources</title>
-    <dateCreated>Fri, 11 Dec 2026 12:36:41 GMT</dateCreated>
+    <dateCreated>Fri, 11 Dec 2026 18:33:06 GMT</dateCreated>
   </head>
   <body>
     <outline text="feed | recovered_from_paid_only_surface | DIY / Open Source / Onewheel Alternatives AI Feed" title="feed | recovered_from_paid_only_surface | DIY / Open Source / Onewheel Alternatives AI Feed">
@@ -58,8 +58,8 @@
       <outline text="Reddit r/Onewheel_FL (new)" title="Reddit r/Onewheel_FL (new)" type="rss" xmlUrl="https://www.reddit.com/r/Onewheel_FL/new/.rss" htmlUrl="https://www.reddit.com/r/Onewheel_FL/new" />
       <outline text="Reddit r/OnewheelGT (top)" title="Reddit r/OnewheelGT (top)" type="rss" xmlUrl="https://www.reddit.com/r/OnewheelGT/top/.rss?t=day" htmlUrl="https://www.reddit.com/r/OnewheelGT/top?t=day" />
       <outline text="Reddit r/wheel (top)" title="Reddit r/wheel (top)" type="rss" xmlUrl="https://www.reddit.com/r/wheel/top/.rss?t=day" htmlUrl="https://www.reddit.com/r/wheel/top?t=day" />
-      <outline text="Onewheel DIY Mods Archives - The Sideways Movement" title="Onewheel DIY Mods Archives - The Sideways Movement" type="rss" xmlUrl="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/" htmlUrl="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/" />
-      <outline text="Onewheel Tips Archives - The Sideways Movement" title="Onewheel Tips Archives - The Sideways Movement" type="rss" xmlUrl="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/" htmlUrl="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/" />
+      <outline text="Onewheel DIY Mods Archives - The Sideways Movement (Category)" title="Onewheel DIY Mods Archives - The Sideways Movement (Category)" type="rss" xmlUrl="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/" htmlUrl="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/" />
+      <outline text="Onewheel Tips Archives - The Sideways Movement (Category)" title="Onewheel Tips Archives - The Sideways Movement (Category)" type="rss" xmlUrl="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/" htmlUrl="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/" />
     </outline>
     <outline text="feed | cached_fallback | feed | portable_sources | ONEWHEEL FEED | list-1264927333211308032" title="feed | cached_fallback | feed | portable_sources | ONEWHEEL FEED | list-1264927333211308032">
       <outline text="Reddit r/BaltimoreOnewheel" title="Reddit r/BaltimoreOnewheel" type="rss" xmlUrl="https://www.reddit.com/r/BaltimoreOnewheel/.rss" htmlUrl="https://www.reddit.com/r/BaltimoreOnewheel/top?t=day" />
@@ -181,6 +181,7 @@
       <outline text="Electrek" title="Electrek" type="rss" xmlUrl="https://electrek.co/feed/" htmlUrl="https://electrek.co/" />
       <outline text="Frontiers in Neurorobotics | New and Recent Articles (journal.frontiersin.org)" title="Frontiers in Neurorobotics | New and Recent Articles (journal.frontiersin.org)" type="rss" xmlUrl="http://journal.frontiersin.org/journal/neurorobotics/rss" htmlUrl="https://www.frontiersin.org/journals/neurorobotics" />
       <outline text="Law360: Technology" title="Law360: Technology" type="rss" xmlUrl="https://www.law360.com/technology/rss" htmlUrl="https://www.law360.com/technology?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=section" />
+      <outline text="MobileSyrup" title="MobileSyrup" type="rss" xmlUrl="https://mobilesyrup.com/feed/" htmlUrl="https://mobilesyrup.com/" />
       <outline text="PCMag Australia" title="PCMag Australia" type="rss" xmlUrl="https://au.pcmag.com/feed.xml" htmlUrl="https://au.pcmag.com/" />
       <outline text="RetailWire* (retailwire.com)" title="RetailWire* (retailwire.com)" type="rss" xmlUrl="http://www.retailwire.com/rss/091.xml" htmlUrl="https://retailwire.com/" />
       <outline text="TREND HUNTER - The Latest Trends (trendhunter.com)" title="TREND HUNTER - The Latest Trends (trendhunter.com)" type="rss" xmlUrl="https://www.trendhunter.com/rss" htmlUrl="https://www.trendhunter.com/" />
@@ -276,9 +277,6 @@
     </outline>
     <outline text="website_discovery | blocked_or_unreachable | website_discovery | historical_or_candidate | manual_rss_sources | manual_rss_sources" title="website_discovery | blocked_or_unreachable | website_discovery | historical_or_candidate | manual_rss_sources | manual_rss_sources">
       <outline text="Midwest Onewheel (midwestonewheel.com) (midwestonewheel.com)" title="Midwest Onewheel (midwestonewheel.com) (midwestonewheel.com)" type="rss" xmlUrl="https://www.midwestonewheel.com/?format=rss" htmlUrl="https://www.midwestonewheel.com/?format=rss" />
-    </outline>
-    <outline text="feed | ok_nonempty | feed | recovered_from_paid_only_surface | Onewheel AI Feed" title="feed | ok_nonempty | feed | recovered_from_paid_only_surface | Onewheel AI Feed">
-      <outline text="MobileSyrup" title="MobileSyrup" type="rss" xmlUrl="https://mobilesyrup.com/feed" htmlUrl="https://mobilesyrup.com/" />
     </outline>
     <outline text="feed | directory_only | feed | historical_or_candidate | public.manual_rss_sources | public.manual_rss_sources.discovered_feed_url | manual_rss_sources | public.manual_rss_sources | public.manual_rss_sources.discovered_feed_url | manual_rss_sources" title="feed | directory_only | feed | historical_or_candidate | public.manual_rss_sources | public.manual_rss_sources.discovered_feed_url | manual_rss_sources | public.manual_rss_sources | public.manual_rss_sources.discovered_feed_url | manual_rss_sources">
       <outline text="OneRadWheel - Onewheel" title="OneRadWheel - Onewheel" type="rss" xmlUrl="https://oneradwheel.com/feed" htmlUrl="https://oneradwheel.com/" />

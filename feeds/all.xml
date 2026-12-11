@@ -5,8 +5,20 @@
     <description>Current Onewheel-community stories across every publishing topic.</description>
     <link>https://gigorbust.github.io/FloatFeed-Pages/</link>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://gigorbust.github.io/FloatFeed-Pages/feeds/all.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 11 Dec 2026 12:36:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:33:05 GMT</lastBuildDate>
     <generator>FloatFeed static publisher</generator>
+    <item>
+      <title><![CDATA[The Cozy Collection is Live😎 thefloatlife.com]]></title>
+      <link>https://www.youtube.com/shorts/FumKuL__i4g</link>
+      <guid isPermaLink="false">ju3rh2-14o2nhz</guid>
+      <pubDate>Fri, 11 Dec 2026 16:59:05 GMT</pubDate>
+      <description><![CDATA[<p><img src="https://i3.ytimg.com/vi/FumKuL__i4g/hqdefault.jpg" alt="" /></p>]]></description>
+      <content:encoded><![CDATA[<p><img src="https://i3.ytimg.com/vi/FumKuL__i4g/hqdefault.jpg" alt="" /></p>]]></content:encoded>
+      <media:thumbnail url="https://i3.ytimg.com/vi/FumKuL__i4g/hqdefault.jpg" />
+      <media:content medium="video"><media:player url="https://www.youtube.com/watch?v=FumKuL__i4g" /></media:content>
+      <dc:creator>The Float Life</dc:creator>
+      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCJDddEUqK26B0soFP23fvmA">The Float Life</source>
+    </item>
     <item>
       <title><![CDATA[EXWAY ADV ULTRA electric skateboard review]]></title>
       <link>https://www.youtube.com/watch?v=ygLj8bloIG0</link>
@@ -121,7 +133,7 @@
       <guid isPermaLink="false">1v8aces-1czfdl1</guid>
       <pubDate>Mon, 07 Dec 2026 18:55:00 GMT</pubDate>
       <description><![CDATA[<p>VESC Tool 8.00 has gone through significant updates of UI and underlying technologies (Qt 6). These updates are very welcome, but bring with them some unavoidable compatibility breakages of the Refloat UI in VESC Tool. The release is planned for January. Most of the breakage can be fixed via an update to Refloat (which was made to mostly work on both VESC Tool 7.00 and 8.00, prioritizing 8.00 as it’s the future). For a full list of what’s been found broken, see the list below. One major problem that can’t be fixed is that the Automatic, Board and Shared Backups (in Refloat UI → Settings) store</p>]]></description>
-      <content:encoded><![CDATA[<p>VESC Tool 8.00 has gone through significant updates of UI and underlying technologies (Qt 6). These updates are very welcome, but bring with them some unavoidable compatibility breakages of the Refloat UI in VESC Tool. The release is planned for January.</p>&#10;<p>Most of the breakage can be fixed via an update to Refloat (which was made to mostly work on both VESC Tool 7.00 and 8.00, prioritizing 8.00 as it’s the future). For a full list of what’s been found broken, see the list below.</p>&#10;<p>One major problem that can’t be fixed is that the Automatic, Board and Shared Backups (in Refloat UI → <img src="https://pev.dev/images/emoji/twitter/gear.png?v=15" title=":gear:" alt=":gear:" width="20" height="20" /> Settings) stored on VESC Tool 7.00 can’t be read on VESC Tool 8.00.</p>&#10;<h2><a href="https://pev.dev/#p-6584-fixes-for-refloat-1" target="_blank" rel="noopener noreferrer"></a>Fixes for Refloat</h2>&#10;<p>Versions 1.3.2 and 1.2.4 (for those who don’t want to move to 1.3 due to tune differences) will be released.</p>&#10;<p><em>Minor note: Due to a change in how backups are stored, if you downgrade from 1.3.2 to anything but 1.2.4, the backups won’t be readable.</em></p>&#10;<p>1.3.2 will be available to install from the Package Store. 1.2.4 can’t go there, you’ll need to download it and install from a file.</p>&#10;<p>Betas are linked below, please help test these if you can, there’s very little time.</p>&#10;<h2><a href="https://pev.dev/#p-6584-tldr-what-to-do-2" target="_blank" rel="noopener noreferrer"></a>TL;DR What to do</h2>&#10;<p>To fix the (for the most part minor) UI breakage, update to 1.3.2 or 1.2.4.</p>&#10;<p>Regarding automatic config restore after upgrading:</p>&#10;<ul>&#10;<li>If you are on 1.3, <strong>you are fine</strong>, your config will restore automatically <strong>as long as you update to 1.3.2 before 1.4</strong>.</li>&#10;<li>If you are on 1.2 or lower, once VESC Tool 8.00 hits you, you’ll need to do a manual Backup / Restore when updating to 1.3+. To avoid this, install 1.2.4 first (if already on 1.2, it’ll work even with VESC Tool 8.00), then the config restore will work again.</li>&#10;</ul>&#10;<p><em>Note: Updating patch versions (last digit increments, e.g. 1.3.1 → 1.3.2) doesn’t reset the config, you are safe to do these at any time.</em></p>&#10;<h2><a href="https://pev.dev/#p-6584-your-manual-backups-in-refloat-ui-3" target="_blank" rel="noopener noreferrer"></a>Your manual backups in Refloat UI</h2>&#10;<p><strong>If you have a Board or Shared Backup that’s valuable to you:</strong></p>&#10;<ul>&#10;<li>If on 1.3, update to Refloat 1.3.2 before your VESC Tool is updated, apply the backup and save it again.</li>&#10;<li>Or store it as an XML (apply it and then <code>Save XML</code>) before updating your VESC Tool (or having it updated automatically).</li>&#10;</ul>&#10;<h2><a href="https://pev.dev/#p-6584-how-to-backup-and-restore-4" target="_blank" rel="noopener noreferrer"></a>How to backup and restore</h2>&#10;<ol>&#10;<li>Use the <code>Backup Configs</code> / <code>Restore Configs</code> buttons on the Start Page. iPhone users should prefer this. Make sure Refloat Cfg is loaded in the top bar before using the buttons.</li>&#10;<li>Use the XML backups: Refloat Cfg → <code>[...]</code> → <code>Save XML</code> / <code>Load XML</code> (on 7.00: make sure to type the .xml extension in the name when saving, 8.00 adds it automatically).</li>&#10;</ol>&#10;<h2><a href="https://pev.dev/#p-6584-list-of-found-refloat-bugs-on-vesc-tool-800-5" target="_blank" rel="noopener noreferrer"></a>List of found Refloat bugs on VESC Tool 8.00</h2>&#10;<p>In addition to the 8.00 breakage listed below, a few minor Refloat bugs have been found and fixed, details in release notes.</p>&#10;<h3><a href="https://pev.dev/#p-6584-major-6" target="_blank" rel="noopener noreferrer"></a>Major</h3>&#10;<ul>&#10;<li>Board, Shared and Automatic Backups show no differences to the current config and the restore offered automatically after a package update is skipped as well. Board Backups made with VESC Tool 7.00 are lost, and can’t be recovered. Tunes work, except the point below.</li>&#10;<li>Tune buttons don’t update after saving or erasing a tune, or after writing the config.</li>&#10;</ul>&#10;<h3><a href="https://pev.dev/#p-6584-minor-7" target="_blank" rel="noopener noreferrer"></a>Minor</h3>&#10;<ul>&#10;<li>The new package version dialog doesn’t show when on the Start page (it’d show on the Refloat UI page but most users won’t be as fast to switch), only a dimmed background overlay is shown which requires dismissing via the Back button.</li>&#10;<li>Realtime plot: panning, zooming and the cursor don’t work.</li>&#10;<li>Realtime plot: On the series scaling panel (long-press a series in the hamburger button list) moving the slider doesn’t untick “A” and the slider stays grey.</li>&#10;<li>“Convert from 1.2” doesn’t update the differences or the Restore/Apply button, and opening it again shows the old values.</li>&#10;</ul>&#10;<h2><a href="https://pev.dev/#p-6584-beta-releases-8" target="_blank" rel="noopener noreferrer"></a>Beta releases</h2>&#10;<p><a href="https://github.com/lukash/refloat/releases/tag/v1.3.2-beta1" target="_blank" rel="noopener noreferrer">Refloat 1.3.2-beta1</a><br />&#10;<a href="https://github.com/lukash/refloat/releases/tag/v1.2.4-beta1" target="_blank" rel="noopener noreferrer">Refloat 1.2.4-beta1</a></p>&#10;<h2><a href="https://pev.dev/#p-6584-whats-good-about-the-new-tool-9" target="_blank" rel="noopener noreferrer"></a>What’s good about the new Tool?</h2>&#10;<p>The UI has gotten a complete overhaul. The improvements in the UI introduced more robust mechanisms for config handling which I’ve taken advantage of. Config handling should now be much more robust and consistent, Refloat UI configs are now completely separate from the Refloat Cfg tab and should accurately represent the actual config loaded in the board.</p>&#10;<p>The reconnect time (after a board disconnect) has been increased and can now be configured in the settings to up to 1 hour.</p>&#10;<p>I’ve also taken the opportunity to improve a few more things:</p>&#10;<ul>&#10;<li>I’ve made Bluetooth on Android about 1.7x faster during high traffic situations (connecting, installing packages, flashing firmware). At the cost of some battery it can be permanently enabled in the options.</li>&#10;<li>Package UI loading was sped up to be much faster.</li>&#10;<li>An option was added to open the Refloat UI after connecting.</li>&#10;</ul>&#10;<h2><a href="https://pev.dev/#p-6584-support-refloat-10" target="_blank" rel="noopener noreferrer"></a>Support Refloat</h2>&#10;<p>Refloat is free. Please help fund the project and give something in return. While I love to do it, I need to get paid for my work just like everyone else: <a href="https://riddimrider.one/donate/" target="_blank" rel="noopener noreferrer">donate</a></p>&#10;            <p><small>1 post - 1 participant</small></p>&#10;            <p><a href="https://pev.dev/t/vesc-8-00-release-and-refloat-disruption/3075" target="_blank" rel="noopener noreferrer">Read full topic</a></p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>VESC Tool 8.00 has gone through significant updates of UI and underlying technologies (Qt 6). These updates are very welcome, but bring with them some unavoidable compatibility breakages of the Refloat UI in VESC Tool. The release is planned for January.</p>&#10;<p>Most of the breakage can be fixed via an update to Refloat (which was made to mostly work on both VESC Tool 7.00 and 8.00, prioritizing 8.00 as it’s the future). For a full list of what’s been found broken, see the list below.</p>&#10;<p>One major problem that can’t be fixed is that the Automatic, Board and Shared Backups (in Refloat UI → <img src="https://pev.dev/images/emoji/twitter/gear.png?v=15" title=":gear:" alt=":gear:" width="20" height="20" /> Settings) stored on VESC Tool 7.00 can’t be read on VESC Tool 8.00.</p>&#10;<h2><a href="https://pev.dev/#p-6584-fixes-for-refloat-1" target="_blank" rel="noopener noreferrer"></a>Fixes for Refloat</h2>&#10;<p>Versions 1.3.2 and 1.2.4 (for those who don’t want to move to 1.3 due to tune differences) will be released.</p>&#10;<p><em>Minor note: Due to a change in how backups are stored, if you downgrade from 1.3.2 to anything but 1.2.4, the backups won’t be readable.</em></p>&#10;<p>1.3.2 will be available to install from the Package Store. 1.2.4 can’t go there, you’ll need to download it and install from a file.</p>&#10;<p>Betas are linked below, please help test these if you can, there’s very little time.</p>&#10;<h2><a href="https://pev.dev/#p-6584-tldr-what-to-do-2" target="_blank" rel="noopener noreferrer"></a>TL;DR What to do</h2>&#10;<p>To fix the (for the most part minor) UI breakage, update to 1.3.2 or 1.2.4.</p>&#10;<p>Regarding automatic config restore after upgrading:</p>&#10;<ul>&#10;<li>If you are on 1.3, <strong>you are fine</strong>, your config will restore automatically <strong>as long as you update to 1.3.2 before 1.4</strong>.</li>&#10;<li>If you are on 1.2 or lower, once VESC Tool 8.00 hits you, you’ll need to do a manual Backup / Restore when updating to 1.3+. To avoid this, install 1.2.4 first (if already on 1.2, it’ll work even with VESC Tool 8.00), then the config restore will work again.</li>&#10;</ul>&#10;<p><em>Note: Updating patch versions (last digit increments, e.g. 1.3.1 → 1.3.2) doesn’t reset the config, you are safe to do these at any time.</em></p>&#10;<h2><a href="https://pev.dev/#p-6584-your-manual-backups-in-refloat-ui-3" target="_blank" rel="noopener noreferrer"></a>Your manual backups in Refloat UI</h2>&#10;<p><strong>If you have a Board or Shared Backup that’s valuable to you:</strong></p>&#10;<ul>&#10;<li>If on 1.3, update to Refloat 1.3.2 before your VESC Tool is updated, apply the backup and save it again.</li>&#10;<li>Or store it as an XML (apply it and then <code>Save XML</code>) before updating your VESC Tool (or having it updated automatically).</li>&#10;</ul>&#10;<h2><a href="https://pev.dev/#p-6584-how-to-backup-and-restore-4" target="_blank" rel="noopener noreferrer"></a>How to backup and restore</h2>&#10;<ol>&#10;<li>Use the <code>Backup Configs</code> / <code>Restore Configs</code> buttons on the Start Page. iPhone users should prefer this. Make sure Refloat Cfg is loaded in the top bar before using the buttons.</li>&#10;<li>Use the XML backups: Refloat Cfg → <code>[...]</code> → <code>Save XML</code> / <code>Load XML</code> (on 7.00: make sure to type the .xml extension in the name when saving, 8.00 adds it automatically).</li>&#10;</ol>&#10;<h2><a href="https://pev.dev/#p-6584-list-of-found-refloat-bugs-on-vesc-tool-800-5" target="_blank" rel="noopener noreferrer"></a>List of found Refloat bugs on VESC Tool 8.00</h2>&#10;<p>In addition to the 8.00 breakage listed below, a few minor Refloat bugs have been found and fixed, details in release notes.</p>&#10;<h3><a href="https://pev.dev/#p-6584-major-6" target="_blank" rel="noopener noreferrer"></a>Major</h3>&#10;<ul>&#10;<li>Board, Shared and Automatic Backups show no differences to the current config and the restore offered automatically after a package update is skipped as well. Board Backups made with VESC Tool 7.00 are lost, and can’t be recovered. Tunes work, except the point below.</li>&#10;<li>Tune buttons don’t update after saving or erasing a tune, or after writing the config.</li>&#10;</ul>&#10;<h3><a href="https://pev.dev/#p-6584-minor-7" target="_blank" rel="noopener noreferrer"></a>Minor</h3>&#10;<ul>&#10;<li>The new package version dialog doesn’t show when on the Start page (it’d show on the Refloat UI page but most users won’t be as fast to switch), only a dimmed background overlay is shown which requires dismissing via the Back button.</li>&#10;<li>Realtime plot: panning, zooming and the cursor don’t work.</li>&#10;<li>Realtime plot: On the series scaling panel (long-press a series in the hamburger button list) moving the slider doesn’t untick “A” and the slider stays grey.</li>&#10;<li>“Convert from 1.2” doesn’t update the differences or the Restore/Apply button, and opening it again shows the old values.</li>&#10;</ul>&#10;<h2><a href="https://pev.dev/#p-6584-beta-releases-8" target="_blank" rel="noopener noreferrer"></a>Beta releases</h2>&#10;<p><a href="https://github.com/lukash/refloat/releases/tag/v1.3.2-beta1" target="_blank" rel="noopener noreferrer">Refloat 1.3.2-beta1</a><br />&#10;<a href="https://github.com/lukash/refloat/releases/tag/v1.2.4-beta1" target="_blank" rel="noopener noreferrer">Refloat 1.2.4-beta1</a></p>&#10;<h2><a href="https://pev.dev/#p-6584-whats-good-about-the-new-tool-9" target="_blank" rel="noopener noreferrer"></a>What’s good about the new Tool?</h2>&#10;<p>The UI has gotten a complete overhaul. The improvements in the UI introduced more robust mechanisms for config handling which I’ve taken advantage of. Config handling should now be much more robust and consistent, Refloat UI configs are now completely separate from the Refloat Cfg tab and should accurately represent the actual config loaded in the board.</p>&#10;<p>The reconnect time (after a board disconnect) has been increased and can now be configured in the settings to up to 1 hour.</p>&#10;<p>I’ve also taken the opportunity to improve a few more things:</p>&#10;<ul>&#10;<li>I’ve made Bluetooth on Android about 1.7x faster during high traffic situations (connecting, installing packages, flashing firmware). At the cost of some battery it can be permanently enabled in the options.</li>&#10;<li>Package UI loading was sped up to be much faster.</li>&#10;<li>An option was added to open the Refloat UI after connecting.</li>&#10;</ul>&#10;<h2><a href="https://pev.dev/#p-6584-known-issues-10" target="_blank" rel="noopener noreferrer"></a>Known issues</h2>&#10;<ul>&#10;<li>The Refloat UI only correctly renders in vertical resolution aspect ratio. VESC Tool desktop now shows the UI in a horizontal layout, which doesn’t work correctly. A proper fix is to support different aspect ratios in Refloat UI, which is a big task to tackle.</li>&#10;</ul>&#10;<h2><a href="https://pev.dev/#p-6584-support-refloat-11" target="_blank" rel="noopener noreferrer"></a>Support Refloat</h2>&#10;<p>Refloat is free. Please help fund the project and give something in return. While I love to do it, I need to get paid for my work just like everyone else: <a href="https://riddimrider.one/donate/" target="_blank" rel="noopener noreferrer">donate</a></p>&#10;            <p><small>1 post - 1 participant</small></p>&#10;            <p><a href="https://pev.dev/t/vesc-8-00-release-and-refloat-disruption/3075" target="_blank" rel="noopener noreferrer">Read full topic</a></p>]]></content:encoded>
 
 
       <dc:creator>@riddimrider</dc:creator>
@@ -452,6 +464,18 @@
       <source url="https://news.google.com/rss/search?q=%22onewheel%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">&quot;onewheel&quot; - Google News</source>
     </item>
     <item>
+      <title><![CDATA[Onewheel Black Friday Sale: Lowest Prices Ever on Onewheel - PR Newswire]]></title>
+      <link>https://news.google.com/rss/articles/CBMiswFBVV95cUxPcTlNWlA4c2VFQTZ2MXI0b1NVNnlfUG9kdVVRcEhkcklEd01ORHJ4QVFQOW43dEE3U1ZFMW9MY3pIby0wbEdjUHRyYzRCRjBIb1lHZGNHUHZsWngwWHZjRDJHWmZJSkNSUlRhZ25UNkQwS3lGeFBBU09Sc0FPUll2V0ZrSU1LUVliRElJSkY3ZHg2eHJXYm5rU1dJbXBKTzA3RGp4d1lXZEk0S21VeFpfUmlwUQ?oc=5</link>
+      <guid isPermaLink="false">eandde-1joxsrd</guid>
+      <pubDate>Thu, 26 Nov 2026 13:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Onewheel Black Friday Sale: Lowest Prices Ever on Onewheel PR Newswire</p>]]></description>
+      <content:encoded><![CDATA[<a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPcTlNWlA4c2VFQTZ2MXI0b1NVNnlfUG9kdVVRcEhkcklEd01ORHJ4QVFQOW43dEE3U1ZFMW9MY3pIby0wbEdjUHRyYzRCRjBIb1lHZGNHUHZsWngwWHZjRDJHWmZJSkNSUlRhZ25UNkQwS3lGeFBBU09Sc0FPUll2V0ZrSU1LUVliRElJSkY3ZHg2eHJXYm5rU1dJbXBKTzA3RGp4d1lXZEk0S21VeFpfUmlwUQ?oc=5" target="_blank" rel="noopener noreferrer">Onewheel Black Friday Sale: Lowest Prices Ever on Onewheel</a>  PR Newswire]]></content:encoded>
+
+
+
+      <source url="https://news.google.com/rss/search?q=%22onewheel%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">&quot;onewheel&quot; - Google News</source>
+    </item>
+    <item>
       <title><![CDATA[Onewheel Black Friday Sale: Lowest Prices Ever on Onewheel - Arizona Daily Star]]></title>
       <link>https://news.google.com/rss/articles/CBMioAFBVV95cUxOOHJDLTBZajA4emZxN0ExVHVCTXlyTGZLRndVYWZFY25FMVRPSk5yaEx3aGdmQnJKZWp4MFJidmlXeVBIM0RrMFgzbnJyQ0ZPUWpZSndKOS0wUzJTS1BNRHprZDZYeWVPeFEtMXNmeWU5QmhCUTVjckpnRjg1ZDlQQWFtMTFySFVUdGYzTXktTlEwanNMb0tqZEJ3VmZtQXN6?oc=5</link>
       <guid isPermaLink="false">1cq98sh-1joxsrd</guid>
@@ -470,18 +494,6 @@
       <pubDate>Thu, 26 Nov 2026 13:00:00 GMT</pubDate>
       <description><![CDATA[<p>Onewheel Black Friday Sale: Lowest Prices Ever on Onewheel Morningstar</p>]]></description>
       <content:encoded><![CDATA[<a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxOX3BaN1JBRWZmQjRxMGl0MXVJQVh0VGdkRXRSOVpPT2o3eEV3TDh6Vm15Tm4wNEpKd0c5N1J1b1lLaGNhakVlUWR6WVVTVEwtOTJHcnVQdDZub2hXaHUxaExvRi1aT3BBcU9MX2FaQ2x0bElpd1pycHJrWHFicHowV0F1UEx1X2c4anozUllEVjlITWRGNVB2SkIydk5VZjlfTlpjXzlNY2NiM3UzOXg2SmxzdmI4ZmdUaXc?oc=5" target="_blank" rel="noopener noreferrer">Onewheel Black Friday Sale: Lowest Prices Ever on Onewheel</a>  Morningstar]]></content:encoded>
-
-
-
-      <source url="https://news.google.com/rss/search?q=%22onewheel%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">&quot;onewheel&quot; - Google News</source>
-    </item>
-    <item>
-      <title><![CDATA[Onewheel Black Friday Sale: Lowest Prices Ever on Onewheel - PR Newswire]]></title>
-      <link>https://news.google.com/rss/articles/CBMiswFBVV95cUxPcTlNWlA4c2VFQTZ2MXI0b1NVNnlfUG9kdVVRcEhkcklEd01ORHJ4QVFQOW43dEE3U1ZFMW9MY3pIby0wbEdjUHRyYzRCRjBIb1lHZGNHUHZsWngwWHZjRDJHWmZJSkNSUlRhZ25UNkQwS3lGeFBBU09Sc0FPUll2V0ZrSU1LUVliRElJSkY3ZHg2eHJXYm5rU1dJbXBKTzA3RGp4d1lXZEk0S21VeFpfUmlwUQ?oc=5</link>
-      <guid isPermaLink="false">eandde-1joxsrd</guid>
-      <pubDate>Thu, 26 Nov 2026 13:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Onewheel Black Friday Sale: Lowest Prices Ever on Onewheel PR Newswire</p>]]></description>
-      <content:encoded><![CDATA[<a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPcTlNWlA4c2VFQTZ2MXI0b1NVNnlfUG9kdVVRcEhkcklEd01ORHJ4QVFQOW43dEE3U1ZFMW9MY3pIby0wbEdjUHRyYzRCRjBIb1lHZGNHUHZsWngwWHZjRDJHWmZJSkNSUlRhZ25UNkQwS3lGeFBBU09Sc0FPUll2V0ZrSU1LUVliRElJSkY3ZHg2eHJXYm5rU1dJbXBKTzA3RGp4d1lXZEk0S21VeFpfUmlwUQ?oc=5" target="_blank" rel="noopener noreferrer">Onewheel Black Friday Sale: Lowest Prices Ever on Onewheel</a>  PR Newswire]]></content:encoded>
 
 
 
@@ -10337,7 +10349,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2025/02/Onewheels-In-Snow.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[Is Snowboarding Better Than Onewheel???]]></title>
@@ -11609,7 +11621,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2024/09/Onewheel-Maintenance.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[Andrew Stroh rides the new Onewheel GTS and his thoughts on it. Winman’s 2024]]></title>
@@ -14924,24 +14936,24 @@
       <source url="https://uneroo.fr/feed/">uneroo.fr</source>
     </item>
     <item>
-      <title><![CDATA[Onewheel electric skateboards recalled after four deaths and dozens of serious injuries - PIRG]]></title>
-      <link>https://news.google.com/rss/articles/CBMivgFBVV95cUxOeTFBWG8wc1paQWlocExEbFRibkdhdTZzMFZfX0NzZ1JWLUw0bkZGVTZDanhqSXBqOFFpUHZhdW1tVzdpcHp3eEotaDg0WmJ4TXFLcm0zQTZzdmRidWJfZ0UxVktzZ0VNSzA0dFdZbC12NjRwa1hRTEw5VUxScGl6OUJxZHhsR2NMOGdUVU9jOEpwa2JQVjN4QmJHODY1eGlmTEE0QkFBcjBWSS1oS01NbGlIQTNWblNfZjdFSDFn?oc=5</link>
-      <guid isPermaLink="false">qjucaz-1k6th9l</guid>
-      <pubDate>Sun, 01 Oct 2023 07:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Onewheel electric skateboards recalled after four deaths and dozens of serious injuries pirg.org</p>]]></description>
-      <content:encoded><![CDATA[<a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxOeTFBWG8wc1paQWlocExEbFRibkdhdTZzMFZfX0NzZ1JWLUw0bkZGVTZDanhqSXBqOFFpUHZhdW1tVzdpcHp3eEotaDg0WmJ4TXFLcm0zQTZzdmRidWJfZ0UxVktzZ0VNSzA0dFdZbC12NjRwa1hRTEw5VUxScGl6OUJxZHhsR2NMOGdUVU9jOEpwa2JQVjN4QmJHODY1eGlmTEE0QkFBcjBWSS1oS01NbGlIQTNWblNfZjdFSDFn?oc=5" target="_blank" rel="noopener noreferrer">Onewheel electric skateboards recalled after four deaths and dozens of serious injuries</a>  pirg.org]]></content:encoded>
-
-
-
-      <source url="https://news.google.com/rss/search?ceid=US%3Aen&amp;gl=US&amp;hl=en-US&amp;q=%22future+motion%22">&quot;future motion&quot; - Google News</source>
-    </item>
-    <item>
       <title><![CDATA[All Onewheel electric skateboards recalled after four deaths and multiple injuries reported - CNN]]></title>
       <link>https://news.google.com/rss/articles/CBMiggFBVV95cUxPemRfeWtMZXFuUGdQd1hMTDF0S0NEZWlZRXhjVWJPUENNUDJQTTd3STl2R1hUaUdTM3I0cEV5MmN6S2pTREVyV3hrdHdOMXc4aGtPTS16Rms0NTZSekdDOU94TzBfcDRuckRHRS1meWRpSm5DTUtrMkhUZm1kV3hub1JB?oc=5</link>
       <guid isPermaLink="false">c4oty5-1k6th9l</guid>
       <pubDate>Sun, 01 Oct 2023 07:00:00 GMT</pubDate>
       <description><![CDATA[<p>All Onewheel electric skateboards recalled after four deaths and multiple injuries reported cnn.com</p>]]></description>
       <content:encoded><![CDATA[<a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxPemRfeWtMZXFuUGdQd1hMTDF0S0NEZWlZRXhjVWJPUENNUDJQTTd3STl2R1hUaUdTM3I0cEV5MmN6S2pTREVyV3hrdHdOMXc4aGtPTS16Rms0NTZSekdDOU94TzBfcDRuckRHRS1meWRpSm5DTUtrMkhUZm1kV3hub1JB?oc=5" target="_blank" rel="noopener noreferrer">All Onewheel electric skateboards recalled after four deaths and multiple injuries reported</a>  cnn.com]]></content:encoded>
+
+
+
+      <source url="https://news.google.com/rss/search?ceid=US%3Aen&amp;gl=US&amp;hl=en-US&amp;q=%22future+motion%22">&quot;future motion&quot; - Google News</source>
+    </item>
+    <item>
+      <title><![CDATA[Onewheel electric skateboards recalled after four deaths and dozens of serious injuries - PIRG]]></title>
+      <link>https://news.google.com/rss/articles/CBMivgFBVV95cUxOeTFBWG8wc1paQWlocExEbFRibkdhdTZzMFZfX0NzZ1JWLUw0bkZGVTZDanhqSXBqOFFpUHZhdW1tVzdpcHp3eEotaDg0WmJ4TXFLcm0zQTZzdmRidWJfZ0UxVktzZ0VNSzA0dFdZbC12NjRwa1hRTEw5VUxScGl6OUJxZHhsR2NMOGdUVU9jOEpwa2JQVjN4QmJHODY1eGlmTEE0QkFBcjBWSS1oS01NbGlIQTNWblNfZjdFSDFn?oc=5</link>
+      <guid isPermaLink="false">qjucaz-1k6th9l</guid>
+      <pubDate>Sun, 01 Oct 2023 07:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Onewheel electric skateboards recalled after four deaths and dozens of serious injuries pirg.org</p>]]></description>
+      <content:encoded><![CDATA[<a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxOeTFBWG8wc1paQWlocExEbFRibkdhdTZzMFZfX0NzZ1JWLUw0bkZGVTZDanhqSXBqOFFpUHZhdW1tVzdpcHp3eEotaDg0WmJ4TXFLcm0zQTZzdmRidWJfZ0UxVktzZ0VNSzA0dFdZbC12NjRwa1hRTEw5VUxScGl6OUJxZHhsR2NMOGdUVU9jOEpwa2JQVjN4QmJHODY1eGlmTEE0QkFBcjBWSS1oS01NbGlIQTNWblNfZjdFSDFn?oc=5" target="_blank" rel="noopener noreferrer">Onewheel electric skateboards recalled after four deaths and dozens of serious injuries</a>  pirg.org]]></content:encoded>
 
 
 
@@ -15068,6 +15080,18 @@
       <source url="https://www.reddit.com/search.rss?q=onewheel&amp;sort=relevance&amp;type=link">onewheel Reddit Alert (Relevance search)</source>
     </item>
     <item>
+      <title><![CDATA[Onewheel recall notice issued by CPSC after 4 deaths linked to self-balancing electric skateboard - ABC7 Los Angeles]]></title>
+      <link>https://news.google.com/rss/articles/CBMikwFBVV95cUxQdGdHWG82N3hRajFsUFpmRnlQZk9VMDhFMWNXTkxNX2JBUjFreFZzWTRpcHU2LTJabVlZRmJwQzJURDZucllFN0lra3NZa0FJZDdWYzF1Qi1tcEllMGJIYlNTTnUzTTgxaHhuU25KVy1KcjNBeWVaRUZlZG5xdlhKWm1HQXhqRFhWeWFoSW8yYUNKZFnSAZgBQVVfeXFMUG5UdF92SjZHTjg0c0pQVWZSZmxZbEpjbU1SR2hOYURhcWJoUlN5dkxpSEQ1c0MzQmZXMHNLNm5MMTJobTdaZHdUcmtjbW10aU5DUDd5Q3Qxdms0ai1pX0Z0M09oMzF0WklmWUdQS1IyNlNwN0FGUllIOXp6WDdaZmVGdmtIc3oxUmlYQjVqZTRmMTl0QTQ1TU4?oc=5</link>
+      <guid isPermaLink="false">19ixlje-1joxsrd</guid>
+      <pubDate>Sat, 30 Sep 2023 07:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Onewheel recall notice issued by CPSC after 4 deaths linked to self-balancing electric skateboard ABC7 Los Angeles</p>]]></description>
+      <content:encoded><![CDATA[<a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxQdGdHWG82N3hRajFsUFpmRnlQZk9VMDhFMWNXTkxNX2JBUjFreFZzWTRpcHU2LTJabVlZRmJwQzJURDZucllFN0lra3NZa0FJZDdWYzF1Qi1tcEllMGJIYlNTTnUzTTgxaHhuU25KVy1KcjNBeWVaRUZlZG5xdlhKWm1HQXhqRFhWeWFoSW8yYUNKZFnSAZgBQVVfeXFMUG5UdF92SjZHTjg0c0pQVWZSZmxZbEpjbU1SR2hOYURhcWJoUlN5dkxpSEQ1c0MzQmZXMHNLNm5MMTJobTdaZHdUcmtjbW10aU5DUDd5Q3Qxdms0ai1pX0Z0M09oMzF0WklmWUdQS1IyNlNwN0FGUllIOXp6WDdaZmVGdmtIc3oxUmlYQjVqZTRmMTl0QTQ1TU4?oc=5" target="_blank" rel="noopener noreferrer">Onewheel recall notice issued by CPSC after 4 deaths linked to self-balancing electric skateboard</a>  ABC7 Los Angeles]]></content:encoded>
+
+
+
+      <source url="https://news.google.com/rss/search?q=%22onewheel%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">&quot;onewheel&quot; - Google News</source>
+    </item>
+    <item>
       <title><![CDATA[All Onewheel e-skateboards are recalled after reported deaths - NPR]]></title>
       <link>https://news.google.com/rss/articles/CBMiekFVX3lxTE1DRnNqTWg3Z0hRUmhvOWRUZUwzVjhfSmN1OEFrRXpFbWl3OWZqOHVJRjU2UFdpNjBJV19rNWo1SUhYaThkZF9VQ3N0Rkt2MXo4dTVLOTNMUkd0M0ZMQ00ybmVMRmxLWEhFTjdFUHh4VXhCSHNnN3Y4TUZn?oc=5</link>
       <guid isPermaLink="false">18a4tc9-1k6th9l</guid>
@@ -15078,18 +15102,6 @@
 
 
       <source url="https://news.google.com/rss/search?ceid=US%3Aen&amp;gl=US&amp;hl=en-US&amp;q=%22future+motion%22">&quot;future motion&quot; - Google News</source>
-    </item>
-    <item>
-      <title><![CDATA[Onewheel recall notice issued by CPSC after 4 deaths linked to self-balancing electric skateboard - 6abc Philadelphia]]></title>
-      <link>https://news.google.com/rss/articles/CBMikwFBVV95cUxOTU1GUEtRZURUZUY0QWNvam9hanhsSmZBLXFnY0JqWmdXeUhYeHFVLXVKOFJBMzhLSmM0dWFfMjMzdDJ4SUNXMFczRnNjdE1wajB1d2hYM3hkVWtSc0R0QXJ0NmFoUFZGOVlUU285OXpMQ1U0aUk4NFh1amcwSjNOVWZVa2NRQ2cwLUZmdzQ4cVU0aEHSAZgBQVVfeXFMT2lERnRsQ1pIX0pYQTJTdV9rUk9JQldDcFFiN1FNeEhPaDBFdm1mWWE5dkxVMGlUNW1JdXp6Xzh4UThCOVF2OHhlYmZFbVJtajU2Q0N4TnJGLWxSenh1UWFNYk5YRHAzOW1kSm9vRjhTMUJuOWg5d0w0UW85Vi1sbmxKVlU5N2JVdlNnN3B1bDk4Nm5oM2cxei0?oc=5</link>
-      <guid isPermaLink="false">dffrpq-1joxsrd</guid>
-      <pubDate>Sat, 30 Sep 2023 07:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Onewheel recall notice issued by CPSC after 4 deaths linked to self-balancing electric skateboard 6abc Philadelphia</p>]]></description>
-      <content:encoded><![CDATA[<a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxOTU1GUEtRZURUZUY0QWNvam9hanhsSmZBLXFnY0JqWmdXeUhYeHFVLXVKOFJBMzhLSmM0dWFfMjMzdDJ4SUNXMFczRnNjdE1wajB1d2hYM3hkVWtSc0R0QXJ0NmFoUFZGOVlUU285OXpMQ1U0aUk4NFh1amcwSjNOVWZVa2NRQ2cwLUZmdzQ4cVU0aEHSAZgBQVVfeXFMT2lERnRsQ1pIX0pYQTJTdV9rUk9JQldDcFFiN1FNeEhPaDBFdm1mWWE5dkxVMGlUNW1JdXp6Xzh4UThCOVF2OHhlYmZFbVJtajU2Q0N4TnJGLWxSenh1UWFNYk5YRHAzOW1kSm9vRjhTMUJuOWg5d0w0UW85Vi1sbmxKVlU5N2JVdlNnN3B1bDk4Nm5oM2cxei0?oc=5" target="_blank" rel="noopener noreferrer">Onewheel recall notice issued by CPSC after 4 deaths linked to self-balancing electric skateboard</a>  6abc Philadelphia]]></content:encoded>
-
-
-
-      <source url="https://news.google.com/rss/search?q=%22onewheel%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">&quot;onewheel&quot; - Google News</source>
     </item>
     <item>
       <title><![CDATA[After first refusing, OneWheel recalls all of its self-balancing electric skateboards - Electrek]]></title>
@@ -15104,12 +15116,12 @@
       <source url="https://news.google.com/rss/search?q=%22onewheel%22&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">&quot;onewheel&quot; - Google News</source>
     </item>
     <item>
-      <title><![CDATA[Onewheel recall notice issued by CPSC after 4 deaths linked to self-balancing electric skateboard - ABC7 Los Angeles]]></title>
-      <link>https://news.google.com/rss/articles/CBMikwFBVV95cUxQdGdHWG82N3hRajFsUFpmRnlQZk9VMDhFMWNXTkxNX2JBUjFreFZzWTRpcHU2LTJabVlZRmJwQzJURDZucllFN0lra3NZa0FJZDdWYzF1Qi1tcEllMGJIYlNTTnUzTTgxaHhuU25KVy1KcjNBeWVaRUZlZG5xdlhKWm1HQXhqRFhWeWFoSW8yYUNKZFnSAZgBQVVfeXFMUG5UdF92SjZHTjg0c0pQVWZSZmxZbEpjbU1SR2hOYURhcWJoUlN5dkxpSEQ1c0MzQmZXMHNLNm5MMTJobTdaZHdUcmtjbW10aU5DUDd5Q3Qxdms0ai1pX0Z0M09oMzF0WklmWUdQS1IyNlNwN0FGUllIOXp6WDdaZmVGdmtIc3oxUmlYQjVqZTRmMTl0QTQ1TU4?oc=5</link>
-      <guid isPermaLink="false">19ixlje-1joxsrd</guid>
+      <title><![CDATA[Onewheel recall notice issued by CPSC after 4 deaths linked to self-balancing electric skateboard - 6abc Philadelphia]]></title>
+      <link>https://news.google.com/rss/articles/CBMikwFBVV95cUxOTU1GUEtRZURUZUY0QWNvam9hanhsSmZBLXFnY0JqWmdXeUhYeHFVLXVKOFJBMzhLSmM0dWFfMjMzdDJ4SUNXMFczRnNjdE1wajB1d2hYM3hkVWtSc0R0QXJ0NmFoUFZGOVlUU285OXpMQ1U0aUk4NFh1amcwSjNOVWZVa2NRQ2cwLUZmdzQ4cVU0aEHSAZgBQVVfeXFMT2lERnRsQ1pIX0pYQTJTdV9rUk9JQldDcFFiN1FNeEhPaDBFdm1mWWE5dkxVMGlUNW1JdXp6Xzh4UThCOVF2OHhlYmZFbVJtajU2Q0N4TnJGLWxSenh1UWFNYk5YRHAzOW1kSm9vRjhTMUJuOWg5d0w0UW85Vi1sbmxKVlU5N2JVdlNnN3B1bDk4Nm5oM2cxei0?oc=5</link>
+      <guid isPermaLink="false">dffrpq-1joxsrd</guid>
       <pubDate>Sat, 30 Sep 2023 07:00:00 GMT</pubDate>
-      <description><![CDATA[<p>Onewheel recall notice issued by CPSC after 4 deaths linked to self-balancing electric skateboard ABC7 Los Angeles</p>]]></description>
-      <content:encoded><![CDATA[<a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxQdGdHWG82N3hRajFsUFpmRnlQZk9VMDhFMWNXTkxNX2JBUjFreFZzWTRpcHU2LTJabVlZRmJwQzJURDZucllFN0lra3NZa0FJZDdWYzF1Qi1tcEllMGJIYlNTTnUzTTgxaHhuU25KVy1KcjNBeWVaRUZlZG5xdlhKWm1HQXhqRFhWeWFoSW8yYUNKZFnSAZgBQVVfeXFMUG5UdF92SjZHTjg0c0pQVWZSZmxZbEpjbU1SR2hOYURhcWJoUlN5dkxpSEQ1c0MzQmZXMHNLNm5MMTJobTdaZHdUcmtjbW10aU5DUDd5Q3Qxdms0ai1pX0Z0M09oMzF0WklmWUdQS1IyNlNwN0FGUllIOXp6WDdaZmVGdmtIc3oxUmlYQjVqZTRmMTl0QTQ1TU4?oc=5" target="_blank" rel="noopener noreferrer">Onewheel recall notice issued by CPSC after 4 deaths linked to self-balancing electric skateboard</a>  ABC7 Los Angeles]]></content:encoded>
+      <description><![CDATA[<p>Onewheel recall notice issued by CPSC after 4 deaths linked to self-balancing electric skateboard 6abc Philadelphia</p>]]></description>
+      <content:encoded><![CDATA[<a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxOTU1GUEtRZURUZUY0QWNvam9hanhsSmZBLXFnY0JqWmdXeUhYeHFVLXVKOFJBMzhLSmM0dWFfMjMzdDJ4SUNXMFczRnNjdE1wajB1d2hYM3hkVWtSc0R0QXJ0NmFoUFZGOVlUU285OXpMQ1U0aUk4NFh1amcwSjNOVWZVa2NRQ2cwLUZmdzQ4cVU0aEHSAZgBQVVfeXFMT2lERnRsQ1pIX0pYQTJTdV9rUk9JQldDcFFiN1FNeEhPaDBFdm1mWWE5dkxVMGlUNW1JdXp6Xzh4UThCOVF2OHhlYmZFbVJtajU2Q0N4TnJGLWxSenh1UWFNYk5YRHAzOW1kSm9vRjhTMUJuOWg5d0w0UW85Vi1sbmxKVlU5N2JVdlNnN3B1bDk4Nm5oM2cxei0?oc=5" target="_blank" rel="noopener noreferrer">Onewheel recall notice issued by CPSC after 4 deaths linked to self-balancing electric skateboard</a>  6abc Philadelphia]]></content:encoded>
 
 
 
@@ -16493,7 +16505,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2022/12/3-ton-Arbor-Press-Onewheel-Bearing-Press-.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[Floatwheel ADV, l’alternative au Onewheel ?]]></title>
@@ -17585,7 +17597,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2022/02/Onewheel-Trial-Etiquette.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[One Man's Treasure]]></title>
@@ -18041,7 +18053,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2021/10/Onewheel-Balance-Board-1.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[WCGW if I ride my onewheel on some offroad trails while playing a saxophone?]]></title>
@@ -18341,7 +18353,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2022/02/How-Much-Does-A-Onewheel-Weigh.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[Wheelistic - Lesie Touat -France]]></title>
@@ -18521,7 +18533,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2021/02/ChiBatterySystems-Chargers-and-Battery-Upgrade-For-Onewheel.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[The Arborist]]></title>
@@ -18689,7 +18701,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2021/01/Waterproofing-Onewheel-Shoes.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[Jack Mitrani]]></title>
@@ -18881,7 +18893,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/10/Installing-FlightFins-FlightFrame.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[#2 SHRED SESSION AT : Lac du Salagou Onewheel trail France]]></title>
@@ -18929,7 +18941,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/09/Building-A-Onewheel-Fun-Box.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[TFL x TFW Onewheel Group Ride Downtown Sacramento]]></title>
@@ -19001,7 +19013,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/08/Fluxskinz-Design-Your-Own-Onewheel-Sole-Tape-Grip-Art.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[Subreddit Information & Discord Server]]></title>
@@ -19049,7 +19061,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/07/Onewheel-Rail-Badge-%E2%80%93-Logo-%E2%80%93-Emblem.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[Female Onewheel Riders!!]]></title>
@@ -19181,7 +19193,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/05/Onewheel-Lights-Not-Working-%E2%80%93-Flickering.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[Painting Your Onewheel Footpad]]></title>
@@ -19193,7 +19205,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/04/Wood-Stain-Painting-Your-Onewheel-Footpad.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[$250 3d printed DIY Onewheel!]]></title>
@@ -19241,7 +19253,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2019/11/Onewheel-Blogs.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[DIY OW Rim Assembly]]></title>
@@ -19289,7 +19301,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2019/08/Unboxing-And-First-Look-At-The-New-Onewheel-Pint-.jpg?resize=945%2C756&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[Onewheel riders take sport to new level at Northstar - Sierra Sun]]></title>
@@ -19349,7 +19361,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2019/06/Early-Hands-On-Reviews-Of-The.jpg?resize=945%2C756&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[Different Terrain You Can Ride On A Onewheel]]></title>
@@ -19361,7 +19373,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2019/05/Different-Terrain-You-Can-Ride-On-A-Onewheel.jpg?resize=945%2C756&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[Hold my beer while ride a Onewheel with a samurai sword.]]></title>
@@ -19397,7 +19409,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2019/05/Why-You-Need-A-Onewheel-Pint.jpg?resize=945%2C756&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[Onewheel+ XR Review - TechGearLab]]></title>
