@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T00:41:10.405Z",
+  "generatedAt": "2026-12-17T12:28:55.376Z",
   "siteUrl": "https://gigorbust.github.io/FloatFeed-Pages/",
   "stats": {
-    "currentArticles": 321,
-    "archiveArticles": 1386
+    "currentArticles": 322,
+    "archiveArticles": 1387
   },
   "decks": [
     {
@@ -14,7 +14,7 @@
       "description": "Current Onewheel-community stories across every publishing topic.",
       "sourceCount": 131,
       "feedSourceCount": 129,
-      "articleCount": 1707,
+      "articleCount": 1709,
       "rssUrl": "/feeds/all.xml"
     },
     {
@@ -36,7 +36,7 @@
       "description": "Onewheel news, community discoveries, and publisher stories.",
       "sourceCount": 13,
       "feedSourceCount": 13,
-      "articleCount": 335,
+      "articleCount": 336,
       "rssUrl": "/feeds/news.xml"
     },
     {
@@ -47,7 +47,7 @@
       "description": "YouTube, media feeds, podcasts, and riding videos.",
       "sourceCount": 65,
       "feedSourceCount": 65,
-      "articleCount": 708,
+      "articleCount": 709,
       "rssUrl": "/feeds/video.xml"
     },
     {
@@ -539,7 +539,7 @@
       "articleCount": 1,
       "sourceStatus": {
         "publisher": "unverified",
-        "endpoint": "not_found",
+        "endpoint": "rate_limited",
         "ingestion": "failed",
         "cache": "fallback",
         "content": "nonempty",
@@ -866,7 +866,7 @@
       "kind": "feed",
       "sourcePlatform": "Publisher",
       "hasFeed": true,
-      "articleCount": 236,
+      "articleCount": 237,
       "sourceStatus": {
         "publisher": "unverified",
         "endpoint": "valid_feed",
@@ -2230,7 +2230,7 @@
       "kind": "video",
       "sourcePlatform": "YouTube",
       "hasFeed": true,
-      "articleCount": 7,
+      "articleCount": 8,
       "sourceStatus": {
         "publisher": "unverified",
         "endpoint": "valid_feed",
@@ -2970,6 +2970,27 @@
   ],
   "articles": [
     {
+      "id": "14q8w7d-pr77lg",
+      "title": "His Time Machine or My Hoverboard? 👀",
+      "description": "#BackToTheFuture #DeLorean #Hoverboard Rolling through the Christmas meet dressed as the Grinch on my Floatwheel Atom when I spot the DeLorean Time Machine and suddenly connect the dots… He’s got the time machine. I’ve got the hoverboard. So I had to ask… whose ride is more futuristic? His or mine? 😂 Drop your vote below! On road, off road, freestyle. Don’t forget to find your flowstate on whatever you’re riding. #Floatwheel #TheGrinch https://www.instagram.com/magic_sk8board_media/ https://www.tiktok.com/@magic_sk8board_media",
+      "contentHtml": "<p>#BackToTheFuture #DeLorean #Hoverboard<br><br>Rolling through the Christmas meet dressed as the Grinch on my Floatwheel Atom when I spot the DeLorean Time Machine and suddenly connect the dots…<br><br>He’s got the time machine. I’ve got the hoverboard.<br><br>So I had to ask… whose ride is more futuristic? His or mine? 😂<br><br>Drop your vote below!<br><br>On road, off road, freestyle. Don’t forget to find your flowstate on whatever you’re riding.<br><br>#Floatwheel #TheGrinch<br>https://www.instagram.com/magic_sk8board_media/<br>https://www.tiktok.com/@magic_sk8board_media</p>",
+      "url": "https://www.youtube.com/shorts/mh_u-KUGpUw",
+      "publishedAt": "2026-12-17T02:30:28.000Z",
+      "author": "Magic Skateboard Media",
+      "videoId": "mh_u-KUGpUw",
+      "image": "https://i2.ytimg.com/vi/mh_u-KUGpUw/hqdefault.jpg",
+      "sourceId": "magic-skateboard-media-1ivrf8g",
+      "source": "Magic Skateboard Media",
+      "sourceDomain": "youtube.com",
+      "sourceKind": "video",
+      "deck": "video",
+      "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCdkuzpjziy3hE0JDxZRyftQ",
+      "duplicateSourceIds": [
+        "magic-skateboard-media-1ivrf8g"
+      ],
+      "mergedItemCount": 1
+    },
+    {
       "id": "ola8lq-1mfabo8",
       "title": "What dreams are made of 😍 #onewheel",
       "description": "",
@@ -2988,7 +3009,7 @@
       "duplicateSourceIds": [
         "onewheel-youtube-feed-fm-6kqsk4"
       ],
-      "mergedItemCount": 1
+      "mergedItemCount": 2
     },
     {
       "id": "1yig5ts-48s3eu",
@@ -3009,7 +3030,7 @@
       "duplicateSourceIds": [
         "vinie-vizzle-7ackvr"
       ],
-      "mergedItemCount": 1
+      "mergedItemCount": 2
     },
     {
       "id": "1no5wt4-s1ax57",
@@ -10350,8 +10371,8 @@
       "deck": "onewheel",
       "feedUrl": "https://pev.dev/posts.rss",
       "duplicateSourceIds": [
-        "pev-dev-latest-posts-1cj89fa",
-        "pev-dev-latest-topics-zkk6og"
+        "pev-dev-latest-topics-zkk6og",
+        "pev-dev-latest-posts-1cj89fa"
       ],
       "mergedItemCount": 4
     },
@@ -15515,8 +15536,8 @@
       "deck": "onewheel",
       "feedUrl": "https://pev.dev/posts.rss",
       "duplicateSourceIds": [
-        "pev-dev-latest-topics-zkk6og",
-        "pev-dev-latest-posts-1cj89fa"
+        "pev-dev-latest-posts-1cj89fa",
+        "pev-dev-latest-topics-zkk6og"
       ],
       "mergedItemCount": 4
     },
@@ -24761,9 +24782,7 @@
       "feedUrl": "https://news.google.com/rss/search?ceid=US%3Aen&gl=US&hl=en-US&q=%22future+motion%22",
       "duplicateSourceIds": [
         "future-motion-google-news-ftx3vn",
-        "onewheel-google-news-xwe1wh",
-        "onewheel-google-news-1xmgk0a",
-        "onewheel-google-news-p1u7u8"
+        "onewheel-google-news-xwe1wh"
       ],
       "mergedItemCount": 4
     },
@@ -27534,9 +27553,7 @@
       "feedUrl": "https://news.google.com/rss/search?ceid=US%3Aen&gl=US&hl=en-US&q=%22future+motion%22",
       "duplicateSourceIds": [
         "future-motion-google-news-ftx3vn",
-        "onewheel-google-news-xwe1wh",
-        "onewheel-google-news-1xmgk0a",
-        "onewheel-google-news-p1u7u8"
+        "onewheel-google-news-xwe1wh"
       ],
       "mergedItemCount": 4
     },
@@ -30949,6 +30966,29 @@
       "mergedItemCount": 3
     },
     {
+      "id": "1rvx25k-1joxsrd",
+      "title": "Onewheel recall: Deaths, crash hazard, what to do if you have an electric skateboard - Fast Company",
+      "description": "Onewheel recall: Deaths, crash hazard, what to do if you have an electric skateboard Fast Company",
+      "contentHtml": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNcndmUFJlOEZJYW1XeGRteHdkcDJhckNtOFgtbEtYUk9NYi1yaGMxRWViczhYUTZtOEN0WHV5TDdKaGVSM2VfblNhbzUtcFpyNnBjWHJua1JpN1FEblk3SXlvd3lzalM3a0NXenF0am9odFpkTDduQ0dGcDdEOVFKYjNLei1laFNzdm9pemY4WmpvaGFWUEN4ZjlSV0RwSWtjdnBjQm9McUxWd2pBeTVz?oc=5\" target=\"_blank\">Onewheel recall: Deaths, crash hazard, what to do if you have an electric skateboard</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fast Company</font>",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEYtWUxveGVBRktZYzBidDVaVFgyQkVYZWIwU2pFakY2dllPbENQQ3NiM0QzY1NlTzlRb3phS2FpTm50ejRUZDVneV9SeElsUkY2R1pjYUoyWXR0LUF3eFhlS3hWNXpuOVZHT082Z0Y4a2VXVnhVbFV2UVYwVXAxcWVvckRQVXU2dlJVc1Z2WThCaVY5RzdPMkZOT0lGR3A2eWdXc0JNYVZpemFNTlE?oc=5",
+      "publishedAt": "2023-10-02T07:00:00.000Z",
+      "author": "",
+      "videoId": "",
+      "image": "",
+      "sourceId": "onewheel-google-news-xwe1wh",
+      "source": "\"onewheel\" - Google News",
+      "sourceDomain": "news.google.com",
+      "sourceKind": "feed",
+      "deck": "news",
+      "feedUrl": "https://news.google.com/rss/search?q=%22onewheel%22&hl=en-US&gl=US&ceid=US:en",
+      "duplicateSourceIds": [
+        "onewheel-google-news-xwe1wh",
+        "onewheel-google-news-1xmgk0a",
+        "onewheel-google-news-p1u7u8"
+      ],
+      "mergedItemCount": 3
+    },
+    {
       "id": "mit9n4-1joxsrd",
       "title": "All Onewheel electric skateboards recalled after 4 deaths and dozens of serious injuries reported - NBC Los Angeles",
       "description": "All Onewheel electric skateboards recalled after 4 deaths and dozens of serious injuries reported nbclosangeles.com",
@@ -30971,29 +31011,6 @@
         "future-motion-google-news-ftx3vn"
       ],
       "mergedItemCount": 4
-    },
-    {
-      "id": "1rvx25k-1joxsrd",
-      "title": "Onewheel recall: Deaths, crash hazard, what to do if you have an electric skateboard - Fast Company",
-      "description": "Onewheel recall: Deaths, crash hazard, what to do if you have an electric skateboard Fast Company",
-      "contentHtml": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNcndmUFJlOEZJYW1XeGRteHdkcDJhckNtOFgtbEtYUk9NYi1yaGMxRWViczhYUTZtOEN0WHV5TDdKaGVSM2VfblNhbzUtcFpyNnBjWHJua1JpN1FEblk3SXlvd3lzalM3a0NXenF0am9odFpkTDduQ0dGcDdEOVFKYjNLei1laFNzdm9pemY4WmpvaGFWUEN4ZjlSV0RwSWtjdnBjQm9McUxWd2pBeTVz?oc=5\" target=\"_blank\">Onewheel recall: Deaths, crash hazard, what to do if you have an electric skateboard</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fast Company</font>",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEYtWUxveGVBRktZYzBidDVaVFgyQkVYZWIwU2pFakY2dllPbENQQ3NiM0QzY1NlTzlRb3phS2FpTm50ejRUZDVneV9SeElsUkY2R1pjYUoyWXR0LUF3eFhlS3hWNXpuOVZHT082Z0Y4a2VXVnhVbFV2UVYwVXAxcWVvckRQVXU2dlJVc1Z2WThCaVY5RzdPMkZOT0lGR3A2eWdXc0JNYVZpemFNTlE?oc=5",
-      "publishedAt": "2023-10-02T07:00:00.000Z",
-      "author": "",
-      "videoId": "",
-      "image": "",
-      "sourceId": "onewheel-google-news-xwe1wh",
-      "source": "\"onewheel\" - Google News",
-      "sourceDomain": "news.google.com",
-      "sourceKind": "feed",
-      "deck": "news",
-      "feedUrl": "https://news.google.com/rss/search?q=%22onewheel%22&hl=en-US&gl=US&ceid=US:en",
-      "duplicateSourceIds": [
-        "onewheel-google-news-xwe1wh",
-        "onewheel-google-news-1xmgk0a",
-        "onewheel-google-news-p1u7u8"
-      ],
-      "mergedItemCount": 3
     },
     {
       "id": "11ljmau-1joxsrd",
@@ -31544,6 +31561,29 @@
       "mergedItemCount": 3
     },
     {
+      "id": "1pbqzc-1joxsrd",
+      "title": "After first refusing, OneWheel recalls all of its self-balancing electric skateboards - Electrek",
+      "description": "After first refusing, OneWheel recalls all of its self-balancing electric skateboards electrek.co",
+      "contentHtml": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNd0VacktpRUtPS0k5M2t1b2l4eHZxaVVPRzZqemR1aUx5NHlMVGZFZ0FxdU9aZEJma0F1bmFBemxEYUNrWnYydndpWXk4dkE4c0tBSGgyNFJFR18zNkxHdmR3N0lmY0hDU25ZYmVHb2ExQ1pCTlAzakZKVmtkSzlMWkd0VnZISF9lUnllQW1DY21sNWhPVGZRSTVxVQ?oc=5\" target=\"_blank\">After first refusing, OneWheel recalls all of its self-balancing electric skateboards</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">electrek.co</font>",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd0VacktpRUtPS0k5M2t1b2l4eHZxaVVPRzZqemR1aUx5NHlMVGZFZ0FxdU9aZEJma0F1bmFBemxEYUNrWnYydndpWXk4dkE4c0tBSGgyNFJFR18zNkxHdmR3N0lmY0hDU25ZYmVHb2ExQ1pCTlAzakZKVmtkSzlMWkd0VnZISF9lUnllQW1DY21sNWhPVGZRSTVxVQ?oc=5",
+      "publishedAt": "2023-09-30T07:00:00.000Z",
+      "author": "",
+      "videoId": "",
+      "image": "",
+      "sourceId": "onewheel-google-news-xwe1wh",
+      "source": "\"onewheel\" - Google News",
+      "sourceDomain": "news.google.com",
+      "sourceKind": "feed",
+      "deck": "news",
+      "feedUrl": "https://news.google.com/rss/search?q=%22onewheel%22&hl=en-US&gl=US&ceid=US:en",
+      "duplicateSourceIds": [
+        "onewheel-google-news-xwe1wh",
+        "onewheel-google-news-1xmgk0a",
+        "onewheel-google-news-p1u7u8"
+      ],
+      "mergedItemCount": 3
+    },
+    {
       "id": "dffrpq-1joxsrd",
       "title": "Onewheel recall notice issued by CPSC after 4 deaths linked to self-balancing electric skateboard - 6abc Philadelphia",
       "description": "Onewheel recall notice issued by CPSC after 4 deaths linked to self-balancing electric skateboard 6abc Philadelphia",
@@ -31590,29 +31630,6 @@
         "future-motion-google-news-ftx3vn"
       ],
       "mergedItemCount": 4
-    },
-    {
-      "id": "1pbqzc-1joxsrd",
-      "title": "After first refusing, OneWheel recalls all of its self-balancing electric skateboards - Electrek",
-      "description": "After first refusing, OneWheel recalls all of its self-balancing electric skateboards electrek.co",
-      "contentHtml": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNd0VacktpRUtPS0k5M2t1b2l4eHZxaVVPRzZqemR1aUx5NHlMVGZFZ0FxdU9aZEJma0F1bmFBemxEYUNrWnYydndpWXk4dkE4c0tBSGgyNFJFR18zNkxHdmR3N0lmY0hDU25ZYmVHb2ExQ1pCTlAzakZKVmtkSzlMWkd0VnZISF9lUnllQW1DY21sNWhPVGZRSTVxVQ?oc=5\" target=\"_blank\">After first refusing, OneWheel recalls all of its self-balancing electric skateboards</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">electrek.co</font>",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd0VacktpRUtPS0k5M2t1b2l4eHZxaVVPRzZqemR1aUx5NHlMVGZFZ0FxdU9aZEJma0F1bmFBemxEYUNrWnYydndpWXk4dkE4c0tBSGgyNFJFR18zNkxHdmR3N0lmY0hDU25ZYmVHb2ExQ1pCTlAzakZKVmtkSzlMWkd0VnZISF9lUnllQW1DY21sNWhPVGZRSTVxVQ?oc=5",
-      "publishedAt": "2023-09-30T07:00:00.000Z",
-      "author": "",
-      "videoId": "",
-      "image": "",
-      "sourceId": "onewheel-google-news-xwe1wh",
-      "source": "\"onewheel\" - Google News",
-      "sourceDomain": "news.google.com",
-      "sourceKind": "feed",
-      "deck": "news",
-      "feedUrl": "https://news.google.com/rss/search?q=%22onewheel%22&hl=en-US&gl=US&ceid=US:en",
-      "duplicateSourceIds": [
-        "onewheel-google-news-xwe1wh",
-        "onewheel-google-news-1xmgk0a",
-        "onewheel-google-news-p1u7u8"
-      ],
-      "mergedItemCount": 3
     },
     {
       "id": "1t3r1ja-1k6th9l",
@@ -31728,27 +31745,6 @@
       "mergedItemCount": 3
     },
     {
-      "id": "gmufxb-1k6th9l",
-      "title": "Future Motion recalls 300,000 electric skateboards due to crash hazard; 4 deaths reported - LiveNOW from FOX",
-      "description": "Future Motion recalls 300,000 electric skateboards due to crash hazard; 4 deaths reported LiveNOW from FOX",
-      "contentHtml": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPWC1zMVNKbmhtcXFfYTRyMkpmOFFJenpXNXlheVlpSlJ3ZEd5T2VwR0FCSm5BOW8zVHVyWkFFRVNRTjVDSVlaVVRUcWRJWGQtb3ZJUElKLTJQLWtPT2gtcjBRcFlHY244X0xiek80TjhRbTBCbS1EVFpUX2VJelR4ZUJlOWN3ZlRFcTd4dHR0VGdMWktKaGVtVTFMWHpwYS1ha1p2akRhaEJ4ejFQSTBKanpR0gG3AUFVX3lxTE5sS1VYb0h5eFlzN1RmazlCM1liUDNHZjltaktQeHJWV0FIT0xRWS1rOEFGejdZekZYNnJ2MHgzQjJ4b29MRkZta21RM3o3MHFfMU15c1B3WEkwTVhyLTA0WUlOUzIxX0YtU1h1VmhpNjBoSFF4NUtPMkIySUtUa1d5WmpPQ09wYXJlSnlNeW1XMk0zcEVTblh0TENUNnpOSXZ3LWVqblJSUjlWYkJZbVZ2blAzMTZSNA?oc=5\" target=\"_blank\">Future Motion recalls 300,000 electric skateboards due to crash hazard; 4 deaths reported</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LiveNOW from FOX</font>",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWC1zMVNKbmhtcXFfYTRyMkpmOFFJenpXNXlheVlpSlJ3ZEd5T2VwR0FCSm5BOW8zVHVyWkFFRVNRTjVDSVlaVVRUcWRJWGQtb3ZJUElKLTJQLWtPT2gtcjBRcFlHY244X0xiek80TjhRbTBCbS1EVFpUX2VJelR4ZUJlOWN3ZlRFcTd4dHR0VGdMWktKaGVtVTFMWHpwYS1ha1p2akRhaEJ4ejFQSTBKanpR0gG3AUFVX3lxTE5sS1VYb0h5eFlzN1RmazlCM1liUDNHZjltaktQeHJWV0FIT0xRWS1rOEFGejdZekZYNnJ2MHgzQjJ4b29MRkZta21RM3o3MHFfMU15c1B3WEkwTVhyLTA0WUlOUzIxX0YtU1h1VmhpNjBoSFF4NUtPMkIySUtUa1d5WmpPQ09wYXJlSnlNeW1XMk0zcEVTblh0TENUNnpOSXZ3LWVqblJSUjlWYkJZbVZ2blAzMTZSNA?oc=5",
-      "publishedAt": "2023-09-29T07:00:00.000Z",
-      "author": "",
-      "videoId": "",
-      "image": "",
-      "sourceId": "future-motion-google-news-ftx3vn",
-      "source": "\"future motion\" - Google News",
-      "sourceDomain": "news.google.com",
-      "sourceKind": "feed",
-      "deck": "news",
-      "feedUrl": "https://news.google.com/rss/search?ceid=US%3Aen&gl=US&hl=en-US&q=%22future+motion%22",
-      "duplicateSourceIds": [
-        "future-motion-google-news-ftx3vn"
-      ],
-      "mergedItemCount": 2
-    },
-    {
       "id": "1c40e9v-1k6th9l",
       "title": "Every single Onewheel is being recalled after four deaths - The Verge",
       "description": "Every single Onewheel is being recalled after four deaths theverge.com",
@@ -31771,6 +31767,27 @@
         "onewheel-google-news-p1u7u8"
       ],
       "mergedItemCount": 3
+    },
+    {
+      "id": "gmufxb-1k6th9l",
+      "title": "Future Motion recalls 300,000 electric skateboards due to crash hazard; 4 deaths reported - LiveNOW from FOX",
+      "description": "Future Motion recalls 300,000 electric skateboards due to crash hazard; 4 deaths reported LiveNOW from FOX",
+      "contentHtml": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPWC1zMVNKbmhtcXFfYTRyMkpmOFFJenpXNXlheVlpSlJ3ZEd5T2VwR0FCSm5BOW8zVHVyWkFFRVNRTjVDSVlaVVRUcWRJWGQtb3ZJUElKLTJQLWtPT2gtcjBRcFlHY244X0xiek80TjhRbTBCbS1EVFpUX2VJelR4ZUJlOWN3ZlRFcTd4dHR0VGdMWktKaGVtVTFMWHpwYS1ha1p2akRhaEJ4ejFQSTBKanpR0gG3AUFVX3lxTE5sS1VYb0h5eFlzN1RmazlCM1liUDNHZjltaktQeHJWV0FIT0xRWS1rOEFGejdZekZYNnJ2MHgzQjJ4b29MRkZta21RM3o3MHFfMU15c1B3WEkwTVhyLTA0WUlOUzIxX0YtU1h1VmhpNjBoSFF4NUtPMkIySUtUa1d5WmpPQ09wYXJlSnlNeW1XMk0zcEVTblh0TENUNnpOSXZ3LWVqblJSUjlWYkJZbVZ2blAzMTZSNA?oc=5\" target=\"_blank\">Future Motion recalls 300,000 electric skateboards due to crash hazard; 4 deaths reported</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LiveNOW from FOX</font>",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWC1zMVNKbmhtcXFfYTRyMkpmOFFJenpXNXlheVlpSlJ3ZEd5T2VwR0FCSm5BOW8zVHVyWkFFRVNRTjVDSVlaVVRUcWRJWGQtb3ZJUElKLTJQLWtPT2gtcjBRcFlHY244X0xiek80TjhRbTBCbS1EVFpUX2VJelR4ZUJlOWN3ZlRFcTd4dHR0VGdMWktKaGVtVTFMWHpwYS1ha1p2akRhaEJ4ejFQSTBKanpR0gG3AUFVX3lxTE5sS1VYb0h5eFlzN1RmazlCM1liUDNHZjltaktQeHJWV0FIT0xRWS1rOEFGejdZekZYNnJ2MHgzQjJ4b29MRkZta21RM3o3MHFfMU15c1B3WEkwTVhyLTA0WUlOUzIxX0YtU1h1VmhpNjBoSFF4NUtPMkIySUtUa1d5WmpPQ09wYXJlSnlNeW1XMk0zcEVTblh0TENUNnpOSXZ3LWVqblJSUjlWYkJZbVZ2blAzMTZSNA?oc=5",
+      "publishedAt": "2023-09-29T07:00:00.000Z",
+      "author": "",
+      "videoId": "",
+      "image": "",
+      "sourceId": "future-motion-google-news-ftx3vn",
+      "source": "\"future motion\" - Google News",
+      "sourceDomain": "news.google.com",
+      "sourceKind": "feed",
+      "deck": "news",
+      "feedUrl": "https://news.google.com/rss/search?ceid=US%3Aen&gl=US&hl=en-US&q=%22future+motion%22",
+      "duplicateSourceIds": [
+        "future-motion-google-news-ftx3vn"
+      ],
+      "mergedItemCount": 2
     },
     {
       "id": "ima696-1k6th9l",
@@ -39751,6 +39768,29 @@
       "mergedItemCount": 2
     },
     {
+      "id": "whvb9o-1joxsrd",
+      "title": "One witness says he saw the driver hit and run. Another chased him down on a Onewheel - Miami Herald",
+      "description": "One witness says he saw the driver hit and run. Another chased him down on a Onewheel Miami Herald",
+      "contentHtml": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1zLS1WVmlGdmhlVlIyeXp4VHQydVZDV3MzRldGZ1BvazMzeUlxQkpBZE1Fb21LOV96a1FqZEpLT2gxNHJuQUNjU0JUZmNQRGpVR3lvY09wZzFRalQ3MWFWWjNhWEVtMUNFaTNSRllaQTFXSGlf0gF0QVVfeXFMTnhZOGswdmdhd2ZCTDdhMndHNkVrOXRiWG5jQm83S05xbElZMU5NOElfWUZMNmZhT0ZPbVU2U0d5U0ZkUGhWOVBYVWVYZjFQbjl3Q1dDNjY0a0tQaS1Kc1BLVm5ES2dwLUtodzdzMFNIY25nLTc?oc=5\" target=\"_blank\">One witness says he saw the driver hit and run. Another chased him down on a Onewheel</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Miami Herald</font>",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zLS1WVmlGdmhlVlIyeXp4VHQydVZDV3MzRldGZ1BvazMzeUlxQkpBZE1Fb21LOV96a1FqZEpLT2gxNHJuQUNjU0JUZmNQRGpVR3lvY09wZzFRalQ3MWFWWjNhWEVtMUNFaTNSRllaQTFXSGlf0gF0QVVfeXFMTnhZOGswdmdhd2ZCTDdhMndHNkVrOXRiWG5jQm83S05xbElZMU5NOElfWUZMNmZhT0ZPbVU2U0d5U0ZkUGhWOVBYVWVYZjFQbjl3Q1dDNjY0a0tQaS1Kc1BLVm5ES2dwLUtodzdzMFNIY25nLTc?oc=5",
+      "publishedAt": "2018-10-01T07:00:00.000Z",
+      "author": "",
+      "videoId": "",
+      "image": "",
+      "sourceId": "onewheel-google-news-xwe1wh",
+      "source": "\"onewheel\" - Google News",
+      "sourceDomain": "news.google.com",
+      "sourceKind": "feed",
+      "deck": "news",
+      "feedUrl": "https://news.google.com/rss/search?q=%22onewheel%22&hl=en-US&gl=US&ceid=US:en",
+      "duplicateSourceIds": [
+        "onewheel-google-news-xwe1wh",
+        "onewheel-google-news-1xmgk0a",
+        "onewheel-google-news-p1u7u8"
+      ],
+      "mergedItemCount": 3
+    },
+    {
       "id": "op6x9h-1joxsrd",
       "title": "Test driving the Onewheel+ XR on the streets of New York - CNET",
       "description": "Test driving the Onewheel+ XR on the streets of New York CNET",
@@ -41027,7 +41067,7 @@
       "title": "Latest",
       "url": "/feeds/all.xml",
       "sourceCount": 131,
-      "articleCount": 1707
+      "articleCount": 1709
     },
     {
       "id": "onewheel",
@@ -41041,14 +41081,14 @@
       "title": "Onewheel news + blogs",
       "url": "/feeds/news.xml",
       "sourceCount": 13,
-      "articleCount": 335
+      "articleCount": 336
     },
     {
       "id": "video",
       "title": "Video + podcasts",
       "url": "/feeds/video.xml",
       "sourceCount": 65,
-      "articleCount": 708
+      "articleCount": 709
     },
     {
       "id": "gear",
