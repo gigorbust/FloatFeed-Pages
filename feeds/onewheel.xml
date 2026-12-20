@@ -5,15 +5,39 @@
     <description>Primary FloatFeed lane: Onewheel, Floatwheel, EUC, e-skate, VESC, and rider culture.</description>
     <link>https://gigorbust.github.io/FloatFeed-Pages/</link>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://gigorbust.github.io/FloatFeed-Pages/feeds/onewheel.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 20 Dec 2026 06:34:03 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:30:55 GMT</lastBuildDate>
     <generator>FloatFeed static publisher</generator>
     <item>
       <title><![CDATA[VESC 8.00 release and Refloat disruption]]></title>
-      <link>https://pev.dev/t/vesc-8-00-release-and-refloat-disruption/3075#post_2</link>
-      <guid isPermaLink="false">1w295hp-1czfdl1</guid>
-      <pubDate>Sat, 19 Dec 2026 18:11:29 GMT</pubDate>
+      <link>https://pev.dev/t/vesc-8-00-release-and-refloat-disruption/3075#post_3</link>
+      <guid isPermaLink="false">1vs9jsq-1czfdl1</guid>
+      <pubDate>Sun, 20 Dec 2026 10:47:14 GMT</pubDate>
       <description><![CDATA[<p>VESC Tool 8.00 has gone through significant updates of UI and underlying technologies (Qt 6). These updates are very welcome, but bring with them some unavoidable compatibility breakages of the Refloat UI in VESC Tool. The release is planned for January. Most of the breakage can be fixed via an update to Refloat (which was made to mostly work on both VESC Tool 7.00 and 8.00, prioritizing 8.00 as it’s the future). For a full list of what’s been found broken, see the list below. One major problem that can’t be fixed is that the Board and Shared Backups (in Refloat UI → Settings) stored on VESC T</p>]]></description>
       <content:encoded><![CDATA[<p>VESC Tool 8.00 has gone through significant updates of UI and underlying technologies (Qt 6). These updates are very welcome, but bring with them some unavoidable compatibility breakages of the Refloat UI in VESC Tool. The release is planned for January.</p>&#10;<p>Most of the breakage can be fixed via an update to Refloat (which was made to mostly work on both VESC Tool 7.00 and 8.00, prioritizing 8.00 as it’s the future). For a full list of what’s been found broken, see the list below.</p>&#10;<p>One major problem that can’t be fixed is that the Automatic, Board and Shared Backups (in Refloat UI → <img src="https://pev.dev/images/emoji/twitter/gear.png?v=15" title=":gear:" alt=":gear:" width="20" height="20" /> Settings) stored on VESC Tool 7.00 can’t be read on VESC Tool 8.00.</p>&#10;<h2><a href="https://pev.dev/#p-6584-fixes-for-refloat-1" target="_blank" rel="noopener noreferrer"></a>Fixes for Refloat</h2>&#10;<p>Versions 1.3.2 and 1.2.4 (for those who don’t want to move to 1.3 due to tune differences) will be released.</p>&#10;<p><em>Minor note: Due to a change in how backups are stored, if you downgrade from 1.3.2 to anything but 1.2.4, the backups won’t be readable.</em></p>&#10;<p>1.3.2 will be available to install from the Package Store. 1.2.4 can’t go there, you’ll need to download it and install from a file.</p>&#10;<p>Betas are linked below, please help test these if you can, there’s very little time.</p>&#10;<h2><a href="https://pev.dev/#p-6584-tldr-what-to-do-2" target="_blank" rel="noopener noreferrer"></a>TL;DR What to do</h2>&#10;<p>To fix the (for the most part minor) UI breakage, update to 1.3.2 or 1.2.4.</p>&#10;<p>Regarding automatic config restore after upgrading:</p>&#10;<ul>&#10;<li>If you are on 1.3, <strong>you are fine</strong>, your config will restore automatically <strong>as long as you update to 1.3.2 before 1.4</strong>.</li>&#10;<li>If you are on 1.2 or lower, once VESC Tool 8.00 hits you, you’ll need to do a manual Backup / Restore when updating to 1.3+. To avoid this, install 1.2.4 first (if already on 1.2, it’ll work even with VESC Tool 8.00), then the config restore will work again.</li>&#10;</ul>&#10;<p><em>Note: Updating patch versions (last digit increments, e.g. 1.3.1 → 1.3.2) doesn’t reset the config, you are safe to do these at any time.</em></p>&#10;<h2><a href="https://pev.dev/#p-6584-your-manual-backups-in-refloat-ui-3" target="_blank" rel="noopener noreferrer"></a>Your manual backups in Refloat UI</h2>&#10;<p><strong>If you have a Board or Shared Backup that’s valuable to you:</strong></p>&#10;<ul>&#10;<li>If on 1.3, update to Refloat 1.3.2 before your VESC Tool is updated, apply the backup and save it again.</li>&#10;<li>Or store it as an XML (apply it and then <code>Save XML</code>) before updating your VESC Tool (or having it updated automatically).</li>&#10;</ul>&#10;<h2><a href="https://pev.dev/#p-6584-how-to-backup-and-restore-4" target="_blank" rel="noopener noreferrer"></a>How to backup and restore</h2>&#10;<ol>&#10;<li>Use the <code>Backup Configs</code> / <code>Restore Configs</code> buttons on the Start Page. iPhone users should prefer this. Make sure Refloat Cfg is loaded in the top bar before using the buttons.</li>&#10;<li>Use the XML backups: Refloat Cfg → <code>[...]</code> → <code>Save XML</code> / <code>Load XML</code> (on 7.00: make sure to type the .xml extension in the name when saving, 8.00 adds it automatically).</li>&#10;</ol>&#10;<h2><a href="https://pev.dev/#p-6584-list-of-found-refloat-bugs-on-vesc-tool-800-5" target="_blank" rel="noopener noreferrer"></a>List of found Refloat bugs on VESC Tool 8.00</h2>&#10;<p>In addition to the 8.00 breakage listed below, a few minor Refloat bugs have been found and fixed, details in release notes.</p>&#10;<h3><a href="https://pev.dev/#p-6584-major-6" target="_blank" rel="noopener noreferrer"></a>Major</h3>&#10;<ul>&#10;<li>Board, Shared and Automatic Backups show no differences to the current config and the restore offered automatically after a package update is skipped as well. Board Backups made with VESC Tool 7.00 are lost, and can’t be recovered. Tunes work, except the point below.</li>&#10;<li>Tune buttons don’t update after saving or erasing a tune, or after writing the config.</li>&#10;</ul>&#10;<h3><a href="https://pev.dev/#p-6584-minor-7" target="_blank" rel="noopener noreferrer"></a>Minor</h3>&#10;<ul>&#10;<li>The new package version dialog doesn’t show when on the Start page (it’d show on the Refloat UI page but most users won’t be as fast to switch), only a dimmed background overlay is shown which requires dismissing via the Back button.</li>&#10;<li>Realtime plot: panning, zooming and the cursor don’t work.</li>&#10;<li>Realtime plot: On the series scaling panel (long-press a series in the hamburger button list) moving the slider doesn’t untick “A” and the slider stays grey.</li>&#10;<li>“Convert from 1.2” doesn’t update the differences or the Restore/Apply button, and opening it again shows the old values.</li>&#10;</ul>&#10;<h2><a href="https://pev.dev/#p-6584-beta-releases-8" target="_blank" rel="noopener noreferrer"></a>Beta releases</h2>&#10;<p><a href="https://github.com/lukash/refloat/releases/tag/v1.3.2-beta1" target="_blank" rel="noopener noreferrer">Refloat 1.3.2-beta1</a><br />&#10;<a href="https://github.com/lukash/refloat/releases/tag/v1.2.4-beta1" target="_blank" rel="noopener noreferrer">Refloat 1.2.4-beta1</a></p>&#10;<h2><a href="https://pev.dev/#p-6584-whats-good-about-the-new-tool-9" target="_blank" rel="noopener noreferrer"></a>What’s good about the new Tool?</h2>&#10;<p>The UI has gotten a complete overhaul. The improvements in the UI introduced more robust mechanisms for config handling which I’ve taken advantage of. Config handling should now be much more robust and consistent, Refloat UI configs are now completely separate from the Refloat Cfg tab and should accurately represent the actual config loaded in the board.</p>&#10;<p>The reconnect time (after a board disconnect) has been increased and can now be configured in the settings to up to 1 hour.</p>&#10;<p>I’ve also taken the opportunity to improve a few more things:</p>&#10;<ul>&#10;<li>I’ve made Bluetooth on Android about 1.7x faster during high traffic situations (connecting, installing packages, flashing firmware). At the cost of some battery it can be permanently enabled in the options.</li>&#10;<li>Package UI loading was sped up to be much faster.</li>&#10;<li>An option was added to open the Refloat UI after connecting.</li>&#10;</ul>&#10;<h2><a href="https://pev.dev/#p-6584-known-issues-10" target="_blank" rel="noopener noreferrer"></a>Known issues</h2>&#10;<ul>&#10;<li>The Refloat UI only correctly renders in vertical resolution aspect ratio. VESC Tool desktop now shows the UI in a horizontal layout, which doesn’t work correctly. A proper fix is to support different aspect ratios in Refloat UI, which is a big task to tackle.</li>&#10;</ul>&#10;<h2><a href="https://pev.dev/#p-6584-support-refloat-11" target="_blank" rel="noopener noreferrer"></a>Support Refloat</h2>&#10;<p>Refloat is free. Please help fund the project and give something in return. While I love to do it, I need to get paid for my work just like everyone else: <a href="https://riddimrider.one/donate/" target="_blank" rel="noopener noreferrer">donate</a></p>&#10;            <p><small>1 post - 1 participant</small></p>&#10;            <p><a href="https://pev.dev/t/vesc-8-00-release-and-refloat-disruption/3075" target="_blank" rel="noopener noreferrer">Read full topic</a></p>]]></content:encoded>
+
+
+      <dc:creator>@riddimrider</dc:creator>
+      <source url="https://pev.dev/posts.rss">pev.dev - Latest posts</source>
+    </item>
+    <item>
+      <title><![CDATA[Refloat version 1.2]]></title>
+      <link>https://pev.dev/t/refloat-version-1-2/2795#post_20</link>
+      <guid isPermaLink="false">1nc70fd-1czfdl1</guid>
+      <pubDate>Sun, 20 Dec 2026 10:45:30 GMT</pubDate>
+      <description><![CDATA[<p>I’ve been running 6.06 with the previous version for quite some time without issue. Well, there is one issue when my configs don’t load completely in VESC tool and I have to close the app and restart my board. Not sure what causes that. I’m on a GTV 84v. I just upgraded and there was no dialog about restoring my preferences but from what I can tell it did anyway.</p>]]></description>
+      <content:encoded><![CDATA[<p>I’ve been running 6.06 with the previous version for quite some time without issue. Well, there is one issue when my configs don’t load completely in VESC tool and I have to close the app and restart my board. Not sure what causes that. I’m on a GTV 84v. I just upgraded and there was no dialog about restoring my preferences but from what I can tell it did anyway.</p>]]></content:encoded>
+
+
+      <dc:creator>@riddimrider</dc:creator>
+      <source url="https://pev.dev/posts.rss">pev.dev - Latest posts</source>
+    </item>
+    <item>
+      <title><![CDATA[Refloat version 1.3]]></title>
+      <link>https://pev.dev/t/refloat-version-1-3/2995#post_15</link>
+      <guid isPermaLink="false">c1jqdu-1czfdl1</guid>
+      <pubDate>Sun, 20 Dec 2026 10:41:27 GMT</pubDate>
+      <description><![CDATA[<p>Should have posted this way earlier, there’s a small percentage of users getting markable nose oscillations (nose hunting) after upgrading to Refloat 1.3. From what I’ve heard so far, decreasing the IMU Sample Rate to 416 Hz is a workaround to fix the problem. I’m not sure about the exact cause of this, I believe it’s just the messed up timing from the old firmware IMU sampling code. Seems updating to a firmware with my IMU fixes does fix the issue. For LSM6DS3 controllers, firmware 7.00 should do, though it doesn’t have all the fixes. For BMI160 controllers (or if you wanna get all the fixes </p>]]></description>
+      <content:encoded><![CDATA[<p>Refloat 1.3 is here. This is a big one, it brings a number of improvements that cause small changes in behavior, bundled in one release to minimize the disruption.</p>&#10;<p>Release stage: <em><strong>stable</strong></em></p>&#10;<h2><a href="https://pev.dev/#p-6403-update-1" target="_blank" rel="noopener noreferrer"></a>Update</h2>&#10;<p>1.3.1 is in the works (beta stage). Notably it fixes a serious bug which could cause nose hunting or non-smooth motor operation on some setups, a few more fixes and a “Convert from 1.2” button added to the tune dialogs.</p>&#10;<h2><a href="https://pev.dev/#p-6403-whats-new-2" target="_blank" rel="noopener noreferrer"></a>What’s new</h2>&#10;<p>Three major changes define this release:</p>&#10;<h3><a href="https://pev.dev/#p-6403-timing-rework-3" target="_blank" rel="noopener noreferrer"></a>Timing rework</h3>&#10;<p>The internal timing and synchronization have been overhauled. All calculations are now independent of the frequency they run at, and the core balancing control runs in sync with the IMU. The Loop Hertz config option has been removed.</p>&#10;<p>The practical result is better vibration rejection and more consistent tune behavior across different boards and configurations. Tunes should transfer more cleanly between setups.</p>&#10;<p>I’ve written a <a href="https://pev.dev/t/making-refloats-control-loop-frequency-independent/2925" target="_blank" rel="noopener noreferrer">detailed post</a> about the technical details.</p>&#10;<h3><a href="https://pev.dev/#p-6403-setpoint-smoothing-4" target="_blank" rel="noopener noreferrer"></a>Setpoint smoothing</h3>&#10;<p>All Tilts (ATR, Torque Tilt, Brake Tilt, Turn Tilt and Remote) now have setpoint smoothing. This replaces the old linear transitions with smooth curves that allow higher tiltback speeds without jerkiness. The algorithm is based on the <a href="https://pev.dev/t/refloat-v1-1-feature-preview-2-haptic-feedback-setpoint-smoothing/2326/2" target="_blank" rel="noopener noreferrer">3-Stage filter</a> from earlier feature previews.</p>&#10;<p>The main knobs to adjust are the Smoothing Time Constants:</p>&#10;<ul>&#10;<li><strong>Smoothing Time Constant</strong>: the overall smoothing delay (think 0.15-0.3s)</li>&#10;<li><strong>On Speed Time Constant</strong>: smooths the “into tiltback” transition</li>&#10;<li><strong>Off Speed Time Constant</strong>: smooths the “release” transition</li>&#10;</ul>&#10;<p>Torque Tilt and ATR have all three configurable. Turn Tilt and Remote are simplified to just the Smoothing Time Constant. The Time Constants are now the primary thing to tweak. Tiltback Speeds for Turn Tilt and Remote have been removed entirely in favor of the smoothing, and for Torque Tilt and ATR they’ve been reset to higher defaults that better complement it (your Torque Tilt and ATR Tiltback speeds won’t carry over from tune backups).</p>&#10;<p>As smoothing replaces its function, ATR Response Boost has been removed. ATR Transition Boost has been reworked to apply to both the smoothing constants and angling rates.</p>&#10;<p>More details on this can be found in the <a href="https://pev.dev/t/refloat-1-3-feature-preview-timing-rework-and-setpoint-smoothing/2959" target="_blank" rel="noopener noreferrer">feature preview post</a>.</p>&#10;<p>The defaults for the new smoothing options work well for smooth casual riding. For racing and aggressive riding in general, the numbers need to be lowered in general, the following values should be a good starting point for a race tune:</p>&#10;<ul>&#10;<li>Torque Tilt&#10;<ul>&#10;<li><em>Smoothing Time Constant</em>: 0.15</li>&#10;<li><em>Smooting On Speed Time Constant</em>: 0.05</li>&#10;<li><em>Smooting Off Speed Time Constant</em>: 0.1</li>&#10;</ul>&#10;</li>&#10;<li>ATR&#10;<ul>&#10;<li><em>Smoothing Time Constant</em>: 0.2</li>&#10;<li><em>Smooting On Speed Time Constant</em>: 0.08</li>&#10;<li><em>Smooting Off Speed Time Constant</em>: 0.01</li>&#10;</ul>&#10;</li>&#10;</ul>&#10;<h3><a href="https://pev.dev/#p-6403-torque-normalization-via-flux-linkage-firmware-606-5" target="_blank" rel="noopener noreferrer"></a>Torque normalization via Flux Linkage (firmware 6.06+)</h3>&#10;<p>On firmware 6.06+, the package now uses the motor’s Flux Linkage value to convert current to torque internally. This compensates for different motors’ torque constants and makes tunes behave more consistently across different motors. The reference value is 27 mWb. The more your motor differs from this, the more your tune will be adjusted.</p>&#10;<p>On firmware 6.05 and older, the behavior remains unchanged.</p>&#10;<h2><a href="https://pev.dev/#p-6403-updating-to-13-6" target="_blank" rel="noopener noreferrer"></a>Updating to 1.3</h2>&#10;<p>This release will cause small changes in tune behavior:</p>&#10;<ul>&#10;<li><strong>Timing corrections:</strong> Angling speeds for tilts and pushbacks were running about 9-17% slower than configured. In practice, the new smoothing overshadows this (and Tiltback Speeds which remain will reset to higher values as mentioned above).</li>&#10;<li><strong>Torque normalization (6.06+ only):</strong> Config options are now internally adjusted based on your motor’s Flux Linkage. To compensate and retain your current tune behavior, calculate <code>k = Flux Linkage / 27</code> and:&#10;<ul>&#10;<li><strong>Divide by <code>k</code></strong> (likely noticeable, recommended to adjust): Torque Tilt Strength, Torque Tilt Strength (Regen)</li>&#10;<li><strong>Multiply by <code>k</code></strong> (subtle, adjust if needed): Angle P, Rate P, Angle I, I Term Limit, Booster Currents, Torque Tilt Start Current, ATR Amps Ratios</li>&#10;</ul>&#10;</li>&#10;<li><strong>Smoothing defaults:</strong> The defaults are tuned for smooth casual riding. Aggressive or racing tunes may need the Time Constants dialed down a bit for more responsiveness.</li>&#10;</ul>&#10;<p>For Flux Linkage normalization to work correctly, make sure your Motor Cfg → Additional Info → Setup → Motor Poles value is correct. If your board reports speed correctly, it should be. The correct value for all Onewheel motors to date is 30.</p>&#10;<p>Automatic config restore works as usual: confirm the dialog after upgrading and your config will be migrated.</p>&#10;<h2><a href="https://pev.dev/#p-6403-other-notable-changes-7" target="_blank" rel="noopener noreferrer"></a>Other notable changes</h2>&#10;<ul>&#10;<li>New and more consistent Reverse Stop implementation</li>&#10;<li>Motor utilization on the LED status bar (motor saturation, battery saturation, duty cycle)</li>&#10;<li>Option to swap left/right footpad ADCs</li>&#10;<li>Fullscreen remote overlay in package UI</li>&#10;<li>Reworked remote/wheel control from apps</li>&#10;<li>Various fixes (see full changelog)</li>&#10;</ul>&#10;<h2><a href="https://pev.dev/#p-6403-download-and-changelog-8" target="_blank" rel="noopener noreferrer"></a>Download and changelog</h2>&#10;<p><a href="https://github.com/lukash/refloat/releases/tag/v1.3.0" target="_blank" rel="noopener noreferrer">Refloat 1.3.0</a><br />&#10;<a href="https://github.com/lukash/refloat/releases/tag/v1.3.1-beta3" target="_blank" rel="noopener noreferrer">Refloat 1.3.1-beta3</a></p>&#10;<h2><a href="https://pev.dev/#p-6403-support-the-project-9" target="_blank" rel="noopener noreferrer"></a>Support the project</h2>&#10;<p>I invest a lot of time and energy into the development and testing of Refloat. If you would like to support the development, here’s <a href="https://riddimrider.one/donate/" target="_blank" rel="noopener noreferrer">a few options to do so</a>.</p>&#10;            <p><small>13 posts - 3 participants</small></p>&#10;            <p><a href="https://pev.dev/t/refloat-version-1-3/2995" target="_blank" rel="noopener noreferrer">Read full topic</a></p>]]></content:encoded>
 
 
       <dc:creator>@riddimrider</dc:creator>
@@ -89,18 +113,6 @@
 
 
       <dc:creator>@Drumbeater82 Matthew Ahrens</dc:creator>
-      <source url="https://pev.dev/posts.rss">pev.dev - Latest posts</source>
-    </item>
-    <item>
-      <title><![CDATA[Refloat version 1.3]]></title>
-      <link>https://pev.dev/t/refloat-version-1-3/2995#post_14</link>
-      <guid isPermaLink="false">cbjc2t-1czfdl1</guid>
-      <pubDate>Fri, 27 Nov 2026 19:08:16 GMT</pubDate>
-      <description><![CDATA[<p>Should have posted this way earlier, there’s a small percentage of users getting markable nose oscillations (nose hunting) after upgrading to Refloat 1.3. From what I’ve heard so far, decreasing the IMU Sample Rate to 416 Hz is a workaround to fix the problem. I’m not sure about the exact cause of this, I believe it’s just the messed up timing from the old firmware IMU sampling code. Seems updating to a firmware with my IMU fixes does fix the issue. For LSM6DS3 controllers, firmware 7.00 should do, though it doesn’t have all the fixes. For BMI160 controllers (or if you wanna get all the fixes </p>]]></description>
-      <content:encoded><![CDATA[<p>Refloat 1.3 is here. This is a big one, it brings a number of improvements that cause small changes in behavior, bundled in one release to minimize the disruption.</p>&#10;<p>Release stage: <em><strong>stable</strong></em></p>&#10;<h2><a href="https://pev.dev/#p-6403-update-1" target="_blank" rel="noopener noreferrer"></a>Update</h2>&#10;<p>1.3.1 is in the works (beta stage). Notably it fixes a serious bug which could cause nose hunting or non-smooth motor operation on some setups, a few more fixes and a “Convert from 1.2” button added to the tune dialogs.</p>&#10;<h2><a href="https://pev.dev/#p-6403-whats-new-2" target="_blank" rel="noopener noreferrer"></a>What’s new</h2>&#10;<p>Three major changes define this release:</p>&#10;<h3><a href="https://pev.dev/#p-6403-timing-rework-3" target="_blank" rel="noopener noreferrer"></a>Timing rework</h3>&#10;<p>The internal timing and synchronization have been overhauled. All calculations are now independent of the frequency they run at, and the core balancing control runs in sync with the IMU. The Loop Hertz config option has been removed.</p>&#10;<p>The practical result is better vibration rejection and more consistent tune behavior across different boards and configurations. Tunes should transfer more cleanly between setups.</p>&#10;<p>I’ve written a <a href="https://pev.dev/t/making-refloats-control-loop-frequency-independent/2925" target="_blank" rel="noopener noreferrer">detailed post</a> about the technical details.</p>&#10;<h3><a href="https://pev.dev/#p-6403-setpoint-smoothing-4" target="_blank" rel="noopener noreferrer"></a>Setpoint smoothing</h3>&#10;<p>All Tilts (ATR, Torque Tilt, Brake Tilt, Turn Tilt and Remote) now have setpoint smoothing. This replaces the old linear transitions with smooth curves that allow higher tiltback speeds without jerkiness. The algorithm is based on the <a href="https://pev.dev/t/refloat-v1-1-feature-preview-2-haptic-feedback-setpoint-smoothing/2326/2" target="_blank" rel="noopener noreferrer">3-Stage filter</a> from earlier feature previews.</p>&#10;<p>The main knobs to adjust are the Smoothing Time Constants:</p>&#10;<ul>&#10;<li><strong>Smoothing Time Constant</strong>: the overall smoothing delay (think 0.15-0.3s)</li>&#10;<li><strong>On Speed Time Constant</strong>: smooths the “into tiltback” transition</li>&#10;<li><strong>Off Speed Time Constant</strong>: smooths the “release” transition</li>&#10;</ul>&#10;<p>Torque Tilt and ATR have all three configurable. Turn Tilt and Remote are simplified to just the Smoothing Time Constant. The Time Constants are now the primary thing to tweak. Tiltback Speeds for Turn Tilt and Remote have been removed entirely in favor of the smoothing, and for Torque Tilt and ATR they’ve been reset to higher defaults that better complement it (your Torque Tilt and ATR Tiltback speeds won’t carry over from tune backups).</p>&#10;<p>As smoothing replaces its function, ATR Response Boost has been removed. ATR Transition Boost has been reworked to apply to both the smoothing constants and angling rates.</p>&#10;<p>More details on this can be found in the <a href="https://pev.dev/t/refloat-1-3-feature-preview-timing-rework-and-setpoint-smoothing/2959" target="_blank" rel="noopener noreferrer">feature preview post</a>.</p>&#10;<p>The defaults for the new smoothing options work well for smooth casual riding. For racing and aggressive riding in general, the numbers need to be lowered in general, the following values should be a good starting point for a race tune:</p>&#10;<ul>&#10;<li>Torque Tilt&#10;<ul>&#10;<li><em>Smoothing Time Constant</em>: 0.15</li>&#10;<li><em>Smooting On Speed Time Constant</em>: 0.05</li>&#10;<li><em>Smooting Off Speed Time Constant</em>: 0.1</li>&#10;</ul>&#10;</li>&#10;<li>ATR&#10;<ul>&#10;<li><em>Smoothing Time Constant</em>: 0.2</li>&#10;<li><em>Smooting On Speed Time Constant</em>: 0.08</li>&#10;<li><em>Smooting Off Speed Time Constant</em>: 0.01</li>&#10;</ul>&#10;</li>&#10;</ul>&#10;<h3><a href="https://pev.dev/#p-6403-torque-normalization-via-flux-linkage-firmware-606-5" target="_blank" rel="noopener noreferrer"></a>Torque normalization via Flux Linkage (firmware 6.06+)</h3>&#10;<p>On firmware 6.06+, the package now uses the motor’s Flux Linkage value to convert current to torque internally. This compensates for different motors’ torque constants and makes tunes behave more consistently across different motors. The reference value is 27 mWb. The more your motor differs from this, the more your tune will be adjusted.</p>&#10;<p>On firmware 6.05 and older, the behavior remains unchanged.</p>&#10;<h2><a href="https://pev.dev/#p-6403-updating-to-13-6" target="_blank" rel="noopener noreferrer"></a>Updating to 1.3</h2>&#10;<p>This release will cause small changes in tune behavior:</p>&#10;<ul>&#10;<li><strong>Timing corrections:</strong> Angling speeds for tilts and pushbacks were running about 9-17% slower than configured. In practice, the new smoothing overshadows this (and Tiltback Speeds which remain will reset to higher values as mentioned above).</li>&#10;<li><strong>Torque normalization (6.06+ only):</strong> Config options are now internally adjusted based on your motor’s Flux Linkage. To compensate and retain your current tune behavior, calculate <code>k = Flux Linkage / 27</code> and:&#10;<ul>&#10;<li><strong>Divide by <code>k</code></strong> (likely noticeable, recommended to adjust): Torque Tilt Strength, Torque Tilt Strength (Regen)</li>&#10;<li><strong>Multiply by <code>k</code></strong> (subtle, adjust if needed): Angle P, Rate P, Angle I, I Term Limit, Booster Currents, Torque Tilt Start Current, ATR Amps Ratios</li>&#10;</ul>&#10;</li>&#10;<li><strong>Smoothing defaults:</strong> The defaults are tuned for smooth casual riding. Aggressive or racing tunes may need the Time Constants dialed down a bit for more responsiveness.</li>&#10;</ul>&#10;<p>For Flux Linkage normalization to work correctly, make sure your Motor Cfg → Additional Info → Setup → Motor Poles value is correct. If your board reports speed correctly, it should be. The correct value for all Onewheel motors to date is 30.</p>&#10;<p>Automatic config restore works as usual: confirm the dialog after upgrading and your config will be migrated.</p>&#10;<h2><a href="https://pev.dev/#p-6403-other-notable-changes-7" target="_blank" rel="noopener noreferrer"></a>Other notable changes</h2>&#10;<ul>&#10;<li>New and more consistent Reverse Stop implementation</li>&#10;<li>Motor utilization on the LED status bar (motor saturation, battery saturation, duty cycle)</li>&#10;<li>Option to swap left/right footpad ADCs</li>&#10;<li>Fullscreen remote overlay in package UI</li>&#10;<li>Reworked remote/wheel control from apps</li>&#10;<li>Various fixes (see full changelog)</li>&#10;</ul>&#10;<h2><a href="https://pev.dev/#p-6403-download-and-changelog-8" target="_blank" rel="noopener noreferrer"></a>Download and changelog</h2>&#10;<p><a href="https://github.com/lukash/refloat/releases/tag/v1.3.0" target="_blank" rel="noopener noreferrer">Refloat 1.3.0</a><br />&#10;<a href="https://github.com/lukash/refloat/releases/tag/v1.3.1-beta3" target="_blank" rel="noopener noreferrer">Refloat 1.3.1-beta3</a></p>&#10;<h2><a href="https://pev.dev/#p-6403-support-the-project-9" target="_blank" rel="noopener noreferrer"></a>Support the project</h2>&#10;<p>I invest a lot of time and energy into the development and testing of Refloat. If you would like to support the development, here’s <a href="https://riddimrider.one/donate/" target="_blank" rel="noopener noreferrer">a few options to do so</a>.</p>&#10;            <p><small>13 posts - 3 participants</small></p>&#10;            <p><a href="https://pev.dev/t/refloat-version-1-3/2995" target="_blank" rel="noopener noreferrer">Read full topic</a></p>]]></content:encoded>
-
-
-      <dc:creator>@riddimrider</dc:creator>
       <source url="https://pev.dev/posts.rss">pev.dev - Latest posts</source>
     </item>
     <item>
@@ -305,7 +317,7 @@
       <media:thumbnail url="https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2022/04/Riding-the-Onewheel-Backwards-1024x536.jpg" />
 
       <dc:creator>Oskar Fällman</dc:creator>
-      <source url="https://fallman.tech/feed/">FallmanTech</source>
+      <source url="https://fallman.tech/feed">FallmanTech (Site feed)</source>
     </item>
     <item>
       <title><![CDATA[VESC Motor List]]></title>
@@ -329,7 +341,7 @@
       <media:thumbnail url="https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2026/08/image-1-1024x499.png" />
 
       <dc:creator>Oskar Fällman</dc:creator>
-      <source url="https://fallman.tech/feed/">FallmanTech</source>
+      <source url="https://fallman.tech/feed">FallmanTech (Site feed)</source>
     </item>
     <item>
       <title><![CDATA[Flipsky 75200 Pro FOC Detection Stuck at 0.000 Flux Linkage]]></title>
@@ -365,7 +377,7 @@
       <media:thumbnail url="https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2026/08/Race-for-the-Rail-Boards-history-vertical-v2.jpg" />
 
       <dc:creator>Oskar Fällman</dc:creator>
-      <source url="https://fallman.tech/feed/">FallmanTech</source>
+      <source url="https://fallman.tech/feed">FallmanTech (Site feed)</source>
     </item>
     <item>
       <title><![CDATA[Onewheel Slang: 20+ Terms Every Rider Should Know (2026 Guide)]]></title>
@@ -377,7 +389,7 @@
       <media:thumbnail url="https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2022/02/Onewheel-Wobble-1024x536.jpg" />
 
       <dc:creator>Oskar Fällman</dc:creator>
-      <source url="https://fallman.tech/feed/">FallmanTech</source>
+      <source url="https://fallman.tech/feed">FallmanTech (Site feed)</source>
     </item>
     <item>
       <title><![CDATA[Initial VESCTool Configuration Guide]]></title>
@@ -401,7 +413,7 @@
       <media:thumbnail url="https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2021/12/Onewheel-Pint-on-pavement-1024x310.jpg" />
 
       <dc:creator>Oskar Fällman</dc:creator>
-      <source url="https://fallman.tech/feed/">FallmanTech</source>
+      <source url="https://fallman.tech/feed">FallmanTech (Site feed)</source>
     </item>
     <item>
       <title><![CDATA[The Float Life Acquires 1Protect Gloves]]></title>
@@ -413,7 +425,7 @@
       <media:thumbnail url="https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2026/07/image-4.png" />
 
       <dc:creator>Oskar Fällman</dc:creator>
-      <source url="https://fallman.tech/feed/">FallmanTech</source>
+      <source url="https://fallman.tech/feed">FallmanTech (Site feed)</source>
     </item>
     <item>
       <title><![CDATA[Race for the Rail: Winners Through the Years]]></title>
@@ -425,7 +437,7 @@
       <media:thumbnail url="https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2026/07/image-2-1024x683.png" />
 
       <dc:creator>Oskar Fällman</dc:creator>
-      <source url="https://fallman.tech/feed/">FallmanTech</source>
+      <source url="https://fallman.tech/feed">FallmanTech (Site feed)</source>
     </item>
     <item>
       <title><![CDATA[Race for the Rail 2026: The Onewheel Community’s Super Bowl Is About to Begin]]></title>
@@ -437,7 +449,7 @@
       <media:thumbnail url="https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2026/07/race-for-the-rail-picture.png" />
 
       <dc:creator>Oskar Fällman</dc:creator>
-      <source url="https://fallman.tech/feed/">FallmanTech</source>
+      <source url="https://fallman.tech/feed">FallmanTech (Site feed)</source>
     </item>
     <item>
       <title><![CDATA[The Best Onewheel Safety Gear (Elbow/Knee Pads, Helmet, Wristguard)]]></title>
@@ -449,7 +461,7 @@
       <media:thumbnail url="https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2023/08/TSG-Pass-Pro-riding-on-field-1024x768.jpg" />
 
       <dc:creator>Oskar Fällman</dc:creator>
-      <source url="https://fallman.tech/feed/">FallmanTech</source>
+      <source url="https://fallman.tech/feed">FallmanTech (Site feed)</source>
     </item>
     <item>
       <title><![CDATA[XR revival build from Belgium: Thor301 vs LFOCer V4 vs XRV, and best 20s2p sourcing in the EU?]]></title>
@@ -521,19 +533,7 @@
       <media:thumbnail url="https://uneroo.fr/wp-content/uploads/2026/06/Gosmilo-X7-2.webp" />
 
       <dc:creator>Uneroo</dc:creator>
-      <source url="https://uneroo.fr/feed/">uneroo.fr</source>
-    </item>
-    <item>
-      <title><![CDATA[Refloat version 1.2]]></title>
-      <link>https://pev.dev/t/refloat-version-1-2/2795#post_18</link>
-      <guid isPermaLink="false">1r84lmy-1czfdl1</guid>
-      <pubDate>Tue, 09 Jun 2026 12:26:40 GMT</pubDate>
-      <description><![CDATA[<p>I’ve been running 6.06 with the previous version for quite some time without issue. Well, there is one issue when my configs don’t load completely in VESC tool and I have to close the app and restart my board. Not sure what causes that. I’m on a GTV 84v. I just upgraded and there was no dialog about restoring my preferences but from what I can tell it did anyway.</p>]]></description>
-      <content:encoded><![CDATA[<p>I’ve been running 6.06 with the previous version for quite some time without issue. Well, there is one issue when my configs don’t load completely in VESC tool and I have to close the app and restart my board. Not sure what causes that. I’m on a GTV 84v. I just upgraded and there was no dialog about restoring my preferences but from what I can tell it did anyway.</p>]]></content:encoded>
-
-
-      <dc:creator>@riddimrider</dc:creator>
-      <source url="https://pev.dev/posts.rss">pev.dev - Latest posts</source>
+      <source url="https://uneroo.fr/feed">uneroo.fr</source>
     </item>
     <item>
       <title><![CDATA[Video Overlays from log files]]></title>
@@ -569,7 +569,7 @@
       <media:thumbnail url="https://uneroo.fr/wp-content/uploads/2026/05/Dirty-Onewheel-XR-000-300x228.webp" />
 
       <dc:creator>Uneroo</dc:creator>
-      <source url="https://uneroo.fr/feed/">uneroo.fr</source>
+      <source url="https://uneroo.fr/feed">uneroo.fr</source>
     </item>
     <item>
       <title><![CDATA[Onewheel Pint Motor and Footpad Connector Digikey]]></title>
@@ -617,7 +617,7 @@
 
 
       <dc:creator>Uneroo</dc:creator>
-      <source url="https://uneroo.fr/feed/">uneroo.fr</source>
+      <source url="https://uneroo.fr/feed">uneroo.fr</source>
     </item>
     <item>
       <title><![CDATA[Too many nosedives!]]></title>
@@ -641,7 +641,7 @@
       <media:thumbnail url="https://uneroo.fr/wp-content/uploads/2023/11/ADV-vs-GT-specs-power-and-torque.webp" />
 
       <dc:creator>Uneroo</dc:creator>
-      <source url="https://uneroo.fr/feed/">uneroo.fr</source>
+      <source url="https://uneroo.fr/feed">uneroo.fr</source>
     </item>
     <item>
       <title><![CDATA[Refloat 1.3 Feature Preview: Timing rework and Setpoint smoothing]]></title>
@@ -689,7 +689,7 @@
       <media:thumbnail url="https://uneroo.fr/wp-content/uploads/2026/06/XRC-vs-XR-300x150.webp" />
 
       <dc:creator>Uneroo</dc:creator>
-      <source url="https://uneroo.fr/feed/">uneroo.fr</source>
+      <source url="https://uneroo.fr/feed">uneroo.fr</source>
     </item>
     <item>
       <title><![CDATA[Floatwheel ADV vs Onewheel GT-S – ENDGAME]]></title>
@@ -701,7 +701,7 @@
       <media:thumbnail url="https://uneroo.fr/wp-content/uploads/2023/11/ADV-vs-GTS-specs-power-and-torque.webp" />
 
       <dc:creator>Uneroo</dc:creator>
-      <source url="https://uneroo.fr/feed/">uneroo.fr</source>
+      <source url="https://uneroo.fr/feed">uneroo.fr</source>
     </item>
     <item>
       <title><![CDATA[Making Refloat's control loop frequency-independent]]></title>
@@ -749,7 +749,7 @@
       <media:thumbnail url="https://uneroo.fr/wp-content/uploads/2024/07/FST-Footpad-System-3-300x274.webp" />
 
       <dc:creator>Uneroo</dc:creator>
-      <source url="https://uneroo.fr/feed/">uneroo.fr</source>
+      <source url="https://uneroo.fr/feed">uneroo.fr</source>
     </item>
     <item>
       <title><![CDATA[The Beam Virgo Helmet Review]]></title>
@@ -773,7 +773,7 @@
       <media:thumbnail url="https://uneroo.fr/wp-content/uploads/2022/12/Onewheel-XR-Controller-scaled-e1720433620997-300x225.webp" />
 
       <dc:creator>Uneroo</dc:creator>
-      <source url="https://uneroo.fr/feed/">uneroo.fr</source>
+      <source url="https://uneroo.fr/feed">uneroo.fr</source>
     </item>
     <item>
       <title><![CDATA[Onewheels In Snow]]></title>
@@ -785,7 +785,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2025/02/Onewheels-In-Snow.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[Onewheel XR Classic vs XR]]></title>
@@ -833,7 +833,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2024/09/Onewheel-Maintenance.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[VESC battery packs]]></title>
@@ -869,7 +869,7 @@
       <media:thumbnail url="https://uneroo.fr/wp-content/uploads/2023/09/VESC-Project-003.webp" />
 
       <dc:creator>Uneroo</dc:creator>
-      <source url="https://uneroo.fr/feed/">uneroo.fr</source>
+      <source url="https://uneroo.fr/feed">uneroo.fr</source>
     </item>
     <item>
       <title><![CDATA[Onewheel S-Series: The World’s First High Performance Onewheel for Racers and Average Riders (Me)]]></title>
@@ -905,7 +905,7 @@
       <media:thumbnail url="https://uneroo.fr/wp-content/uploads/2023/09/floatboxxlogozwartmetkaderpng.webp" />
 
       <dc:creator>Uneroo</dc:creator>
-      <source url="https://uneroo.fr/feed/">uneroo.fr</source>
+      <source url="https://uneroo.fr/feed">uneroo.fr</source>
     </item>
     <item>
       <title><![CDATA[Hoverwheel V1]]></title>
@@ -929,7 +929,7 @@
       <media:thumbnail url="https://uneroo.fr/wp-content/uploads/2023/11/tableau-indice-de-reparabilite.webp" />
 
       <dc:creator>Uneroo</dc:creator>
-      <source url="https://uneroo.fr/feed/">uneroo.fr</source>
+      <source url="https://uneroo.fr/feed">uneroo.fr</source>
     </item>
     <item>
       <title><![CDATA[Onewheel GT S-Series]]></title>
@@ -941,7 +941,7 @@
       <media:thumbnail url="https://uneroo.fr/wp-content/uploads/2023/11/Screen-Shot-2023.11.17-06.59.48.webp" />
 
       <dc:creator>Uneroo</dc:creator>
-      <source url="https://uneroo.fr/feed/">uneroo.fr</source>
+      <source url="https://uneroo.fr/feed">uneroo.fr</source>
     </item>
     <item>
       <title><![CDATA[Should you buy a Onewheel GT or a Onewheel Pint X?]]></title>
@@ -977,7 +977,7 @@
       <media:thumbnail url="https://uneroo.fr/wp-content/uploads/2023/10/Screen-Shot-2023.10.13-11.13.19.webp" />
 
       <dc:creator>Uneroo</dc:creator>
-      <source url="https://uneroo.fr/feed/">uneroo.fr</source>
+      <source url="https://uneroo.fr/feed">uneroo.fr</source>
     </item>
     <item>
       <title><![CDATA[Ultimate Guide: Onewheel Accessories in 2023]]></title>
@@ -1013,7 +1013,7 @@
       <media:thumbnail url="https://france3-regions.francetvinfo.fr/image/ZPsIvJUTZpLSWGEMBD7V__t-5YM/600x400/regions/2023/04/02/6429aa8e30346_jerem-ada.jpg" />
 
       <dc:creator>Uneroo</dc:creator>
-      <source url="https://uneroo.fr/feed/">uneroo.fr</source>
+      <source url="https://uneroo.fr/feed">uneroo.fr</source>
     </item>
     <item>
       <title><![CDATA[What’s a Onewheel? – Onewheel vs Hoverboards]]></title>
@@ -1121,7 +1121,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2022/12/3-ton-Arbor-Press-Onewheel-Bearing-Press-.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[Floatwheel ADV, l’alternative au Onewheel ?]]></title>
@@ -1133,7 +1133,7 @@
       <media:thumbnail url="https://uneroo.fr/wp-content/uploads/2022/12/Floatwheel-ADV-2-1024x1024.webp" />
 
       <dc:creator>Uneroo</dc:creator>
-      <source url="https://uneroo.fr/feed/">uneroo.fr</source>
+      <source url="https://uneroo.fr/feed">uneroo.fr</source>
     </item>
     <item>
       <title><![CDATA[The Onewheel Podcast with Guest Jimmy Chang]]></title>
@@ -1157,7 +1157,7 @@
       <media:thumbnail url="https://uneroo.fr/wp-content/uploads/2022/11/XR-VESC-conversion.webp" />
 
       <dc:creator>Uneroo</dc:creator>
-      <source url="https://uneroo.fr/feed/">uneroo.fr</source>
+      <source url="https://uneroo.fr/feed">uneroo.fr</source>
     </item>
     <item>
       <title><![CDATA[Test Autonomie GT vs XR + CBXR]]></title>
@@ -1169,7 +1169,7 @@
       <media:thumbnail url="https://uneroo.fr/wp-content/uploads/2022/03/GT-vs-XR.webp" />
 
       <dc:creator>Uneroo</dc:creator>
-      <source url="https://uneroo.fr/feed/">uneroo.fr</source>
+      <source url="https://uneroo.fr/feed">uneroo.fr</source>
     </item>
     <item>
       <title><![CDATA[La politique de Future Motion]]></title>
@@ -1181,7 +1181,7 @@
       <media:thumbnail url="https://uneroo.fr/wp-content/uploads/2023/09/Screen-Shot-2023.09.08-16.35.16.webp" />
 
       <dc:creator>Uneroo</dc:creator>
-      <source url="https://uneroo.fr/feed/">uneroo.fr</source>
+      <source url="https://uneroo.fr/feed">uneroo.fr</source>
     </item>
     <item>
       <title><![CDATA[Comparatif Onewheel XR vs GT]]></title>
@@ -1193,7 +1193,7 @@
       <media:thumbnail url="https://uneroo.fr/wp-content/uploads/2022/03/GT-vs-XR-1024x512.webp" />
 
       <dc:creator>Uneroo</dc:creator>
-      <source url="https://uneroo.fr/feed/">uneroo.fr</source>
+      <source url="https://uneroo.fr/feed">uneroo.fr</source>
     </item>
     <item>
       <title><![CDATA[Avis pneus sculptés pour Onewheel XR]]></title>
@@ -1205,7 +1205,7 @@
       <media:thumbnail url="https://uneroo.fr/wp-content/uploads/2022/03/Hoosier-vs-Burris.jpg" />
 
       <dc:creator>Uneroo</dc:creator>
-      <source url="https://uneroo.fr/feed/">uneroo.fr</source>
+      <source url="https://uneroo.fr/feed">uneroo.fr</source>
     </item>
     <item>
       <title><![CDATA[How to Rent a Onewheel in Orlando]]></title>
@@ -1301,7 +1301,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2022/02/Onewheel-Trial-Etiquette.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[Onewheel Balance Board]]></title>
@@ -1313,7 +1313,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2021/10/Onewheel-Balance-Board-1.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[eastride – Onewheel Power Button & Sidekicks]]></title>
@@ -1349,7 +1349,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2022/02/How-Much-Does-A-Onewheel-Weigh.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[Onewheel Racing League]]></title>
@@ -1385,7 +1385,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2021/02/ChiBatterySystems-Chargers-and-Battery-Upgrade-For-Onewheel.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[Waterproofing Onewheel Shoes]]></title>
@@ -1397,7 +1397,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2021/01/Waterproofing-Onewheel-Shoes.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[Installing FlightFins FlightFrame]]></title>
@@ -1409,7 +1409,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/10/Installing-FlightFins-FlightFrame.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[Onewheel Fun Box Obstacle]]></title>
@@ -1421,7 +1421,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/09/Building-A-Onewheel-Fun-Box.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[Fluxskinz Design Your Own Sole Tape]]></title>
@@ -1433,7 +1433,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/08/Fluxskinz-Design-Your-Own-Onewheel-Sole-Tape-Grip-Art.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[Onewheel Rail Badge – Logo – Emblem]]></title>
@@ -1445,7 +1445,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/07/Onewheel-Rail-Badge-%E2%80%93-Logo-%E2%80%93-Emblem.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[Onewheel Lights Not Working – Flickering]]></title>
@@ -1457,7 +1457,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/05/Onewheel-Lights-Not-Working-%E2%80%93-Flickering.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[Painting Your Onewheel Footpad]]></title>
@@ -1469,7 +1469,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/04/Wood-Stain-Painting-Your-Onewheel-Footpad.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/">Onewheel DIY Mods Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[Onewheel Blog Sites – Best Of 2020]]></title>
@@ -1481,7 +1481,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2019/11/Onewheel-Blogs.jpg?resize=2000%2C1600&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[Onewheel Pint First Look]]></title>
@@ -1493,7 +1493,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2019/08/Unboxing-And-First-Look-At-The-New-Onewheel-Pint-.jpg?resize=945%2C756&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[Early Onewheel Pint Reviews]]></title>
@@ -1505,7 +1505,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2019/06/Early-Hands-On-Reviews-Of-The.jpg?resize=945%2C756&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[Different Terrain You Can Ride On A Onewheel]]></title>
@@ -1517,7 +1517,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2019/05/Different-Terrain-You-Can-Ride-On-A-Onewheel.jpg?resize=945%2C756&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement (Category)</source>
     </item>
     <item>
       <title><![CDATA[Why You Need a Onewheel Pint]]></title>
@@ -1529,7 +1529,7 @@
       <media:thumbnail url="https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2019/05/Why-You-Need-A-Onewheel-Pint.jpg?resize=945%2C756&amp;ssl=1" />
 
       <dc:creator>Ben Domaschenz</dc:creator>
-      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement</source>
+      <source url="https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/">Onewheel Tips Archives - The Sideways Movement (Category)</source>
     </item>
   </channel>
 </rss>
