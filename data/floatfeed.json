@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T12:30:55.935Z",
+  "generatedAt": "2026-12-20T18:31:07.964Z",
   "siteUrl": "https://gigorbust.github.io/FloatFeed-Pages/",
   "stats": {
-    "currentArticles": 325,
-    "archiveArticles": 1392
+    "currentArticles": 322,
+    "archiveArticles": 1395
   },
   "decks": [
     {
@@ -1209,11 +1209,11 @@
     },
     {
       "id": "fallmantech-1ir0tvi",
-      "title": "FallmanTech (Site feed)",
-      "displayName": "FallmanTech (Site feed)",
+      "title": "FallmanTech",
+      "displayName": "FallmanTech",
       "domain": "fallman.tech",
       "siteUrl": "https://fallman.tech/",
-      "feedUrl": "https://fallman.tech/feed",
+      "feedUrl": "https://fallman.tech/feed/",
       "deck": "onewheel",
       "kind": "feed",
       "sourcePlatform": "Publisher",
@@ -1221,13 +1221,13 @@
       "articleCount": 9,
       "sourceStatus": {
         "publisher": "unverified",
-        "endpoint": "fetch_failed",
-        "ingestion": "failed",
-        "cache": "fallback",
+        "endpoint": "valid_feed",
+        "ingestion": "succeeded",
+        "cache": "not_used",
         "content": "nonempty",
         "directoryOnly": false
       },
-      "fetchStatus": "cached_fallback"
+      "fetchStatus": "ok_nonempty"
     },
     {
       "id": "float-gang-1a19hmu",
@@ -1319,8 +1319,8 @@
     },
     {
       "id": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "title": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
-      "displayName": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
+      "title": "Onewheel DIY Mods Archives - The Sideways Movement",
+      "displayName": "Onewheel DIY Mods Archives - The Sideways Movement",
       "domain": "thesidewaysmovement.com",
       "siteUrl": "https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/",
       "feedUrl": "https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/",
@@ -1331,18 +1331,18 @@
       "articleCount": 10,
       "sourceStatus": {
         "publisher": "unverified",
-        "endpoint": "fetch_failed",
-        "ingestion": "failed",
-        "cache": "fallback",
+        "endpoint": "valid_feed",
+        "ingestion": "succeeded",
+        "cache": "not_used",
         "content": "nonempty",
         "directoryOnly": false
       },
-      "fetchStatus": "cached_fallback"
+      "fetchStatus": "ok_nonempty"
     },
     {
       "id": "onewheel-tips-archives-the-sideways-movement-stokpg",
-      "title": "Onewheel Tips Archives - The Sideways Movement (Category)",
-      "displayName": "Onewheel Tips Archives - The Sideways Movement (Category)",
+      "title": "Onewheel Tips Archives - The Sideways Movement",
+      "displayName": "Onewheel Tips Archives - The Sideways Movement",
       "domain": "thesidewaysmovement.com",
       "siteUrl": "https://thesidewaysmovement.com/category/onewheel/onewheel-tips/",
       "feedUrl": "https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/",
@@ -1353,13 +1353,13 @@
       "articleCount": 10,
       "sourceStatus": {
         "publisher": "unverified",
-        "endpoint": "fetch_failed",
-        "ingestion": "failed",
-        "cache": "fallback",
+        "endpoint": "valid_feed",
+        "ingestion": "succeeded",
+        "cache": "not_used",
         "content": "nonempty",
         "directoryOnly": false
       },
-      "fetchStatus": "cached_fallback"
+      "fetchStatus": "ok_nonempty"
     },
     {
       "id": "pev-dev-latest-posts-1cj89fa",
@@ -1419,13 +1419,13 @@
       "articleCount": 3,
       "sourceStatus": {
         "publisher": "unverified",
-        "endpoint": "fetch_failed",
-        "ingestion": "failed",
-        "cache": "fallback",
+        "endpoint": "valid_feed",
+        "ingestion": "succeeded",
+        "cache": "not_used",
         "content": "nonempty",
         "directoryOnly": false
       },
-      "fetchStatus": "cached_fallback"
+      "fetchStatus": "ok_nonempty"
     },
     {
       "id": "uneroo-fr-181vp5c",
@@ -1433,7 +1433,7 @@
       "displayName": "uneroo.fr",
       "domain": "uneroo.fr",
       "siteUrl": "https://uneroo.fr/",
-      "feedUrl": "https://uneroo.fr/feed",
+      "feedUrl": "https://uneroo.fr/feed/",
       "deck": "onewheel",
       "kind": "feed",
       "sourcePlatform": "Publisher",
@@ -1441,13 +1441,13 @@
       "articleCount": 20,
       "sourceStatus": {
         "publisher": "unverified",
-        "endpoint": "fetch_failed",
-        "ingestion": "failed",
-        "cache": "fallback",
+        "endpoint": "valid_feed",
+        "ingestion": "succeeded",
+        "cache": "not_used",
         "content": "nonempty",
         "directoryOnly": false
       },
-      "fetchStatus": "cached_fallback"
+      "fetchStatus": "ok_nonempty"
     },
     {
       "id": "articles-the-board-garage-1nw0n7w",
@@ -3053,7 +3053,7 @@
       "duplicateSourceIds": [
         "magic-skateboard-media-1ivrf8g"
       ],
-      "mergedItemCount": 1
+      "mergedItemCount": 2
     },
     {
       "id": "1iasxza-48s3eu",
@@ -14376,13 +14376,15 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2022/04/Riding-the-Onewheel-Backwards-1024x536.jpg",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech (Site feed)",
+      "source": "FallmanTech",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed",
+      "feedUrl": "https://fallman.tech/feed/",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi"
+        "fallmantech-1ir0tvi",
+        "fallman-tech-onewheel-search-feed-1dn64sj",
+        "fallmantech-1dn64sj"
       ],
       "mergedItemCount": 4
     },
@@ -14763,13 +14765,15 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2026/08/image-1-1024x499.png",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech (Site feed)",
+      "source": "FallmanTech",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed",
+      "feedUrl": "https://fallman.tech/feed/",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi"
+        "fallmantech-1ir0tvi",
+        "fallman-tech-onewheel-search-feed-1dn64sj",
+        "fallmantech-1dn64sj"
       ],
       "mergedItemCount": 4
     },
@@ -14849,13 +14853,15 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2026/08/Race-for-the-Rail-Boards-history-vertical-v2.jpg",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech (Site feed)",
+      "source": "FallmanTech",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed",
+      "feedUrl": "https://fallman.tech/feed/",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi"
+        "fallmantech-1ir0tvi",
+        "fallman-tech-onewheel-search-feed-1dn64sj",
+        "fallmantech-1dn64sj"
       ],
       "mergedItemCount": 4
     },
@@ -14912,13 +14918,15 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2022/02/Onewheel-Wobble-1024x536.jpg",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech (Site feed)",
+      "source": "FallmanTech",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed",
+      "feedUrl": "https://fallman.tech/feed/",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi"
+        "fallmantech-1ir0tvi",
+        "fallman-tech-onewheel-search-feed-1dn64sj",
+        "fallmantech-1dn64sj"
       ],
       "mergedItemCount": 4
     },
@@ -15069,13 +15077,15 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2021/12/Onewheel-Pint-on-pavement-1024x310.jpg",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech (Site feed)",
+      "source": "FallmanTech",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed",
+      "feedUrl": "https://fallman.tech/feed/",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi"
+        "fallmantech-1ir0tvi",
+        "fallman-tech-onewheel-search-feed-1dn64sj",
+        "fallmantech-1dn64sj"
       ],
       "mergedItemCount": 4
     },
@@ -15135,13 +15145,15 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2026/07/image-4.png",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech (Site feed)",
+      "source": "FallmanTech",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed",
+      "feedUrl": "https://fallman.tech/feed/",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi"
+        "fallmantech-1ir0tvi",
+        "fallman-tech-onewheel-search-feed-1dn64sj",
+        "fallmantech-1dn64sj"
       ],
       "mergedItemCount": 4
     },
@@ -15177,13 +15189,15 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2026/07/image-2-1024x683.png",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech (Site feed)",
+      "source": "FallmanTech",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed",
+      "feedUrl": "https://fallman.tech/feed/",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi"
+        "fallmantech-1ir0tvi",
+        "fallman-tech-onewheel-search-feed-1dn64sj",
+        "fallmantech-1dn64sj"
       ],
       "mergedItemCount": 4
     },
@@ -15219,13 +15233,15 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2026/07/race-for-the-rail-picture.png",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech (Site feed)",
+      "source": "FallmanTech",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed",
+      "feedUrl": "https://fallman.tech/feed/",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi"
+        "fallmantech-1ir0tvi",
+        "fallman-tech-onewheel-search-feed-1dn64sj",
+        "fallmantech-1dn64sj"
       ],
       "mergedItemCount": 4
     },
@@ -15288,13 +15304,15 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2023/08/TSG-Pass-Pro-riding-on-field-1024x768.jpg",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech (Site feed)",
+      "source": "FallmanTech",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed",
+      "feedUrl": "https://fallman.tech/feed/",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi"
+        "fallmantech-1ir0tvi",
+        "fallman-tech-onewheel-search-feed-1dn64sj",
+        "fallmantech-1dn64sj"
       ],
       "mergedItemCount": 4
     },
@@ -16185,9 +16203,10 @@
       "sourceDomain": "uneroo.fr",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://uneroo.fr/feed",
+      "feedUrl": "https://uneroo.fr/feed/",
       "duplicateSourceIds": [
         "uneroo-fr-181vp5c",
+        "uneroo-181vp5c",
         "uneroo-fr-ppyye7"
       ],
       "mergedItemCount": 3
@@ -16518,9 +16537,10 @@
       "sourceDomain": "uneroo.fr",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://uneroo.fr/feed",
+      "feedUrl": "https://uneroo.fr/feed/",
       "duplicateSourceIds": [
         "uneroo-fr-181vp5c",
+        "uneroo-181vp5c",
         "uneroo-fr-ppyye7"
       ],
       "mergedItemCount": 3
@@ -17382,9 +17402,10 @@
       "sourceDomain": "uneroo.fr",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://uneroo.fr/feed",
+      "feedUrl": "https://uneroo.fr/feed/",
       "duplicateSourceIds": [
         "uneroo-fr-181vp5c",
+        "uneroo-181vp5c",
         "uneroo-fr-ppyye7"
       ],
       "mergedItemCount": 3
@@ -17672,9 +17693,10 @@
       "sourceDomain": "uneroo.fr",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://uneroo.fr/feed",
+      "feedUrl": "https://uneroo.fr/feed/",
       "duplicateSourceIds": [
         "uneroo-fr-181vp5c",
+        "uneroo-181vp5c",
         "uneroo-fr-ppyye7"
       ],
       "mergedItemCount": 3
@@ -18068,9 +18090,10 @@
       "sourceDomain": "uneroo.fr",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://uneroo.fr/feed",
+      "feedUrl": "https://uneroo.fr/feed/",
       "duplicateSourceIds": [
         "uneroo-fr-181vp5c",
+        "uneroo-181vp5c",
         "uneroo-fr-ppyye7"
       ],
       "mergedItemCount": 3
@@ -18156,9 +18179,10 @@
       "sourceDomain": "uneroo.fr",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://uneroo.fr/feed",
+      "feedUrl": "https://uneroo.fr/feed/",
       "duplicateSourceIds": [
         "uneroo-fr-181vp5c",
+        "uneroo-181vp5c",
         "uneroo-fr-ppyye7"
       ],
       "mergedItemCount": 3
@@ -20911,9 +20935,10 @@
       "sourceDomain": "uneroo.fr",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://uneroo.fr/feed",
+      "feedUrl": "https://uneroo.fr/feed/",
       "duplicateSourceIds": [
         "uneroo-fr-181vp5c",
+        "uneroo-181vp5c",
         "uneroo-fr-ppyye7"
       ],
       "mergedItemCount": 3
@@ -21228,7 +21253,7 @@
       "feedUrl": "https://thesidewaysmovement.com/feed/",
       "duplicateSourceIds": [
         "the-sideways-movement-4mideq",
-        "10-the-sideways-movement-https-thesidewaysmovement-com-onewheel-blog-sites-1031nqx",
+        "10-the-sideways-movement-https-thesidewaysmovement-com-onewheel-blog-sites-4mideq",
         "the-sideways-movement-1031nqx"
       ],
       "mergedItemCount": 3
@@ -22831,9 +22856,10 @@
       "sourceDomain": "uneroo.fr",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://uneroo.fr/feed",
+      "feedUrl": "https://uneroo.fr/feed/",
       "duplicateSourceIds": [
         "uneroo-fr-181vp5c",
+        "uneroo-181vp5c",
         "uneroo-fr-ppyye7"
       ],
       "mergedItemCount": 3
@@ -22933,7 +22959,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2025/02/Onewheels-In-Snow.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-tips-archives-the-sideways-movement-stokpg",
-      "source": "Onewheel Tips Archives - The Sideways Movement (Category)",
+      "source": "Onewheel Tips Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -22941,7 +22967,9 @@
       "duplicateSourceIds": [
         "onewheel-tips-archives-the-sideways-movement-stokpg",
         "onewheel-tips-archives-the-sideways-movement-1e8oa5v",
-        "the-sideways-movement-4mideq"
+        "the-sideways-movement-4mideq",
+        "10-the-sideways-movement-https-thesidewaysmovement-com-onewheel-blog-sites-4mideq",
+        "the-sideways-movement-1031nqx"
       ],
       "mergedItemCount": 3
     },
@@ -23718,7 +23746,7 @@
       "feedUrl": "https://thesidewaysmovement.com/feed/",
       "duplicateSourceIds": [
         "the-sideways-movement-4mideq",
-        "10-the-sideways-movement-https-thesidewaysmovement-com-onewheel-blog-sites-1031nqx",
+        "10-the-sideways-movement-https-thesidewaysmovement-com-onewheel-blog-sites-4mideq",
         "the-sideways-movement-1031nqx"
       ],
       "mergedItemCount": 3
@@ -25341,7 +25369,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2024/09/Onewheel-Maintenance.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-tips-archives-the-sideways-movement-stokpg",
-      "source": "Onewheel Tips Archives - The Sideways Movement (Category)",
+      "source": "Onewheel Tips Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -26402,7 +26430,7 @@
     },
     {
       "id": "larj94-1k6th9l",
-      "title": "Every Onewheel electric skateboard is being recalled (find out who just needs an update and who should ditch their board) - The Manual",
+      "title": "Onewheel electric skateboard recall: What you need to know - The Manual",
       "description": "Every Onewheel electric skateboard is being recalled (find out who just needs an update and who should ditch their board) The Manual",
       "contentHtml": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBGelpqU2RMWVRwenNYU2J0LUYwTTdtWEd5ekxfWWM1SC1Belg2YUp0TGhRc1ItMEg2RTdCd2VnSTNqUkktbkRlQUhiaFduWXVJd1RWNzRjVDlFTzkxdXQzdmVoWkxMOW9ydlg2TlpUTi11bUxaWWdnQ2ln?oc=5\" target=\"_blank\">Every Onewheel electric skateboard is being recalled (find out who just needs an update and who should ditch their board)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Manual</font>",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBGelpqU2RMWVRwenNYU2J0LUYwTTdtWEd5ekxfWWM1SC1Belg2YUp0TGhRc1ItMEg2RTdCd2VnSTNqUkktbkRlQUhiaFduWXVJd1RWNzRjVDlFTzkxdXQzdmVoWkxMOW9ydlg2TlpUTi11bUxaWWdnQ2ln?oc=5",
@@ -28508,9 +28536,10 @@
       "sourceDomain": "uneroo.fr",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://uneroo.fr/feed",
+      "feedUrl": "https://uneroo.fr/feed/",
       "duplicateSourceIds": [
         "uneroo-fr-181vp5c",
+        "uneroo-181vp5c",
         "uneroo-fr-ppyye7"
       ],
       "mergedItemCount": 3
@@ -29743,9 +29772,10 @@
       "sourceDomain": "uneroo.fr",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://uneroo.fr/feed",
+      "feedUrl": "https://uneroo.fr/feed/",
       "duplicateSourceIds": [
         "uneroo-fr-181vp5c",
+        "uneroo-181vp5c",
         "uneroo-fr-ppyye7"
       ],
       "mergedItemCount": 3
@@ -29872,9 +29902,10 @@
       "sourceDomain": "uneroo.fr",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://uneroo.fr/feed",
+      "feedUrl": "https://uneroo.fr/feed/",
       "duplicateSourceIds": [
         "uneroo-fr-181vp5c",
+        "uneroo-181vp5c",
         "uneroo-fr-ppyye7"
       ],
       "mergedItemCount": 3
@@ -30069,9 +30100,10 @@
       "sourceDomain": "uneroo.fr",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://uneroo.fr/feed",
+      "feedUrl": "https://uneroo.fr/feed/",
       "duplicateSourceIds": [
         "uneroo-fr-181vp5c",
+        "uneroo-181vp5c",
         "uneroo-fr-ppyye7"
       ],
       "mergedItemCount": 3
@@ -30758,7 +30790,9 @@
       "feedUrl": "https://news.google.com/rss/search?ceid=US%3Aen&gl=US&hl=en-US&q=%22future+motion%22",
       "duplicateSourceIds": [
         "future-motion-google-news-ftx3vn",
-        "onewheel-google-news-xwe1wh"
+        "onewheel-google-news-xwe1wh",
+        "onewheel-google-news-1xmgk0a",
+        "onewheel-google-news-p1u7u8"
       ],
       "mergedItemCount": 4
     },
@@ -31370,9 +31404,10 @@
       "sourceDomain": "uneroo.fr",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://uneroo.fr/feed",
+      "feedUrl": "https://uneroo.fr/feed/",
       "duplicateSourceIds": [
         "uneroo-fr-181vp5c",
+        "uneroo-181vp5c",
         "uneroo-fr-ppyye7"
       ],
       "mergedItemCount": 3
@@ -31654,11 +31689,11 @@
       "embedHeightFetchedAt": "2026-09-17T18:47:11.271Z"
     },
     {
-      "id": "fo439r-1k6th9l",
-      "title": "Onewheel recall notice issued by CPSC after 4 deaths linked to self-balancing electric skateboard - ABC7 New York",
-      "description": "Onewheel recall notice issued by CPSC after 4 deaths linked to self-balancing electric skateboard ABC7 Eyewitness News",
-      "contentHtml": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQY2hyVVp0UDVfdHFMbS1BOXktUFViemFkM0dfdVU2czkwM053UkhQUDVveTNLQTZkLU5SNU51NmRQY1RzRTJUakpTeUVmaWNPRzdDV3g4ZFE1VWpPWGVPbEdEVjBSN3VhMEZSYlo4YUpFR3RTOE5NS2V4TlZZS3BRcV9WYTNfc1Q1emRqODhVZWlpVm1idmfSAZsBQVVfeXFMUDBLYjZyeTBNTDlhYV85REVCTG9uYi0xcEJZc2tIMzl0alVvMUx4MnpNd2I4SDRPbHVIUjVRQmFFOHBLTFNWVzBkSlo3RkdZSDdTSVpqS0FvTWtpSThDNDY5QTdwMXpGZEQ3MEVqTVhWcVBoSURVQUFid0tETFlYVWZfOVZjeTQ2T3pid2M5aXVGQnJyRzhXNUxudDA?oc=5\" target=\"_blank\">Onewheel recall notice issued by CPSC after 4 deaths linked to self-balancing electric skateboard</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC7 Eyewitness News</font>",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY2hyVVp0UDVfdHFMbS1BOXktUFViemFkM0dfdVU2czkwM053UkhQUDVveTNLQTZkLU5SNU51NmRQY1RzRTJUakpTeUVmaWNPRzdDV3g4ZFE1VWpPWGVPbEdEVjBSN3VhMEZSYlo4YUpFR3RTOE5NS2V4TlZZS3BRcV9WYTNfc1Q1emRqODhVZWlpVm1idmfSAZsBQVVfeXFMUDBLYjZyeTBNTDlhYV85REVCTG9uYi0xcEJZc2tIMzl0alVvMUx4MnpNd2I4SDRPbHVIUjVRQmFFOHBLTFNWVzBkSlo3RkdZSDdTSVpqS0FvTWtpSThDNDY5QTdwMXpGZEQ3MEVqTVhWcVBoSURVQUFid0tETFlYVWZfOVZjeTQ2T3pid2M5aXVGQnJyRzhXNUxudDA?oc=5",
+      "id": "18a4tc9-1k6th9l",
+      "title": "All Onewheel e-skateboards are recalled after reported deaths - NPR",
+      "description": "All Onewheel e-skateboards are recalled after reported deaths npr.org",
+      "contentHtml": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1DRnNqTWg3Z0hRUmhvOWRUZUwzVjhfSmN1OEFrRXpFbWl3OWZqOHVJRjU2UFdpNjBJV19rNWo1SUhYaThkZF9VQ3N0Rkt2MXo4dTVLOTNMUkd0M0ZMQ00ybmVMRmxLWEhFTjdFUHh4VXhCSHNnN3Y4TUZn?oc=5\" target=\"_blank\">All Onewheel e-skateboards are recalled after reported deaths</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">npr.org</font>",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DRnNqTWg3Z0hRUmhvOWRUZUwzVjhfSmN1OEFrRXpFbWl3OWZqOHVJRjU2UFdpNjBJV19rNWo1SUhYaThkZF9VQ3N0Rkt2MXo4dTVLOTNMUkd0M0ZMQ00ybmVMRmxLWEhFTjdFUHh4VXhCSHNnN3Y4TUZn?oc=5",
       "publishedAt": "2023-09-30T07:00:00.000Z",
       "author": "",
       "videoId": "",
@@ -31678,11 +31713,11 @@
       "mergedItemCount": 3
     },
     {
-      "id": "18a4tc9-1k6th9l",
-      "title": "All Onewheel e-skateboards are recalled after reported deaths - NPR",
-      "description": "All Onewheel e-skateboards are recalled after reported deaths npr.org",
-      "contentHtml": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1DRnNqTWg3Z0hRUmhvOWRUZUwzVjhfSmN1OEFrRXpFbWl3OWZqOHVJRjU2UFdpNjBJV19rNWo1SUhYaThkZF9VQ3N0Rkt2MXo4dTVLOTNMUkd0M0ZMQ00ybmVMRmxLWEhFTjdFUHh4VXhCSHNnN3Y4TUZn?oc=5\" target=\"_blank\">All Onewheel e-skateboards are recalled after reported deaths</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">npr.org</font>",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DRnNqTWg3Z0hRUmhvOWRUZUwzVjhfSmN1OEFrRXpFbWl3OWZqOHVJRjU2UFdpNjBJV19rNWo1SUhYaThkZF9VQ3N0Rkt2MXo4dTVLOTNMUkd0M0ZMQ00ybmVMRmxLWEhFTjdFUHh4VXhCSHNnN3Y4TUZn?oc=5",
+      "id": "fo439r-1k6th9l",
+      "title": "Onewheel recall notice issued by CPSC after 4 deaths linked to self-balancing electric skateboard - ABC7 New York",
+      "description": "Onewheel recall notice issued by CPSC after 4 deaths linked to self-balancing electric skateboard ABC7 Eyewitness News",
+      "contentHtml": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQY2hyVVp0UDVfdHFMbS1BOXktUFViemFkM0dfdVU2czkwM053UkhQUDVveTNLQTZkLU5SNU51NmRQY1RzRTJUakpTeUVmaWNPRzdDV3g4ZFE1VWpPWGVPbEdEVjBSN3VhMEZSYlo4YUpFR3RTOE5NS2V4TlZZS3BRcV9WYTNfc1Q1emRqODhVZWlpVm1idmfSAZsBQVVfeXFMUDBLYjZyeTBNTDlhYV85REVCTG9uYi0xcEJZc2tIMzl0alVvMUx4MnpNd2I4SDRPbHVIUjVRQmFFOHBLTFNWVzBkSlo3RkdZSDdTSVpqS0FvTWtpSThDNDY5QTdwMXpGZEQ3MEVqTVhWcVBoSURVQUFid0tETFlYVWZfOVZjeTQ2T3pid2M5aXVGQnJyRzhXNUxudDA?oc=5\" target=\"_blank\">Onewheel recall notice issued by CPSC after 4 deaths linked to self-balancing electric skateboard</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC7 Eyewitness News</font>",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY2hyVVp0UDVfdHFMbS1BOXktUFViemFkM0dfdVU2czkwM053UkhQUDVveTNLQTZkLU5SNU51NmRQY1RzRTJUakpTeUVmaWNPRzdDV3g4ZFE1VWpPWGVPbEdEVjBSN3VhMEZSYlo4YUpFR3RTOE5NS2V4TlZZS3BRcV9WYTNfc1Q1emRqODhVZWlpVm1idmfSAZsBQVVfeXFMUDBLYjZyeTBNTDlhYV85REVCTG9uYi0xcEJZc2tIMzl0alVvMUx4MnpNd2I4SDRPbHVIUjVRQmFFOHBLTFNWVzBkSlo3RkdZSDdTSVpqS0FvTWtpSThDNDY5QTdwMXpGZEQ3MEVqTVhWcVBoSURVQUFid0tETFlYVWZfOVZjeTQ2T3pid2M5aXVGQnJyRzhXNUxudDA?oc=5",
       "publishedAt": "2023-09-30T07:00:00.000Z",
       "author": "",
       "videoId": "",
@@ -33386,9 +33421,10 @@
       "sourceDomain": "uneroo.fr",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://uneroo.fr/feed",
+      "feedUrl": "https://uneroo.fr/feed/",
       "duplicateSourceIds": [
         "uneroo-fr-181vp5c",
+        "uneroo-181vp5c",
         "uneroo-fr-ppyye7"
       ],
       "mergedItemCount": 3
@@ -34266,7 +34302,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2022/12/3-ton-Arbor-Press-Onewheel-Bearing-Press-.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "source": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
+      "source": "Onewheel DIY Mods Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -34292,9 +34328,10 @@
       "sourceDomain": "uneroo.fr",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://uneroo.fr/feed",
+      "feedUrl": "https://uneroo.fr/feed/",
       "duplicateSourceIds": [
         "uneroo-fr-181vp5c",
+        "uneroo-181vp5c",
         "uneroo-fr-ppyye7"
       ],
       "mergedItemCount": 3
@@ -34907,9 +34944,10 @@
       "sourceDomain": "uneroo.fr",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://uneroo.fr/feed",
+      "feedUrl": "https://uneroo.fr/feed/",
       "duplicateSourceIds": [
         "uneroo-fr-181vp5c",
+        "uneroo-181vp5c",
         "uneroo-fr-ppyye7"
       ],
       "mergedItemCount": 3
@@ -35017,9 +35055,10 @@
       "sourceDomain": "uneroo.fr",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://uneroo.fr/feed",
+      "feedUrl": "https://uneroo.fr/feed/",
       "duplicateSourceIds": [
         "uneroo-fr-181vp5c",
+        "uneroo-181vp5c",
         "uneroo-fr-ppyye7"
       ],
       "mergedItemCount": 3
@@ -35060,9 +35099,10 @@
       "sourceDomain": "uneroo.fr",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://uneroo.fr/feed",
+      "feedUrl": "https://uneroo.fr/feed/",
       "duplicateSourceIds": [
         "uneroo-fr-181vp5c",
+        "uneroo-181vp5c",
         "uneroo-fr-ppyye7"
       ],
       "mergedItemCount": 3
@@ -35082,9 +35122,10 @@
       "sourceDomain": "uneroo.fr",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://uneroo.fr/feed",
+      "feedUrl": "https://uneroo.fr/feed/",
       "duplicateSourceIds": [
         "uneroo-fr-181vp5c",
+        "uneroo-181vp5c",
         "uneroo-fr-ppyye7"
       ],
       "mergedItemCount": 3
@@ -35146,9 +35187,10 @@
       "sourceDomain": "uneroo.fr",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://uneroo.fr/feed",
+      "feedUrl": "https://uneroo.fr/feed/",
       "duplicateSourceIds": [
         "uneroo-fr-181vp5c",
+        "uneroo-181vp5c",
         "uneroo-fr-ppyye7"
       ],
       "mergedItemCount": 3
@@ -36274,7 +36316,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2022/02/Onewheel-Trial-Etiquette.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-tips-archives-the-sideways-movement-stokpg",
-      "source": "Onewheel Tips Archives - The Sideways Movement (Category)",
+      "source": "Onewheel Tips Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -37107,7 +37149,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2021/10/Onewheel-Balance-Board-1.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "source": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
+      "source": "Onewheel DIY Mods Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -37675,7 +37717,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2022/02/How-Much-Does-A-Onewheel-Weigh.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-tips-archives-the-sideways-movement-stokpg",
-      "source": "Onewheel Tips Archives - The Sideways Movement (Category)",
+      "source": "Onewheel Tips Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -37996,7 +38038,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2021/02/ChiBatterySystems-Chargers-and-Battery-Upgrade-For-Onewheel.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "source": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
+      "source": "Onewheel DIY Mods Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -38291,7 +38333,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2021/01/Waterproofing-Onewheel-Shoes.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "source": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
+      "source": "Onewheel DIY Mods Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -38634,7 +38676,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/10/Installing-FlightFins-FlightFrame.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "source": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
+      "source": "Onewheel DIY Mods Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -38719,7 +38761,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/09/Building-A-Onewheel-Fun-Box.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "source": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
+      "source": "Onewheel DIY Mods Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -38846,7 +38888,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/08/Fluxskinz-Design-Your-Own-Onewheel-Sole-Tape-Grip-Art.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "source": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
+      "source": "Onewheel DIY Mods Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -38965,7 +39007,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/07/Onewheel-Rail-Badge-%E2%80%93-Logo-%E2%80%93-Emblem.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "source": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
+      "source": "Onewheel DIY Mods Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -39221,7 +39263,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/05/Onewheel-Lights-Not-Working-%E2%80%93-Flickering.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "source": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
+      "source": "Onewheel DIY Mods Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -39229,7 +39271,8 @@
       "duplicateSourceIds": [
         "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
         "onewheel-diy-mods-archives-the-sideways-movement-15w4pkd",
-        "onewheel-tips-archives-the-sideways-movement-stokpg"
+        "onewheel-tips-archives-the-sideways-movement-stokpg",
+        "onewheel-tips-archives-the-sideways-movement-1e8oa5v"
       ],
       "mergedItemCount": 3
     },
@@ -39244,7 +39287,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/04/Wood-Stain-Painting-Your-Onewheel-Footpad.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "source": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
+      "source": "Onewheel DIY Mods Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -39356,7 +39399,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2019/11/Onewheel-Blogs.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-tips-archives-the-sideways-movement-stokpg",
-      "source": "Onewheel Tips Archives - The Sideways Movement (Category)",
+      "source": "Onewheel Tips Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -39443,7 +39486,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2019/08/Unboxing-And-First-Look-At-The-New-Onewheel-Pint-.jpg?resize=945%2C756&ssl=1",
       "sourceId": "onewheel-tips-archives-the-sideways-movement-stokpg",
-      "source": "Onewheel Tips Archives - The Sideways Movement (Category)",
+      "source": "Onewheel Tips Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -39555,7 +39598,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2019/06/Early-Hands-On-Reviews-Of-The.jpg?resize=945%2C756&ssl=1",
       "sourceId": "onewheel-tips-archives-the-sideways-movement-stokpg",
-      "source": "Onewheel Tips Archives - The Sideways Movement (Category)",
+      "source": "Onewheel Tips Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -39577,7 +39620,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2019/05/Different-Terrain-You-Can-Ride-On-A-Onewheel.jpg?resize=945%2C756&ssl=1",
       "sourceId": "onewheel-tips-archives-the-sideways-movement-stokpg",
-      "source": "Onewheel Tips Archives - The Sideways Movement (Category)",
+      "source": "Onewheel Tips Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -39645,7 +39688,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2019/05/Why-You-Need-A-Onewheel-Pint.jpg?resize=945%2C756&ssl=1",
       "sourceId": "onewheel-tips-archives-the-sideways-movement-stokpg",
-      "source": "Onewheel Tips Archives - The Sideways Movement (Category)",
+      "source": "Onewheel Tips Archives - The Sideways Movement",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
