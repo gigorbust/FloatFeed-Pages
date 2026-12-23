@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-22T18:28:47.781Z",
+  "generatedAt": "2026-12-23T00:42:57.401Z",
   "siteUrl": "https://gigorbust.github.io/FloatFeed-Pages/",
   "stats": {
     "currentArticles": 312,
-    "archiveArticles": 1407
+    "archiveArticles": 1409
   },
   "decks": [
     {
@@ -14,7 +14,7 @@
       "description": "Current Onewheel-community stories across every publishing topic.",
       "sourceCount": 131,
       "feedSourceCount": 129,
-      "articleCount": 1719,
+      "articleCount": 1721,
       "rssUrl": "/feeds/all.xml"
     },
     {
@@ -47,7 +47,7 @@
       "description": "YouTube, media feeds, podcasts, and riding videos.",
       "sourceCount": 65,
       "feedSourceCount": 65,
-      "articleCount": 716,
+      "articleCount": 718,
       "rssUrl": "/feeds/video.xml"
     },
     {
@@ -1143,8 +1143,8 @@
     },
     {
       "id": "cs-ro-updates-on-arxiv-org-nj0ygj",
-      "title": "cs.RO updates on arXiv.org (export.arxiv.org)",
-      "displayName": "cs.RO updates on arXiv.org (export.arxiv.org)",
+      "title": "cs.RO updates on arXiv.org",
+      "displayName": "cs.RO updates on arXiv.org",
       "domain": "export.arxiv.org",
       "siteUrl": "",
       "feedUrl": "https://export.arxiv.org/rss/cs.RO",
@@ -1155,13 +1155,13 @@
       "articleCount": 2,
       "sourceStatus": {
         "publisher": "unverified",
-        "endpoint": "auth_or_robots_block",
-        "ingestion": "failed",
-        "cache": "fallback",
+        "endpoint": "valid_feed",
+        "ingestion": "succeeded",
+        "cache": "not_used",
         "content": "nonempty",
         "directoryOnly": false
       },
-      "fetchStatus": "cached_fallback"
+      "fetchStatus": "ok_nonempty"
     },
     {
       "id": "east-ride-de-1mh6j40",
@@ -2450,7 +2450,7 @@
       "kind": "video",
       "sourcePlatform": "YouTube",
       "hasFeed": true,
-      "articleCount": 87,
+      "articleCount": 88,
       "sourceStatus": {
         "publisher": "unverified",
         "endpoint": "valid_feed",
@@ -2868,7 +2868,7 @@
       "kind": "video",
       "sourcePlatform": "YouTube",
       "hasFeed": true,
-      "articleCount": 58,
+      "articleCount": 59,
       "sourceStatus": {
         "publisher": "unverified",
         "endpoint": "valid_feed",
@@ -2969,6 +2969,48 @@
     }
   ],
   "articles": [
+    {
+      "id": "zso484-1mfabo8",
+      "title": "The world is your playground with a Onewheel 🗺️ #explore #fyp #adventure #fun #dolomites #italy",
+      "description": "",
+      "contentHtml": "",
+      "url": "https://www.youtube.com/shorts/_MiGR30EfcE",
+      "publishedAt": "2026-12-22T19:48:10.000Z",
+      "author": "Onewheel",
+      "videoId": "_MiGR30EfcE",
+      "image": "https://i4.ytimg.com/vi/_MiGR30EfcE/hqdefault.jpg",
+      "sourceId": "onewheel-youtube-feed-fm-6kqsk4",
+      "source": "Onewheel",
+      "sourceDomain": "youtube.com",
+      "sourceKind": "video",
+      "deck": "video",
+      "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCCZMFqngWIbTcX_zPWPIJkg",
+      "duplicateSourceIds": [
+        "onewheel-youtube-feed-fm-6kqsk4"
+      ],
+      "mergedItemCount": 1
+    },
+    {
+      "id": "10fm0n2-48s3eu",
+      "title": "Testing 134v Vesc powertrain ⚡️",
+      "description": "Exploring new terrain on these new vesc power trains. Best off road vehicle out there!",
+      "contentHtml": "<p>Exploring new terrain on these new vesc power trains. Best off road vehicle out there!</p>",
+      "url": "https://www.youtube.com/shorts/LaSwkXUCc4Y",
+      "publishedAt": "2026-12-22T18:50:29.000Z",
+      "author": "Vinie Vizzle",
+      "videoId": "LaSwkXUCc4Y",
+      "image": "https://i1.ytimg.com/vi/LaSwkXUCc4Y/hqdefault.jpg",
+      "sourceId": "vinie-vizzle-7ackvr",
+      "source": "Vinie Vizzle",
+      "sourceDomain": "youtube.com",
+      "sourceKind": "video",
+      "deck": "video",
+      "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCr8p39gXe912ZG-jDWpCM_A",
+      "duplicateSourceIds": [
+        "vinie-vizzle-7ackvr"
+      ],
+      "mergedItemCount": 1
+    },
     {
       "id": "33cee2-48s3eu",
       "title": "Dropping into the rock garden on one wheel 🤪",
@@ -3637,13 +3679,14 @@
       "videoId": "",
       "image": "",
       "sourceId": "cs-ro-updates-on-arxiv-org-nj0ygj",
-      "source": "cs.RO updates on arXiv.org (export.arxiv.org)",
+      "source": "cs.RO updates on arXiv.org",
       "sourceDomain": "export.arxiv.org",
       "sourceKind": "feed",
       "deck": "onewheel",
       "feedUrl": "https://export.arxiv.org/rss/cs.RO",
       "duplicateSourceIds": [
-        "cs-ro-updates-on-arxiv-org-nj0ygj"
+        "cs-ro-updates-on-arxiv-org-nj0ygj",
+        "cs-ro-updates-on-arxiv-org-mrldls"
       ],
       "mergedItemCount": 2
     },
@@ -10347,13 +10390,14 @@
       "videoId": "",
       "image": "",
       "sourceId": "cs-ro-updates-on-arxiv-org-nj0ygj",
-      "source": "cs.RO updates on arXiv.org (export.arxiv.org)",
+      "source": "cs.RO updates on arXiv.org",
       "sourceDomain": "export.arxiv.org",
       "sourceKind": "feed",
       "deck": "onewheel",
       "feedUrl": "https://export.arxiv.org/rss/cs.RO",
       "duplicateSourceIds": [
-        "cs-ro-updates-on-arxiv-org-nj0ygj"
+        "cs-ro-updates-on-arxiv-org-nj0ygj",
+        "cs-ro-updates-on-arxiv-org-mrldls"
       ],
       "mergedItemCount": 2
     },
@@ -19409,7 +19453,9 @@
       "feedUrl": "https://news.google.com/rss/search?ceid=US%3Aen&gl=US&hl=en-US&q=%22future+motion%22",
       "duplicateSourceIds": [
         "future-motion-google-news-ftx3vn",
-        "onewheel-google-news-xwe1wh"
+        "onewheel-google-news-xwe1wh",
+        "onewheel-google-news-1xmgk0a",
+        "onewheel-google-news-p1u7u8"
       ],
       "mergedItemCount": 4
     },
@@ -34506,7 +34552,7 @@
     },
     {
       "id": "qztwll-1joxsrd",
-      "title": "How hard is it to ride a Onewheel? And are they safe for kids? - KSL News",
+      "title": "How hard is it to ride a Onewheel? And are they safe for kids? - KSL",
       "description": "How hard is it to ride a Onewheel? And are they safe for kids? KSL News",
       "contentHtml": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPbnY3ZVJ3LTdHZFJwWWh3MnUzaGcwNm10dWoyelIxS2tEWHN0QkM5aVFWeWFsSnJVcVFTc1JsRFJzQi1hTE9KSGlXQmY5NWpEeERybElIVENiUFFFMkljcjIyQzFTdTZDRy02RTRiRWt5NnB3SGV3RXpvNmNXWnU0cS1JWGFnVEZKdm16alFkR3RBcjF5Mi1ORWcxaHNYcXlnc3czX0hWSmFiWW1XazR4cw?oc=5\" target=\"_blank\">How hard is it to ride a Onewheel? And are they safe for kids?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KSL News</font>",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbnY3ZVJ3LTdHZFJwWWh3MnUzaGcwNm10dWoyelIxS2tEWHN0QkM5aVFWeWFsSnJVcVFTc1JsRFJzQi1hTE9KSGlXQmY5NWpEeERybElIVENiUFFFMkljcjIyQzFTdTZDRy02RTRiRWt5NnB3SGV3RXpvNmNXWnU0cS1JWGFnVEZKdm16alFkR3RBcjF5Mi1ORWcxaHNYcXlnc3czX0hWSmFiWW1XazR4cw?oc=5",
@@ -41279,7 +41325,7 @@
       "title": "Latest",
       "url": "/feeds/all.xml",
       "sourceCount": 131,
-      "articleCount": 1719
+      "articleCount": 1721
     },
     {
       "id": "onewheel",
@@ -41300,7 +41346,7 @@
       "title": "Video + podcasts",
       "url": "/feeds/video.xml",
       "sourceCount": 65,
-      "articleCount": 716
+      "articleCount": 718
     },
     {
       "id": "gear",
