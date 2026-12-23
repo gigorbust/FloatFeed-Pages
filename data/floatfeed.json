@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-23T00:42:57.401Z",
+  "generatedAt": "2026-12-23T12:30:45.960Z",
   "siteUrl": "https://gigorbust.github.io/FloatFeed-Pages/",
   "stats": {
-    "currentArticles": 312,
+    "currentArticles": 314,
     "archiveArticles": 1409
   },
   "decks": [
@@ -14,7 +14,7 @@
       "description": "Current Onewheel-community stories across every publishing topic.",
       "sourceCount": 131,
       "feedSourceCount": 129,
-      "articleCount": 1721,
+      "articleCount": 1723,
       "rssUrl": "/feeds/all.xml"
     },
     {
@@ -47,7 +47,7 @@
       "description": "YouTube, media feeds, podcasts, and riding videos.",
       "sourceCount": 65,
       "feedSourceCount": 65,
-      "articleCount": 718,
+      "articleCount": 720,
       "rssUrl": "/feeds/video.xml"
     },
     {
@@ -1155,13 +1155,13 @@
       "articleCount": 2,
       "sourceStatus": {
         "publisher": "unverified",
-        "endpoint": "valid_feed",
+        "endpoint": "empty_feed",
         "ingestion": "succeeded",
         "cache": "not_used",
-        "content": "nonempty",
+        "content": "empty",
         "directoryOnly": false
       },
-      "fetchStatus": "ok_nonempty"
+      "fetchStatus": "ok_empty"
     },
     {
       "id": "east-ride-de-1mh6j40",
@@ -1209,11 +1209,11 @@
     },
     {
       "id": "fallmantech-1ir0tvi",
-      "title": "FallmanTech",
-      "displayName": "FallmanTech",
+      "title": "FallmanTech (Site feed)",
+      "displayName": "FallmanTech (Site feed)",
       "domain": "fallman.tech",
       "siteUrl": "https://fallman.tech/",
-      "feedUrl": "https://fallman.tech/feed/",
+      "feedUrl": "https://fallman.tech/feed",
       "deck": "onewheel",
       "kind": "feed",
       "sourcePlatform": "Publisher",
@@ -1221,13 +1221,13 @@
       "articleCount": 9,
       "sourceStatus": {
         "publisher": "unverified",
-        "endpoint": "valid_feed",
-        "ingestion": "succeeded",
-        "cache": "not_used",
+        "endpoint": "fetch_failed",
+        "ingestion": "failed",
+        "cache": "fallback",
         "content": "nonempty",
         "directoryOnly": false
       },
-      "fetchStatus": "ok_nonempty"
+      "fetchStatus": "cached_fallback"
     },
     {
       "id": "float-gang-1a19hmu",
@@ -2230,7 +2230,7 @@
       "kind": "video",
       "sourcePlatform": "YouTube",
       "hasFeed": true,
-      "articleCount": 10,
+      "articleCount": 11,
       "sourceStatus": {
         "publisher": "unverified",
         "endpoint": "valid_feed",
@@ -2450,7 +2450,7 @@
       "kind": "video",
       "sourcePlatform": "YouTube",
       "hasFeed": true,
-      "articleCount": 88,
+      "articleCount": 89,
       "sourceStatus": {
         "publisher": "unverified",
         "endpoint": "valid_feed",
@@ -2970,6 +2970,48 @@
   ],
   "articles": [
     {
+      "id": "wy3sje-1mfabo8",
+      "title": "How To Curb Nudge A Onewheel #onewheel",
+      "description": "",
+      "contentHtml": "",
+      "url": "https://www.youtube.com/shorts/mLMxWstj1jw",
+      "publishedAt": "2026-12-23T02:54:51.000Z",
+      "author": "Onewheel",
+      "videoId": "mLMxWstj1jw",
+      "image": "https://i2.ytimg.com/vi/mLMxWstj1jw/hqdefault.jpg",
+      "sourceId": "onewheel-youtube-feed-fm-6kqsk4",
+      "source": "Onewheel",
+      "sourceDomain": "youtube.com",
+      "sourceKind": "video",
+      "deck": "video",
+      "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCCZMFqngWIbTcX_zPWPIJkg",
+      "duplicateSourceIds": [
+        "onewheel-youtube-feed-fm-6kqsk4"
+      ],
+      "mergedItemCount": 1
+    },
+    {
+      "id": "1vwssqv-pr77lg",
+      "title": "This DeLorean Roller Gets Weirder the Longer You Watch 🤯",
+      "description": "#DeLorean #BackToTheFuture #CarVideography Just your average cinematic DeLorean time machine roller… until you look at the top right corner. 😂 We caught this legend leaving the toy drive and managed to get two epic takeoffs before he could disappear into another timeline. The main footage is straight from the iPhone 17, while the Insta360 captures the Grinch riding a Floatwheel Atom through traffic getting the shot. One wheel, two cameras and 1.21 gigawatts of Christmas spirit. Did you notice the Grinch before reading this? #Insta360 #Floatwheel https://www.instagram.com/magic_sk8board_media/ https://www.tiktok.com/@magic_sk8board_media",
+      "contentHtml": "<p>#DeLorean #BackToTheFuture #CarVideography<br><br>Just your average cinematic DeLorean time machine roller… until you look at the top right corner. 😂<br><br>We caught this legend leaving the toy drive and managed to get two epic takeoffs before he could disappear into another timeline.<br><br>The main footage is straight from the iPhone 17, while the Insta360 captures the Grinch riding a Floatwheel Atom through traffic getting the shot.<br><br>One wheel, two cameras and 1.21 gigawatts of Christmas spirit.<br><br>Did you notice the Grinch before reading this?<br><br>#Insta360 #Floatwheel<br><br>https://www.instagram.com/magic_sk8board_media/<br>https://www.tiktok.com/@magic_sk8board_media</p>",
+      "url": "https://www.youtube.com/shorts/tHQ-D1OuiHk",
+      "publishedAt": "2026-12-23T02:30:35.000Z",
+      "author": "Magic Skateboard Media",
+      "videoId": "tHQ-D1OuiHk",
+      "image": "https://i1.ytimg.com/vi/tHQ-D1OuiHk/hqdefault.jpg",
+      "sourceId": "magic-skateboard-media-1ivrf8g",
+      "source": "Magic Skateboard Media",
+      "sourceDomain": "youtube.com",
+      "sourceKind": "video",
+      "deck": "video",
+      "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCdkuzpjziy3hE0JDxZRyftQ",
+      "duplicateSourceIds": [
+        "magic-skateboard-media-1ivrf8g"
+      ],
+      "mergedItemCount": 1
+    },
+    {
       "id": "zso484-1mfabo8",
       "title": "The world is your playground with a Onewheel 🗺️ #explore #fyp #adventure #fun #dolomites #italy",
       "description": "",
@@ -2988,7 +3030,7 @@
       "duplicateSourceIds": [
         "onewheel-youtube-feed-fm-6kqsk4"
       ],
-      "mergedItemCount": 1
+      "mergedItemCount": 2
     },
     {
       "id": "10fm0n2-48s3eu",
@@ -3009,7 +3051,7 @@
       "duplicateSourceIds": [
         "vinie-vizzle-7ackvr"
       ],
-      "mergedItemCount": 1
+      "mergedItemCount": 2
     },
     {
       "id": "33cee2-48s3eu",
@@ -14441,15 +14483,13 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2022/04/Riding-the-Onewheel-Backwards-1024x536.jpg",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech",
+      "source": "FallmanTech (Site feed)",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed/",
+      "feedUrl": "https://fallman.tech/feed",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi",
-        "fallman-tech-onewheel-search-feed-1dn64sj",
-        "fallmantech-1dn64sj"
+        "fallmantech-1ir0tvi"
       ],
       "mergedItemCount": 4
     },
@@ -14830,15 +14870,13 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2026/08/image-1-1024x499.png",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech",
+      "source": "FallmanTech (Site feed)",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed/",
+      "feedUrl": "https://fallman.tech/feed",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi",
-        "fallman-tech-onewheel-search-feed-1dn64sj",
-        "fallmantech-1dn64sj"
+        "fallmantech-1ir0tvi"
       ],
       "mergedItemCount": 4
     },
@@ -14918,15 +14956,13 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2026/08/Race-for-the-Rail-Boards-history-vertical-v2.jpg",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech",
+      "source": "FallmanTech (Site feed)",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed/",
+      "feedUrl": "https://fallman.tech/feed",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi",
-        "fallman-tech-onewheel-search-feed-1dn64sj",
-        "fallmantech-1dn64sj"
+        "fallmantech-1ir0tvi"
       ],
       "mergedItemCount": 4
     },
@@ -14983,15 +15019,13 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2022/02/Onewheel-Wobble-1024x536.jpg",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech",
+      "source": "FallmanTech (Site feed)",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed/",
+      "feedUrl": "https://fallman.tech/feed",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi",
-        "fallman-tech-onewheel-search-feed-1dn64sj",
-        "fallmantech-1dn64sj"
+        "fallmantech-1ir0tvi"
       ],
       "mergedItemCount": 4
     },
@@ -15142,15 +15176,13 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2021/12/Onewheel-Pint-on-pavement-1024x310.jpg",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech",
+      "source": "FallmanTech (Site feed)",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed/",
+      "feedUrl": "https://fallman.tech/feed",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi",
-        "fallman-tech-onewheel-search-feed-1dn64sj",
-        "fallmantech-1dn64sj"
+        "fallmantech-1ir0tvi"
       ],
       "mergedItemCount": 4
     },
@@ -15210,15 +15242,13 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2026/07/image-4.png",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech",
+      "source": "FallmanTech (Site feed)",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed/",
+      "feedUrl": "https://fallman.tech/feed",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi",
-        "fallman-tech-onewheel-search-feed-1dn64sj",
-        "fallmantech-1dn64sj"
+        "fallmantech-1ir0tvi"
       ],
       "mergedItemCount": 4
     },
@@ -15254,15 +15284,13 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2026/07/image-2-1024x683.png",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech",
+      "source": "FallmanTech (Site feed)",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed/",
+      "feedUrl": "https://fallman.tech/feed",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi",
-        "fallman-tech-onewheel-search-feed-1dn64sj",
-        "fallmantech-1dn64sj"
+        "fallmantech-1ir0tvi"
       ],
       "mergedItemCount": 4
     },
@@ -15298,15 +15326,13 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2026/07/race-for-the-rail-picture.png",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech",
+      "source": "FallmanTech (Site feed)",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed/",
+      "feedUrl": "https://fallman.tech/feed",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi",
-        "fallman-tech-onewheel-search-feed-1dn64sj",
-        "fallmantech-1dn64sj"
+        "fallmantech-1ir0tvi"
       ],
       "mergedItemCount": 4
     },
@@ -15369,15 +15395,13 @@
       "videoId": "",
       "image": "https://eadn-wc04-4899773.nxedge.io/wp-content/uploads/2023/08/TSG-Pass-Pro-riding-on-field-1024x768.jpg",
       "sourceId": "fallmantech-1ir0tvi",
-      "source": "FallmanTech",
+      "source": "FallmanTech (Site feed)",
       "sourceDomain": "fallman.tech",
       "sourceKind": "feed",
       "deck": "onewheel",
-      "feedUrl": "https://fallman.tech/feed/",
+      "feedUrl": "https://fallman.tech/feed",
       "duplicateSourceIds": [
-        "fallmantech-1ir0tvi",
-        "fallman-tech-onewheel-search-feed-1dn64sj",
-        "fallmantech-1dn64sj"
+        "fallmantech-1ir0tvi"
       ],
       "mergedItemCount": 4
     },
@@ -19453,9 +19477,7 @@
       "feedUrl": "https://news.google.com/rss/search?ceid=US%3Aen&gl=US&hl=en-US&q=%22future+motion%22",
       "duplicateSourceIds": [
         "future-motion-google-news-ftx3vn",
-        "onewheel-google-news-xwe1wh",
-        "onewheel-google-news-1xmgk0a",
-        "onewheel-google-news-p1u7u8"
+        "onewheel-google-news-xwe1wh"
       ],
       "mergedItemCount": 4
     },
@@ -41325,7 +41347,7 @@
       "title": "Latest",
       "url": "/feeds/all.xml",
       "sourceCount": 131,
-      "articleCount": 1721
+      "articleCount": 1723
     },
     {
       "id": "onewheel",
@@ -41346,7 +41368,7 @@
       "title": "Video + podcasts",
       "url": "/feeds/video.xml",
       "sourceCount": 65,
-      "articleCount": 718
+      "articleCount": 720
     },
     {
       "id": "gear",
