@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T18:28:49.186Z",
+  "generatedAt": "2026-12-24T00:43:29.609Z",
   "siteUrl": "https://gigorbust.github.io/FloatFeed-Pages/",
   "stats": {
-    "currentArticles": 312,
-    "archiveArticles": 1411
+    "currentArticles": 308,
+    "archiveArticles": 1416
   },
   "decks": [
     {
@@ -14,7 +14,7 @@
       "description": "Current Onewheel-community stories across every publishing topic.",
       "sourceCount": 131,
       "feedSourceCount": 129,
-      "articleCount": 1723,
+      "articleCount": 1724,
       "rssUrl": "/feeds/all.xml"
     },
     {
@@ -47,7 +47,7 @@
       "description": "YouTube, media feeds, podcasts, and riding videos.",
       "sourceCount": 65,
       "feedSourceCount": 65,
-      "articleCount": 720,
+      "articleCount": 721,
       "rssUrl": "/feeds/video.xml"
     },
     {
@@ -1900,7 +1900,7 @@
       "kind": "video",
       "sourcePlatform": "YouTube",
       "hasFeed": true,
-      "articleCount": 12,
+      "articleCount": 13,
       "sourceStatus": {
         "publisher": "unverified",
         "endpoint": "valid_feed",
@@ -2969,6 +2969,27 @@
     }
   ],
   "articles": [
+    {
+      "id": "xutctm-mspp9h",
+      "title": "Falcon II for Pint Installation",
+      "description": "Get flying with the Falcon IIs - now for Onewheel Pint! This guide will walk you through the installation process and setup.",
+      "contentHtml": "<p>Get flying with the Falcon IIs - now for Onewheel Pint! This guide will walk you through the installation process and setup.</p>",
+      "url": "https://www.youtube.com/watch?v=L2MntMxIHGQ",
+      "publishedAt": "2026-12-23T20:11:00.000Z",
+      "author": "FlightFins",
+      "videoId": "L2MntMxIHGQ",
+      "image": "https://i1.ytimg.com/vi/L2MntMxIHGQ/hqdefault.jpg",
+      "sourceId": "flightfins-1uyzyyl",
+      "source": "FlightFins",
+      "sourceDomain": "youtube.com",
+      "sourceKind": "video",
+      "deck": "video",
+      "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCAa4SxPb_VJX0jSHcrqpv5w",
+      "duplicateSourceIds": [
+        "flightfins-1uyzyyl"
+      ],
+      "mergedItemCount": 1
+    },
     {
       "id": "wy3sje-1mfabo8",
       "title": "How To Curb Nudge A Onewheel #onewheel",
@@ -19495,9 +19516,7 @@
       "feedUrl": "https://news.google.com/rss/search?ceid=US%3Aen&gl=US&hl=en-US&q=%22future+motion%22",
       "duplicateSourceIds": [
         "future-motion-google-news-ftx3vn",
-        "onewheel-google-news-xwe1wh",
-        "onewheel-google-news-1xmgk0a",
-        "onewheel-google-news-p1u7u8"
+        "onewheel-google-news-xwe1wh"
       ],
       "mergedItemCount": 4
     },
@@ -36215,7 +36234,6 @@
       "feedUrl": "https://oneradwheel.com/category/onewheel/feed",
       "duplicateSourceIds": [
         "freshlycharged-jimmy-chang-oneradwheel-onewheel-feed-kgrwwr",
-        "freshlycharged-jimmy-chang-oneradwheel-onewheel-feed-14e45ng",
         "oneradwheel-onewheel-blog-kgrwwr",
         "oneradwheel-onewheel-95d8q0"
       ],
@@ -36285,7 +36303,6 @@
       "feedUrl": "https://oneradwheel.com/category/onewheel/feed",
       "duplicateSourceIds": [
         "freshlycharged-jimmy-chang-oneradwheel-onewheel-feed-kgrwwr",
-        "freshlycharged-jimmy-chang-oneradwheel-onewheel-feed-14e45ng",
         "oneradwheel-onewheel-blog-kgrwwr",
         "oneradwheel-onewheel-95d8q0"
       ],
@@ -36356,7 +36373,6 @@
       "feedUrl": "https://oneradwheel.com/category/onewheel/feed",
       "duplicateSourceIds": [
         "freshlycharged-jimmy-chang-oneradwheel-onewheel-feed-kgrwwr",
-        "freshlycharged-jimmy-chang-oneradwheel-onewheel-feed-14e45ng",
         "oneradwheel-onewheel-blog-kgrwwr"
       ],
       "mergedItemCount": 3
@@ -36400,7 +36416,6 @@
       "feedUrl": "https://oneradwheel.com/category/onewheel/feed",
       "duplicateSourceIds": [
         "freshlycharged-jimmy-chang-oneradwheel-onewheel-feed-kgrwwr",
-        "freshlycharged-jimmy-chang-oneradwheel-onewheel-feed-14e45ng",
         "oneradwheel-onewheel-blog-kgrwwr"
       ],
       "mergedItemCount": 3
@@ -36592,7 +36607,6 @@
       "feedUrl": "https://oneradwheel.com/category/onewheel/feed",
       "duplicateSourceIds": [
         "freshlycharged-jimmy-chang-oneradwheel-onewheel-feed-kgrwwr",
-        "freshlycharged-jimmy-chang-oneradwheel-onewheel-feed-14e45ng",
         "oneradwheel-onewheel-blog-kgrwwr"
       ],
       "mergedItemCount": 3
@@ -36615,7 +36629,6 @@
       "feedUrl": "https://oneradwheel.com/category/onewheel/feed",
       "duplicateSourceIds": [
         "freshlycharged-jimmy-chang-oneradwheel-onewheel-feed-kgrwwr",
-        "freshlycharged-jimmy-chang-oneradwheel-onewheel-feed-14e45ng",
         "oneradwheel-onewheel-blog-kgrwwr"
       ],
       "mergedItemCount": 3
@@ -36701,7 +36714,6 @@
       "feedUrl": "https://oneradwheel.com/category/onewheel/feed",
       "duplicateSourceIds": [
         "freshlycharged-jimmy-chang-oneradwheel-onewheel-feed-kgrwwr",
-        "freshlycharged-jimmy-chang-oneradwheel-onewheel-feed-14e45ng",
         "oneradwheel-onewheel-blog-kgrwwr"
       ],
       "mergedItemCount": 3
@@ -37388,7 +37400,6 @@
       "feedUrl": "https://oneradwheel.com/category/onewheel/feed",
       "duplicateSourceIds": [
         "freshlycharged-jimmy-chang-oneradwheel-onewheel-feed-kgrwwr",
-        "freshlycharged-jimmy-chang-oneradwheel-onewheel-feed-14e45ng",
         "oneradwheel-onewheel-blog-kgrwwr"
       ],
       "mergedItemCount": 3
@@ -41364,7 +41375,7 @@
       "title": "Latest",
       "url": "/feeds/all.xml",
       "sourceCount": 131,
-      "articleCount": 1723
+      "articleCount": 1724
     },
     {
       "id": "onewheel",
@@ -41385,7 +41396,7 @@
       "title": "Video + podcasts",
       "url": "/feeds/video.xml",
       "sourceCount": 65,
-      "articleCount": 720
+      "articleCount": 721
     },
     {
       "id": "gear",
