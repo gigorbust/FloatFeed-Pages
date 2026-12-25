@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T12:29:55.906Z",
+  "generatedAt": "2026-12-25T18:28:03.449Z",
   "siteUrl": "https://gigorbust.github.io/FloatFeed-Pages/",
   "stats": {
-    "currentArticles": 303,
+    "currentArticles": 304,
     "archiveArticles": 1425
   },
   "decks": [
@@ -14,7 +14,7 @@
       "description": "Current Onewheel-community stories across every publishing topic.",
       "sourceCount": 131,
       "feedSourceCount": 129,
-      "articleCount": 1728,
+      "articleCount": 1729,
       "rssUrl": "/feeds/all.xml"
     },
     {
@@ -47,7 +47,7 @@
       "description": "YouTube, media feeds, podcasts, and riding videos.",
       "sourceCount": 65,
       "feedSourceCount": 65,
-      "articleCount": 723,
+      "articleCount": 724,
       "rssUrl": "/feeds/video.xml"
     },
     {
@@ -2868,7 +2868,7 @@
       "kind": "video",
       "sourcePlatform": "YouTube",
       "hasFeed": true,
-      "articleCount": 59,
+      "articleCount": 60,
       "sourceStatus": {
         "publisher": "unverified",
         "endpoint": "valid_feed",
@@ -2970,6 +2970,27 @@
   ],
   "articles": [
     {
+      "id": "1myblo5-48s3eu",
+      "title": "Onewheel tricks on frozen obstacles ❄️",
+      "description": "When I find an obstacle that seems slidable, I just have to try! Onewheel tricks on frozen obstacles in the MTB park!",
+      "contentHtml": "<p>When I find an obstacle that seems slidable, I just have to try! Onewheel tricks on frozen obstacles in the MTB park!</p>",
+      "url": "https://www.youtube.com/shorts/-wzPNje9wCw",
+      "publishedAt": "2026-12-25T17:14:01.000Z",
+      "author": "Vinie Vizzle",
+      "videoId": "-wzPNje9wCw",
+      "image": "https://i2.ytimg.com/vi/-wzPNje9wCw/hqdefault.jpg",
+      "sourceId": "vinie-vizzle-7ackvr",
+      "source": "Vinie Vizzle",
+      "sourceDomain": "youtube.com",
+      "sourceKind": "video",
+      "deck": "video",
+      "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCr8p39gXe912ZG-jDWpCM_A",
+      "duplicateSourceIds": [
+        "vinie-vizzle-7ackvr"
+      ],
+      "mergedItemCount": 1
+    },
+    {
       "id": "1b4x7rq-pr77lg",
       "title": "The Top Right Corner Explains Everything 👀",
       "description": "#DodgeViper #CarsAndCoffee #CarCulture An insanely clean Dodge Viper roller leaving Cars and Coffee in Corona, California. The main footage was captured on my iPhone, while the Insta360 in the top right corner reveals exactly how I got the shot. A Grinch costume, a Onewheel, and a completely different approach to automotive cinematography. Take action and stay motivated. #Insta360 #Onewheel https://www.instagram.com/magic_sk8board_media/ https://www.tiktok.com/@magic_sk8board_media",
@@ -2988,7 +3009,7 @@
       "duplicateSourceIds": [
         "magic-skateboard-media-1ivrf8g"
       ],
-      "mergedItemCount": 1
+      "mergedItemCount": 2
     },
     {
       "id": "108amvl-pr77lg",
@@ -19558,7 +19579,9 @@
       "feedUrl": "https://news.google.com/rss/search?ceid=US%3Aen&gl=US&hl=en-US&q=%22future+motion%22",
       "duplicateSourceIds": [
         "future-motion-google-news-ftx3vn",
-        "onewheel-google-news-xwe1wh"
+        "onewheel-google-news-xwe1wh",
+        "onewheel-google-news-1xmgk0a",
+        "onewheel-google-news-p1u7u8"
       ],
       "mergedItemCount": 4
     },
@@ -34834,7 +34857,7 @@
         "onewheel-google-news-p1u7u8",
         "future-motion-google-news-ftx3vn"
       ],
-      "mergedItemCount": 3
+      "mergedItemCount": 4
     },
     {
       "id": "jzevl7-1k6th9l",
@@ -41476,7 +41499,7 @@
       "title": "Latest",
       "url": "/feeds/all.xml",
       "sourceCount": 131,
-      "articleCount": 1728
+      "articleCount": 1729
     },
     {
       "id": "onewheel",
@@ -41497,7 +41520,7 @@
       "title": "Video + podcasts",
       "url": "/feeds/video.xml",
       "sourceCount": 65,
-      "articleCount": 723
+      "articleCount": 724
     },
     {
       "id": "gear",
