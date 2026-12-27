@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-26T18:26:04.887Z",
+  "generatedAt": "2026-12-27T00:46:19.405Z",
   "siteUrl": "https://gigorbust.github.io/FloatFeed-Pages/",
   "stats": {
-    "currentArticles": 301,
+    "currentArticles": 302,
     "archiveArticles": 1453
   },
   "decks": [
@@ -14,7 +14,7 @@
       "description": "Current Onewheel-community stories across every publishing topic.",
       "sourceCount": 133,
       "feedSourceCount": 131,
-      "articleCount": 1754,
+      "articleCount": 1755,
       "rssUrl": "/feeds/all.xml"
     },
     {
@@ -25,7 +25,7 @@
       "description": "Primary FloatFeed lane: Onewheel, Floatwheel, EUC, e-skate, VESC, and rider culture.",
       "sourceCount": 15,
       "feedSourceCount": 14,
-      "articleCount": 127,
+      "articleCount": 128,
       "rssUrl": "/feeds/onewheel.xml"
     },
     {
@@ -1262,7 +1262,7 @@
       "kind": "feed",
       "sourcePlatform": "Publisher",
       "hasFeed": true,
-      "articleCount": 9,
+      "articleCount": 10,
       "sourceStatus": {
         "publisher": "unverified",
         "endpoint": "valid_feed",
@@ -1363,8 +1363,8 @@
     },
     {
       "id": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "title": "Onewheel DIY Mods Archives - The Sideways Movement",
-      "displayName": "Onewheel DIY Mods Archives - The Sideways Movement",
+      "title": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
+      "displayName": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
       "domain": "thesidewaysmovement.com",
       "siteUrl": "https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/",
       "feedUrl": "https://thesidewaysmovement.com/category/onewheel/onewheel-diy-mods/feed/",
@@ -1375,18 +1375,18 @@
       "articleCount": 10,
       "sourceStatus": {
         "publisher": "unverified",
-        "endpoint": "valid_feed",
-        "ingestion": "succeeded",
-        "cache": "not_used",
+        "endpoint": "fetch_failed",
+        "ingestion": "failed",
+        "cache": "fallback",
         "content": "nonempty",
         "directoryOnly": false
       },
-      "fetchStatus": "ok_nonempty"
+      "fetchStatus": "cached_fallback"
     },
     {
       "id": "onewheel-tips-archives-the-sideways-movement-stokpg",
-      "title": "Onewheel Tips Archives - The Sideways Movement",
-      "displayName": "Onewheel Tips Archives - The Sideways Movement",
+      "title": "Onewheel Tips Archives - The Sideways Movement (Category)",
+      "displayName": "Onewheel Tips Archives - The Sideways Movement (Category)",
       "domain": "thesidewaysmovement.com",
       "siteUrl": "https://thesidewaysmovement.com/category/onewheel/onewheel-tips/",
       "feedUrl": "https://thesidewaysmovement.com/category/onewheel/onewheel-tips/feed/",
@@ -1397,13 +1397,13 @@
       "articleCount": 10,
       "sourceStatus": {
         "publisher": "unverified",
-        "endpoint": "valid_feed",
-        "ingestion": "succeeded",
-        "cache": "not_used",
+        "endpoint": "fetch_failed",
+        "ingestion": "failed",
+        "cache": "fallback",
         "content": "nonempty",
         "directoryOnly": false
       },
-      "fetchStatus": "ok_nonempty"
+      "fetchStatus": "cached_fallback"
     },
     {
       "id": "pev-dev-latest-posts-1cj89fa",
@@ -1463,13 +1463,13 @@
       "articleCount": 3,
       "sourceStatus": {
         "publisher": "unverified",
-        "endpoint": "valid_feed",
-        "ingestion": "succeeded",
-        "cache": "not_used",
+        "endpoint": "fetch_failed",
+        "ingestion": "failed",
+        "cache": "fallback",
         "content": "nonempty",
         "directoryOnly": false
       },
-      "fetchStatus": "ok_nonempty"
+      "fetchStatus": "cached_fallback"
     },
     {
       "id": "uneroo-fr-181vp5c",
@@ -3013,6 +3013,29 @@
     }
   ],
   "articles": [
+    {
+      "id": "sjr3lj-1924x50",
+      "title": "Battle for the Berm: a Onewheel racing game",
+      "description": "Battle for the Berm is a small racing game on dirt, for when it’s raining or the board is charging. You race three others, and the two fastest go through to the next round. It works on your phone and there is nothing to install. Sound offPause CarveTap to change lineLeanHold to speed up Battle ... Read more",
+      "contentHtml": "<p class=\"wp-block-paragraph\">Battle for the Berm is a small racing game on dirt, for when it’s raining or the board is charging. You race three others, and the two fastest go through to the next round. It works on your phone and there is nothing to install.</p>\n\n\n\n<style>\n/* Lettering: Squada One, SIL Open Font License */\n@font-face{font-family:\"FT Race\";src:url(data:font/woff2;base64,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) format(\"woff2\");font-display:swap}\n#ft-ride{--big:\"FT Race\",Impact,\"Arial Narrow\",sans-serif-condensed,sans-serif;--ink:#14100d;--yel:#f3b33e;--red:#d93a26;--paper:#14100d;max-width:860px;margin:0 auto;color:var(--ink);font:16px/1.45 \"Schibsted Grotesk\",\"Segoe UI\",system-ui,sans-serif;-webkit-tap-highlight-color:transparent}\n#ft-ride *{box-sizing:border-box}\n#ft-ride .box{position:relative;background:var(--ink);border-radius:18px;padding:8px;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}\n#ft-ride .view{position:relative;border-radius:12px;overflow:hidden;background:#c4934f}\n#ft-ride canvas{display:block;width:100%;height:420px}\n#ft-ride.on canvas{touch-action:none}\n#ft-ride .tools{position:absolute;right:8px;bottom:8px;display:flex;gap:6px}\n#ft-ride .tools button{min-height:44px;padding:0 13px;border:0;border-radius:10px;background:rgba(20,16,13,.72);color:#fff;font-family:inherit;font-weight:600;font-size:14px;line-height:1;cursor:pointer}\n#ft-ride .panel{position:absolute;inset:0;display:flex;overflow:auto;padding:14px;background:rgba(20,16,13,.28)}\n#ft-ride [hidden]{display:none!important}\n#ft-ride .card{margin:auto;width:100%;max-width:400px;background:var(--paper);border-radius:14px;padding:18px 20px}\n#ft-ride .card h2{text-wrap:balance;margin:0 0 6px;padding:0;border:0;font-size:42px;line-height:1;font-weight:400;font-family:var(--big);letter-spacing:.01em;text-transform:uppercase;color:#fff}\n#ft-ride .card p{margin:0 0 12px;font-size:16px;color:#efe6d6}\n#ft-ride .score{font-family:var(--big);color:var(--yel);font-size:68px;line-height:.95;font-weight:400;font-variant-numeric:tabular-nums;margin:4px 0 6px}\n#ft-ride .row{display:flex;flex-wrap:wrap;gap:8px}\n#ft-ride .row button{flex:1 1 120px;min-height:50px;border:0;border-radius:10px;font-family:inherit;font-weight:700;font-size:17px;line-height:1.1;cursor:pointer;background:var(--yel);color:var(--ink)}\n#ft-ride .row button.alt{background:#fff}\n#ft-ride .pads{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}\n#ft-ride .pads button{min-height:84px;border:0;border-radius:12px;font-family:inherit;font-weight:800;font-size:21px;line-height:1.15;color:var(--ink);background:#f3f0e4;cursor:pointer;touch-action:none;-webkit-user-select:none;user-select:none}\n#ft-ride .pads button+button{background:var(--yel)}\n#ft-ride .pads small{display:block;font-size:14px;font-weight:500}\n#ft-ride .pads button.down{transform:translateY(2px);filter:brightness(.88)}\n#ft-ride button:focus-visible{outline:3px solid #2f7fd0;outline-offset:2px}\n#ft-ride .say{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}\n#ft-ride .bolt{height:9px;margin:2px 0 10px;background:var(--yel);clip-path:polygon(0 45%,46% 30%,44% 0,56% 45%,100% 55%,54% 70%,56% 100%,44% 60%)}\n#ft-ride .pads button,#ft-ride .row button{font-family:var(--big);font-weight:400;text-transform:uppercase;letter-spacing:.02em}\n#ft-ride .pads button{font-size:33px;line-height:1}\n#ft-ride .row button{font-size:23px;padding:0 8px}\n#ft-ride .pads small{font-family:\"Schibsted Grotesk\",\"Segoe UI\",system-ui,sans-serif;letter-spacing:0;text-transform:none}\n</style>\n<div id=\"ft-ride\">\n<div class=\"box\">\n<div class=\"view\">\n<canvas aria-label=\"Battle for the Berm, a dirt racing game\"></canvas>\n<div class=\"tools\"><button type=\"button\" data-a=\"sound\" aria-pressed=\"false\">Sound off</button><button type=\"button\" data-a=\"pause\" hidden>Pause</button></div>\n</div>\n<div class=\"pads\"><button type=\"button\" data-a=\"carve\">Carve<small>Tap to change line</small></button><button type=\"button\" data-a=\"lean\">Lean<small>Hold to speed up</small></button></div>\n<div class=\"panel\"><div class=\"card\">\n<h2>Battle for the Berm</h2>\n<div class=\"bolt\" aria-hidden=\"true\"></div>\n<div class=\"score\" hidden></div>\n<p class=\"msg\">Four riders in every heat, and the two fastest go through. Take the ramps, ride high on the berms, and ease off when the nose comes up.</p>\n<p class=\"best\" hidden></p>\n<div class=\"row\"><button type=\"button\" data-a=\"go\">Start racing</button><button type=\"button\" class=\"alt\" data-a=\"share\" hidden>Share result</button></div>\n</div></div>\n</div>\n<div class=\"say\" aria-live=\"polite\"></div>\n</div>\n<script>\n(function(){\n'use strict';\n// Written without the \"and\" sign on purpose: WordPress can change that character inside pasted scripts.\nvar root=document.getElementById('ft-ride');\nif(!root){return;}\nvar q=function(s){return root.querySelector(s);};\nvar cv=q('canvas'),c=cv.getContext('2d'),panel=q('.panel');\nvar btn={};\nroot.querySelectorAll('[data-a]').forEach(function(b){btn[b.dataset.a]=b;});\nvar calm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;\nvar BIG='\"FT Race\",Impact,\"Arial Narrow\",sans-serif-condensed,sans-serif';\nvar FONT='\"Schibsted Grotesk\",\"Segoe UI\",system-ui,sans-serif';\n// ---- Settings that change how the game feels ----\nvar SET={\n  top:26,        // speed the board can hold on flat ground\n  hill:7,        // lost on the steepest climb\n  whoops:5,      // lost over whoops\n  berm:3,        // won on the berm, twice as much is lost on the flat inside\n  soft:14,       // top speed in ruts and on the go-around\n  push:0.86,     // share of the limit where pushback starts\n  gain:8.5,      // speed won per second while leaning\n  drop:7,        // speed lost per second when you ease off\n  slow:6,        // rolling pace\n  px:13.5,       // screen distance per speed and second\n  show:1.5,      // speed on screen in km/h is this times the speed above\n  pace:[0.70,0.755,0.81], // how hard the others push in each round\n  skill:[0.8,0.88,0.94]    // how often they pick the right line\n};\nvar END=10400,ROUND=['Quarterfinal','Semifinal','Final'],PLACE=['','1st','2nd','3rd','4th'];\n// ---- Track of the day: same for everyone on the same date ----\nvar now=new Date(),day=now.getFullYear()*10000+(now.getMonth()+1)*100+now.getDate();\nvar dayName=now.getDate()+' '+['January','February','March','April','May','June','July','August','September','October','November','December'][now.getMonth()];\nfunction rng(a){return function(){a=(a+0x6D2B79F5)|0;var t=Math.imul(a^(a>>>15),1|a);t=(t+Math.imul(t^(t>>>7),61|t))^t;return ((t^(t>>>14))>>>0)/4294967296;};}\nvar hills=[],items=[],zones=[],rivals=[],round=0,total=0;\nfunction makeTrack(){\n  var r=rng(day*10+round),x=1300,g,bag=[],k,lane,last=-1,run=0,o;\n  hills=[];items=[];\n  while(x<END-1300){g=750+r()*600;hills.push({x:x,L:g,A:(0.045+r()*0.04)*g});x+=g+300+r()*800;}\n  x=950;\n  while(x<END-650){\n    if(r()<0.5){\n      lane=r()<0.5?0:1;run=lane===last?run+1:0;if(run>1){lane=1-lane;run=0;}last=lane;\n      k=r();\n      items.push({x:x,lane:lane,L:0,kind:k<0.42?'rock':(k<0.74?'bale':'board'),best:1-lane});\n      x+=390-round*35+r()*150;\n    }else{\n      if(!bag.length){bag=['box','berm','whoops','rut'];}\n      k=bag.splice(Math.floor(r()*bag.length),1)[0];\n      lane=r()<0.5?0:1;\n      o={x:x,lane:lane,kind:k,L:{box:170,berm:520,whoops:380,rut:300}[k],best:{box:lane,berm:0,whoops:-1,rut:1-lane}[k]};\n      if(k==='berm'){o.lane=0;}\n      items.push(o);x+=o.L+(k==='box'?400:300)+r()*110;\n    }\n  }\n  zones=items.filter(function(o){return o.L>0;});\n}\nmakeTrack();\nfunction height(x){var s=0,i,h;for(i=0;i<hills.length;i++){h=hills[i];if(x>h.x){if(x<h.x+h.L){s+=h.A*(1-Math.cos(6.28318*(x-h.x)/h.L))/2;}}}return s;}\nfunction slope(x){return (height(x+4)-height(x-4))/8;}\nfunction zoneAt(x){for(var i=0;i<zones.length;i++){if(x>=zones[i].x){if(x<=zones[i].x+zones[i].L){return zones[i];}}}return null;}\nfunction edgeOf(z,x){return Math.min(1,Math.min(x-z.x,z.x+z.L-x)/70);}\nfunction limit(r){\n  var L=SET.top-SET.hill*Math.max(0,Math.min(1,slope(r.x)/0.27)),z=zoneAt(r.x);\n  if(z){\n    if(z.kind==='whoops'){L-=SET.whoops*edgeOf(z,r.x);}\n    if(z.kind==='berm'){L+=(r.lane===0?SET.berm:-SET.berm*2)*edgeOf(z,r.x);}\n  }\n  return L;\n}\nfunction isSoft(r){var z=zoneAt(r.x);if(!z){return false;}if(z.kind==='rut'){return r.lane===z.lane;}return z.kind==='box'?r.lane!==z.lane:false;}\n// Ramp up the black box, off the end and through the air\nfunction fly(r,d){\n  var z=zoneAt(r.x),on=z?(z.kind==='box'?r.lane===z.lane:false):false,u;\n  r.land=false;\n  if(on){u=r.x-z.x;r.z=34*Math.min(1,u/48);r.vz=30+r.v*3.4;}\n  else if(r.z>0){r.vz-=520*d;r.z+=r.vz*d;if(r.z<=0){r.z=0;r.land=true;}}\n}\n// ---- State ----\nvar G={mode:'start',x:260,v:0,pos:1,lane:1,z:0,lean:0.25,nose:0,crash:0,pop:[]},hold=false,W=430,H=420,S=1,store={};\nvar ME={m:'#ee6f1d',d:'#bd4a12',l:'#f7a63a',b:'#ffc84f',n:'05',f:'#3f8fb5'};\nvar KITS=[{m:'#2b7fb8',d:'#1c5d8c',l:'#56a8dc',b:'#f7f1e4',n:'17',f:'#f7f1e4'},{m:'#4c8a3c',d:'#33652a',l:'#76b35c',b:'#e9e06a',n:'44',f:'#e9e06a'},{m:'#e9e2d4',d:'#b9b0a0',l:'#fffaf0',b:'#c22f2a',n:'82',f:'#c22f2a'}];\nfunction fresh(){\n  makeTrack();dust=[];\n  G={mode:'grid',wait:2.7,x:0,v:0,t:0,lean:0,lane:1,pos:1,z:0,vz:0,nose:0,load:0,over:0,crash:0,falls:0,safe:0,why:'',pop:[],done:0,buzz:0,bump:0,place:1,kit:ME,holeshot:0};\n  var r=rng(day*10+round+7);\n  rivals=KITS.map(function(k,i){return {kit:k,x:[0,-62,-62][i],lane:[0,1,0][i],pos:[0,1,0][i],v:0,z:0,vz:0,lean:0,nose:0,crash:0,why:'',next:0,skip:null,r:rng(day+round*97+i*31),pace:SET.pace[round]+(i-1)*0.022+(r()-0.5)*0.02};});\n}\nfunction pop(s,col){G.pop=G.pop.slice(-1);G.pop.push({s:s,a:1.2,col:col||'#171714'});}\nfunction buzz(p){if(navigator.vibrate){try{navigator.vibrate(p);}catch(e){}}}\nfunction crash(why){\n  G.crash=1.5;kick(18,1.7);G.why=why;G.falls++;G.crashV=Math.max(G.v,11);G.over=0;hold=false;\n  pop({nose:'Nosedive!',rock:'Rock!',bale:'Hay bale!',board:'Loose board!'}[why],'#b3261a');\n  buzz([90,40,120]);thump();\n}\nfunction clear(lane,x,me){\n  var a=[G].concat(rivals),i;\n  for(i=0;i<a.length;i++){if(a[i]!==me){if(a[i].lane===lane){if(Math.abs(a[i].x-x)<72){return false;}}}}\n  return true;\n}\nfunction ahead(me){\n  var a=[G].concat(rivals),best=null,i,dx;\n  for(i=0;i<a.length;i++){if(a[i]!==me){dx=a[i].x-me.x;if(dx>4){if(dx<60){if(Math.abs(a[i].pos-me.pos)<0.5){if(Math.abs(a[i].z-me.z)<20){if(a[i].crash<=0){best=a[i];}}}}}}}\n  return best;\n}\nfunction drive(r,d){\n  var o,t,h,i;\n  if(r.crash>0){r.crash-=d;r.v*=Math.exp(-d*1.6);r.x+=r.v*SET.px*d*0.55;if(r.crash<=0){r.v=SET.slow;}return;}\n  while(r.next<items.length){\n    o=items[r.next];if(o.x-r.x>230){break;}\n    r.next++;\n    if(o.best>=0){if(r.z<=0){t=r.r()<SET.skill[round]?o.best:1-o.best;if(t===r.lane||clear(t,r.x,r)){r.lane=t;}}}\n  }\n  h=ahead(r);\n  t=limit(r)*r.pace;\n  // keeps the field together without making it unfair\n  if(r.x<G.x-420){t*=1.05;}\n  if(r.x>G.x+420){t*=0.96;}\n  if(isSoft(r)){t=Math.min(t,SET.soft);}\n  if(h){if(h.v<t){t=Math.max(SET.slow,h.v-0.6);}}\n  r.lean+=((r.v<t?1:0.25)-r.lean)*Math.min(1,d*6);\n  r.v+=Math.max(-14*d,Math.min(SET.gain*d,t-r.v));\n  r.pos+=(r.lane-r.pos)*Math.min(1,d*11);\n  r.x+=r.v*SET.px*d;fly(r,d);\n  for(i=0;i<items.length;i++){o=items[i];if(!o.L){if(o!==r.skip){if(Math.abs(o.x-r.x)<22){if(Math.abs(r.pos-o.lane)<0.5){if(r.z<12){r.skip=o;r.crash=1.5;r.why=o.kind;}}}}}}\n}\nfunction step(d){\n  var i,o,dx,L,h,n;\n  dust.forEach(function(o){o.a-=d*1.05;o.r+=o.g*d;o.y-=o.u*d;});dust=dust.filter(function(o){return o.a>0;});\n  G.pop.forEach(function(p){p.a-=d;});G.pop=G.pop.filter(function(p){return p.a>0;});\n  if(G.mode==='grid'){\n    i=Math.ceil(G.wait/0.9);G.wait-=d;\n    if(Math.ceil(G.wait/0.9)!==i){tone(G.wait>0?440:880,G.wait>0?440:880,0.2,'square');}\n    if(G.wait<=0){G.mode='ride';G.v=SET.slow;if(finger!==null){lean(true);}pop('Go!');}\n    return;\n  }\n  rivals.forEach(function(r){drive(r,d);});\n  [G].concat(rivals).forEach(function(r){if(r.crash<=0){if(r.z<=0){r.du=(r.du||0)+d*Math.max(0,r.v-4)*(1.3+3*Math.abs(r.lane-r.pos)+(isSoft(r)?1.5:0));if(r.du>1){r.du=0;kick(1,r.v/20,r);}}}});\n  if(G.mode==='home'){G.t0+=d;G.v*=Math.exp(-d*1.3);G.x+=G.v*SET.px*d;G.lean*=0.9;G.nose*=0.9;G.done-=d;if(G.done<=0){finish();}return;}\n  G.t+=d;\n  G.place=1;rivals.forEach(function(r){if(r.x>G.x){G.place++;}});\n  if(G.crash>0){\n    G.crash-=d;G.crashV*=Math.exp(-d*1.6);G.x+=G.crashV*SET.px*d*0.55;G.z=0;\n    if(G.x>END-60){G.x=END-60;}\n    if(G.crash<=0){G.v=SET.slow;G.safe=1.6;G.lean=0;G.nose=0;G.load=0;if(finger!==null){lean(true);}}\n    return;\n  }\n  G.lean+=((hold?1:0)-G.lean)*Math.min(1,d*9);\n  L=limit(G);\n  if(G.z<=0){\n    G.v+=(SET.gain*G.lean*(G.load>SET.push?0.6:1)-SET.drop*(1-G.lean)-slope(G.x)*7)*d;\n    if(isSoft(G)){if(G.v>SET.soft){G.v-=26*d;}}\n  }\n  if(G.v<SET.slow){G.v=SET.slow;}\n  G.load=G.v/L;\n  G.over=G.z>0?0:(G.load>1?G.over+d*(1+(G.load-1)*9):Math.max(0,G.over-d*2));\n  if(G.load>SET.push){G.buzz-=d;if(G.buzz<0){buzz(35);G.buzz=0.22;}}\n  G.nose+=((G.load>SET.push?Math.min(1,(G.load-SET.push)/(1-SET.push)):0)*0.2-G.lean*0.05-G.nose)*Math.min(1,d*10);\n  G.pos+=(G.lane-G.pos)*Math.min(1,d*13);\n  G.x+=G.v*SET.px*d;fly(G,d);\n  if(G.land){\n    if(G.load>0.93){if(G.safe<=0){crash('nose');return;}}\n    kick(9,1.3);if(G.v>12){G.v=Math.min(L*0.92,G.v+1.5);pop('Clean landing!');ding();}\n  }\n  if(G.safe>0){G.safe-=d;}\n  if(G.bump>0){G.bump-=d;}\n  if(!G.holeshot){if(G.x>650){G.holeshot=1;if(G.place===1){pop('Holeshot!');ding();}}}\n  h=ahead(G);\n  if(h){if(h.v<G.v){G.v=Math.max(SET.slow,h.v-1.5);if(G.bump<=0){pop('No pushing!');buzz(40);G.bump=1.2;}}}\n  for(i=0;i<items.length;i++){\n    o=items[i];if(o.L){continue;}if(o.hit){continue;}\n    dx=Math.abs(o.x-G.x);\n    if(dx<22){if(Math.abs(G.pos-o.lane)<0.5){if(G.z<12){if(G.safe<=0){o.hit=1;crash(o.kind);return;}}}}\n  }\n  if(G.over>0.34){if(G.safe<=0){crash('nose');return;}}\n  if(G.x>=END){n=1;rivals.forEach(function(r){if(r.x>=END){n++;}});G.place=n;G.mode='home';G.done=1.9;G.t0=0;pop(PLACE[n]+' place!');ding();}\n}\n// ---- Result ----\nfunction clock(t){var m=Math.floor(t/60),n=(t-m*60).toFixed(1);if(n==='60.0'){m++;n='0.0';}return m+':'+(n.length<4?'0':'')+n;}\nfunction finish(){\n  var through=G.place<3,last=round===2,h,m,key='battle-berm-'+day,old=0,rank,more=through?!last:false,falls;\n  G.mode='over';total+=G.t;G.total=total;allFalls+=G.falls;\n  falls=allFalls===0?'no falls':allFalls+(allFalls===1?' fall':' falls');\n  if(last){h=['','You won!','2nd place','3rd place','4th place'][G.place];m='Three heats with '+falls+'. '+(G.place===1?'Nobody was faster on today’s track.':'Take the ramps and stay high on the berms, that’s where you win time.');}\n  else if(through){h=G.place===1?'You won the heat':'2nd, you’re through';m='The two fastest go on to the next round. The '+(round?'final':'semifinal')+' has '+(round?'the fastest riders.':'less space between the obstacles.');}\n  else{h=PLACE[G.place]+', you’re out';m='The two fastest go through, and you came '+PLACE[G.place]+' in the '+ROUND[round].toLowerCase()+'. '+(G.why==='nose'?'A fall costs more than anything else, so ease off when the nose comes up.':'Look far ahead and pick your line early.');}\n  q('h2').textContent=h;q('.msg').textContent=m;\n  q('.score').textContent=clock(total);q('.score').hidden=false;\n  rank=round*10+(4-G.place);\n  G.share='Battle for the Berm, track of '+dayName+'\\n'+(last?(G.place===1?'Won the final':PLACE[G.place]+' in the final'):'Out in the '+ROUND[round].toLowerCase())+', '+falls+'\\nTime: '+clock(total);\n  rank=rank*1000-total;\n  if(more){q('.best').hidden=true;}\n  else{\n    try{old=parseFloat(localStorage.getItem(key))||-1e6;}catch(e){old=store.best||-1e6;}\n    if(rank>old){store.best=rank;try{localStorage.setItem(key,String(rank));}catch(e){}}\n    q('.best').textContent=rank>old?(old>-1e6?'Your best result on today’s track.':'Everyone gets the same track today, so share and compare.'):'You have done better on today’s track.';\n    q('.best').hidden=false;\n  }\n  btn.go.textContent=more?'Next: '+ROUND[round+1]:'Race again';G.more=more;\n  btn.share.hidden=more;btn.share.textContent='Share result';btn.pause.hidden=true;\n  root.classList.remove('on');panel.hidden=false;hum(0);\n  q('.say').textContent=h+'. Time '+clock(total);\n}\nvar allFalls=0;\nfunction begin(){\n  if(G.mode==='pause'){G.mode=G.was;}\n  else{if(G.more){round++;}else{round=0;total=0;allFalls=0;}fresh();}\n  hold=false;padsUp();panel.hidden=true;btn.pause.hidden=false;root.classList.add('on');last=0;\n}\nfunction pause(){\n  if(G.mode!=='ride'){if(G.mode!=='grid'){return;}}\n  G.was=G.mode;G.mode='pause';hold=false;padsUp();hum(0);\n  q('h2').textContent='Paused';q('.msg').textContent='The race has stopped, take the time you need.';\n  q('.score').hidden=true;q('.best').hidden=true;btn.share.hidden=true;btn.go.textContent='Keep racing';\n  btn.pause.hidden=true;panel.hidden=false;root.classList.remove('on');btn.go.focus({preventScroll:true});\n}\nfunction share(){\n  var s=G.share;\n  if(location.hostname.indexOf('fallman.tech')>=0){s+='\\n'+location.origin+location.pathname;}\n  if(navigator.share){navigator.share({text:s}).catch(function(e){if(e.name!=='AbortError'){copy(s);}});}else{copy(s);}\n}\nfunction copy(s){\n  var bad=function(){btn.share.textContent='Could not copy';};\n  if(!navigator.clipboard){bad();return;}\n  navigator.clipboard.writeText(s).then(function(){btn.share.textContent='Copied';},bad);\n}\n// ---- Sound, off until you turn it on ----\nvar A=null,osc,vol,loud=false;\nfunction hum(v){if(A){vol.gain.setTargetAtTime(loud?v:0,A.currentTime,0.06);}}\nfunction tone(f,to,len,type){\n  if(!loud){return;}\n  var o=A.createOscillator(),g=A.createGain(),t=A.currentTime;\n  o.type=type;o.frequency.setValueAtTime(f,t);o.frequency.exponentialRampToValueAtTime(to,t+len);\n  g.gain.setValueAtTime(0.12,t);g.gain.exponentialRampToValueAtTime(0.001,t+len);\n  o.connect(g);g.connect(A.destination);o.start();o.stop(t+len);\n}\nfunction ding(){tone(660,1320,0.22,'sine');}\nfunction thump(){tone(170,40,0.35,'triangle');}\nfunction sound(){\n  if(!A){\n    var K=window.AudioContext||window.webkitAudioContext;\n    if(!K){return;}\n    A=new K();osc=A.createOscillator();vol=A.createGain();osc.type='triangle';vol.gain.value=0;osc.connect(vol);vol.connect(A.destination);osc.start();\n  }\n  A.resume();loud=!loud;btn.sound.textContent=loud?'Sound on':'Sound off';btn.sound.setAttribute('aria-pressed',String(loud));\n  if(!loud){hum(0);}\n}\n// ---- Controls ----\nvar finger=null;\nfunction padsUp(){finger=null;btn.lean.classList.remove('down');btn.carve.classList.remove('down');}\nfunction carve(){\n  if(G.mode!=='ride'){return;}\n  if(G.crash>0){return;}\n  if(G.z>0){return;}\n  var z=zoneAt(G.x);\n  if(z){if(z.kind==='box'){pop('No way past the box');return;}}\n  G.lane=1-G.lane;\n}\nfunction lean(on){hold=on?(G.mode==='ride'?G.crash<=0:false):false;btn.lean.classList.toggle('down',on);}\nbtn.go.addEventListener('click',begin);\nbtn.share.addEventListener('click',share);\nbtn.sound.addEventListener('click',sound);\nbtn.pause.addEventListener('click',pause);\nfunction leanDown(e){e.preventDefault();finger=e.pointerId;lean(true);}\nbtn.lean.addEventListener('pointerdown',leanDown);\nbtn.carve.addEventListener('pointerdown',function(e){e.preventDefault();btn.carve.classList.add('down');carve();});\ncv.addEventListener('pointerdown',function(e){\n  var b=cv.getBoundingClientRect();\n  if(e.clientX-b.left<b.width/2){carve();}else{leanDown(e);}\n});\n['pointerup','pointercancel'].forEach(function(n){window.addEventListener(n,function(e){\n  btn.carve.classList.remove('down');\n  if(e.pointerId===finger){finger=null;lean(false);}\n});});\nroot.addEventListener('contextmenu',function(e){if(root.classList.contains('on')){e.preventDefault();}});\nvar LEAN=['ArrowRight','KeyD'],CARVE=['ArrowUp','ArrowDown','KeyW','KeyS','Space'];\nwindow.addEventListener('keydown',function(e){\n  if(!root.classList.contains('on')){return;}\n  if(e.ctrlKey||e.metaKey||e.altKey){return;}\n  if(LEAN.indexOf(e.code)>=0){e.preventDefault();finger='key';if(!hold){lean(true);}}\n  else if(CARVE.indexOf(e.code)>=0){if(e.code==='Space'){if(e.target.dataset){if(e.target.dataset.a==='pause'||e.target.dataset.a==='sound'){return;}}}e.preventDefault();if(!e.repeat){carve();}}\n  else if(e.code==='Escape'||e.code==='KeyP'){pause();}\n});\nwindow.addEventListener('keyup',function(e){if(LEAN.indexOf(e.code)>=0){finger=null;lean(false);}});\n// Keyboard and screen reader users can press the two big buttons as well\nbtn.carve.addEventListener('click',function(e){if(e.detail===0){carve();}});\nbtn.lean.addEventListener('keydown',function(e){if(e.code==='Enter'||e.code==='Space'){e.preventDefault();e.stopPropagation();finger='key';lean(true);}});\nbtn.lean.addEventListener('keyup',function(e){if(e.code==='Enter'||e.code==='Space'){finger=null;lean(false);}});\nwindow.addEventListener('blur',function(){finger=null;lean(false);});\ndocument.addEventListener('visibilitychange',function(){if(document.hidden){pause();}});\n// ---- Drawing ----\nfunction size(){\n  var w=cv.parentNode.clientWidth,h=Math.max(250,Math.min(w<560?w*1.08:w*0.56,480,window.innerHeight-150)),d=Math.min(2,window.devicePixelRatio||1);\n  if(!w){return;}\n  cv.style.height=h+'px';cv.width=Math.round(w*d);cv.height=Math.round(h*d);\n  W=Math.max(430,Math.min(800,w));S=w*d/W;H=h*d/S;\n  if(H<330){S=S*H/330;W=W*330/H;H=330;}\n}\nfunction R(x,y,w,h,col){c.fillStyle=col;c.fillRect(x,y,w,h);}\nfunction P(col,a){c.fillStyle=col;c.beginPath();c.moveTo(a[0],a[1]);for(var i=2;i<a.length;i+=2){c.lineTo(a[i],a[i+1]);}c.closePath();c.fill();}\nfunction C(x,y,r,col){c.fillStyle=col;c.beginPath();c.arc(x,y,r,0,6.2832);c.fill();}\nfunction E(x,y,a,b,col){c.fillStyle=col;c.beginPath();c.ellipse(x,y,a,b,0,0,6.2832);c.fill();}\nfunction RR(x,y,w,h,r,col){c.fillStyle=col;c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.fill();}\nfunction LN(a,w,col){c.strokeStyle=col;c.lineWidth=w;c.lineCap='round';c.lineJoin='round';c.beginPath();c.moveTo(a[0],a[1]);for(var i=2;i<a.length;i+=2){c.lineTo(a[i],a[i+1]);}c.stroke();}\nfunction T(s,x,y,px,wt,col,al){c.font=wt+' '+px+'px '+FONT;c.textAlign=al||'left';c.fillStyle=col;c.fillText(s,x,y);}\nfunction hash(n){var s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s);}\nfunction each(gap,par,cam,pad,f){var o=cam*par,i=Math.floor((o-pad)/gap),e=Math.ceil((o+W+pad)/gap);for(;i<=e;i++){f(i*gap+hash(i+gap)*gap*0.45-o,hash(i*3+gap),i,i*gap/par);}}\n// Grain and dust are drawn once and then reused, so it stays fast on phones\nfunction tile(n,f){var k=document.createElement('canvas');k.width=k.height=n;f(k.getContext('2d'));return k;}\nvar grain=tile(256,function(g){for(var i=0;i<2600;i++){var a=hash(i),b=hash(i+0.5),z=hash(i+0.25);g.fillStyle=z<0.55?'rgba(58,33,16,'+(0.1+z*0.35)+')':'rgba(255,222,170,'+(z*0.26)+')';g.fillRect(a*256,b*256,1+hash(i*2.1)*2.4,1+hash(i*1.7)*1.3);}});\nvar puff=tile(64,function(g){var r=g.createRadialGradient(32,32,2,32,32,32);r.addColorStop(0,'rgba(244,216,172,.95)');r.addColorStop(0.5,'rgba(232,198,148,.55)');r.addColorStop(1,'rgba(206,164,110,0)');g.fillStyle=r;g.fillRect(0,0,64,64);});\nvar dust=[];\nfunction kick(n,big,r){if(calm){return;}r=r||G;for(var i=0;i<n;i++){dust.push({x:r.x-10-Math.random()*22,y:-15+r.pos*33-Math.random()*5,r:9+Math.random()*10*big,a:0.95,g:22+Math.random()*34*big,u:8+Math.random()*18});}if(dust.length>110){dust.splice(0,dust.length-110);}}\nfunction oak(x,y,k){\n  var h=48+k*30;P('#3a2718',[x-5,y+2,x-3,y-h,x+4,y-h,x+6,y+2]);LN([x,y-h*0.6,x+17,y-h-6],4,'#3a2718');\n  E(x,y-h-10,42,27,'#3f4224');E(x-26,y-h+3,24,17,'#383a20');E(x+29,y-h,25,18,'#464a28');E(x+8,y-h-24,28,17,'#62642f');E(x+33,y-h-7,15,9,'#6e6d35');E(x-14,y-h-17,18,9,'#565a2c');\n}\nfunction straw(x,y,s,k){for(var i=0;i<5;i++){LN([x+i*3*s,y,x+(i*3-7+hash(k+i)*14)*s,y-(9+hash(k*3+i)*12)*s],1.5*s,i%2?'#d9ad5f':'#b9863f');}}\nfunction bale(x,y){\n  R(x,y-25,50,25,'#c89748');R(x,y-25,50,6,'#e3b968');R(x,y-4,50,4,'#8f6429');\n  for(var i=0;i<13;i++){LN([x+3+hash(x*0+i)*42,y-20+hash(i+9)*15,x+7+hash(i)*42,y-18+hash(i+5)*15],1.2,i%2?'#eccb84':'#9d7030');}\n  R(x+14,y-25,1.8,25,'#6b4a20');R(x+34,y-25,1.8,25,'#6b4a20');\n}\nfunction banner(x,y,k){\n  var w=150;P('#18130f',[x,y,x+7,y-39,x+w,y-39,x+w,y]);R(x+7,y-41,w-7,4,'#3a3029');P('#2a221c',[x,y,x+7,y-39,x+15,y-39,x+10,y]);\n  c.textAlign='left';c.fillStyle='#fff';if(k<0.5){c.font='25px '+BIG;c.fillText('FALLMAN.TECH',x+22,y-11);}else{c.font='17px '+BIG;c.fillText('BATTLE FOR THE BERM',x+18,y-14,126);}\n}\nfunction flag(x,y,t,k){\n  var w=calm?0:Math.sin(t*3+k*9)*4;LN([x,y,x,y-128],2.6,'#2a221c');\n  c.fillStyle=k<0.5?'#f3b33e':'#18130f';c.beginPath();c.moveTo(x,y-128);c.quadraticCurveTo(x+25+w,y-124,x+22+w,y-86);c.quadraticCurveTo(x+18+w,y-54,x,y-36);c.closePath();c.fill();\n  P(k<0.5?'#18130f':'#f3b33e',[x+14+w*0.7,y-110,x+5,y-84,x+10+w*0.4,y-85,x+5,y-58,x+17+w*0.6,y-91,x+11+w*0.5,y-90]);\n}\nfunction tent(x,y){\n  R(x+4,y-62,3.5,62,'#d8d2c6');R(x+103,y-62,3.5,62,'#d8d2c6');R(x+12,y-38,88,38,'#3a2d22');\n  P('#fbf7ee',[x,y-60,x+55,y-94,x+110,y-60]);P('#d9d0c0',[x,y-60,x+55,y-94,x+42,y-60]);R(x,y-60,110,10,'#f1eadc');\n}\nfunction fan(x,y,k,t){\n  var a=calm?0:Math.max(0,Math.sin(t*5+k*20))*5,col=['#2f6f8f','#d2572a','#4d6b3a','#7a4a63','#d79a35'][Math.floor(k*5)];\n  RR(x-6,y-30-a,12,21,5,col);R(x-5,y-12-a,4,13+a,'#2a221c');R(x+1,y-12-a,4,13+a,'#2a221c');C(x,y-35-a,5.2,'#8a5a3c');\n  if(k<0.5){LN([x+4,y-26-a,x+11,y-41-a*1.6],3.2,col);LN([x-4,y-26-a,x-11,y-40-a*1.6],3.2,col);}E(x,y-39-a,k<0.4?10:6,2.6,'#2a221c');\n}\nfunction gantry(x,y,word){\n  R(x-3,y-172,7,172,'#2a221c');R(x+128,y-172,7,172,'#18130f');\n  R(x-10,y-196,152,36,'#18130f');c.font='30px '+BIG;c.textAlign='center';c.fillStyle='#fff';c.fillText(word,x+66,y-168);\n  for(var i=0;i<19;i++){R(x-10+i*8,y-160,8,6,i%2?'#fff':'#18130f');R(x-10+i*8,y-154,8,6,i%2?'#18130f':'#fff');}\n}\nfunction board(nose,spin,fender){\n  c.save();c.translate(0,-15);c.rotate(-nose);\n  RR(-40,-4,80,8,4,'#2b2c2e');R(-33,-4,66,2,'#74787a');\n  P('#1c1d1f',[-42,-5,-17,-6,-17,-9,-38,-9]);P('#1c1d1f',[42,-5,17,-6,17,-9,38,-9]);\n  RR(37,-2.5,5,5,2,'#fffbe0');RR(-42,-2.5,5,5,2,'#ff5140');\n  c.restore();\n  C(0,-15,15,'#1b1b1d');C(0,-15,8.2,'#a7adad');\n  c.save();c.translate(0,-15);c.rotate(spin);for(var i=0;i<3;i++){c.rotate(2.0944);R(-1.4,-8,2.8,8,'#4c5153');}c.restore();C(0,-15,2.6,'#2b2c2e');\n  c.save();c.translate(0,-15);c.rotate(-nose);c.strokeStyle=fender||'#3f8fb5';c.lineWidth=4;c.beginPath();c.arc(0,0,18,-2.55,-0.59);c.stroke();c.restore();\n}\nfunction shoe(x,y,a){c.save();c.translate(x,y);c.rotate(a);RR(-8,-6,17,7,3,'#f7f3e8');R(-8,-0.6,17,2,'#ee6f1d');c.restore();}\nfunction rider(l,nose,t,run,arms,K){\n  var hx=-2+l*8,hy=-60,sx=1+l*17,sy=-94,bob=run?Math.abs(Math.sin(t*13))*4:Math.sin(t*7)*0.6;\n  c.save();c.translate(0,-bob);\n  if(run){\n    var p=t*13,i,k,fx,fy;\n    for(i=0;i<2;i++){k=p+i*3.1416;fx=Math.sin(k)*21;fy=-3-Math.max(0,Math.cos(k))*17;\n      LN([hx,hy,hx+fx*0.5+8,-31,fx,fy-3],11,i?'#1d1916':'#2c2622');RR(hx+fx*0.5+3,-37,12,12,4,'#6a625a');shoe(fx+2,fy,Math.sin(k)*-0.4);}\n  }else{\n    var lift=Math.sin(nose)*23;\n    LN([hx-5,hy,-24+l*5,-42,-22,-26+lift],12,'#1d1916');LN([hx+5,hy,25+l*4,-42,22,-26-lift],12,'#2c2622');\n    RR(-31+l*5,-49,12,14,5,'#6a625a');RR(19+l*4,-49,12,14,5,'#6a625a');\n    shoe(-22,-22+lift,-nose);shoe(22,-22-lift,-nose);\n  }\n  // back arm, body, front arm\n  LN([sx-11,sy+5,sx-27,sy+17-arms*8,sx-37,sy+25-arms*22],9.5,K.d);C(sx-38,sy+26-arms*23,5,'#1d1d1f');\n  c.fillStyle=K.m;c.beginPath();c.moveTo(hx-12,hy+5);c.quadraticCurveTo(sx-20,sy+22,sx-14,sy);c.quadraticCurveTo(sx,sy-7,sx+14,sy);c.quadraticCurveTo(sx+17,sy+22,hx+13,hy+5);c.closePath();c.fill();\n  P(K.d,[hx-12,hy+5,sx-14,sy,sx-7,sy-2,hx-4,hy+5]);\n  LN([sx+11,sy+5,sx+25,sy+19-arms*8,sx+38,sy+22-arms*22],9.5,K.l);C(sx+39,sy+22-arms*23,5,'#1d1d1f');\n  // yellow chest band and collar\n  P(K.b,[sx-15.5,sy+9,sx+15.5,sy+9,sx+14.5,sy+17,sx-15,sy+17]);P('#1d1916',[sx-7,sy-3,sx+8,sy-3,sx+1,sy+4]);\n  c.font='13px '+BIG;c.textAlign='center';c.fillStyle='#1d1916';c.fillText(K.n,sx,sy+17.5);\n  // full face helmet with peak and goggles\n  var x=sx+3+l*3,y=sy-14;\n  E(x-1,y-2,14,14,K.m);P(K.m,[x-9,y+5,x+14,y+3,x+16,y+11,x+7,y+15,x-5,y+13]);P('#1d1916',[x+6,y+8,x+15,y+6,x+15,y+10,x+7,y+12]);\n  RR(x-1,y-6,17,10.5,4,'#f7f1e4');RR(x+2,y-4,14,6.5,3,'#26343c');P('#76b7cf',[x+5,y-3.5,x+10,y-3.5,x+7,y+2,x+3,y+2]);R(x-14,y-3.5,13,4,'#1d1916');\n  P(K.d,[x-3,y-12,x+13,y-15,x+23,y-11,x+13,y-8]);LN([x-9,y-10,x-1,y-14],2.6,K.b);\n  c.restore();\n}\nfunction thing(o,x,y,t){\n  var i;\n  if(o.kind==='rock'){\n    E(x-3,y+6,36,6,'rgba(40,20,8,.4)');\n    P('#7d7468',[x-28,y+6,x-24,y-11,x-8,y-22,x+12,y-20,x+27,y-7,x+30,y+6]);P('#a79d8e',[x-8,y-22,x+12,y-20,x+27,y-7,x+8,y-9,x-3,y-12]);P('#57504a',[x-28,y+6,x-24,y-11,x-12,y-5,x-7,y+6]);\n    P('#8d8375',[x+24,y+8,x+29,y-1,x+40,y+1,x+43,y+8]);\n  }else if(o.kind==='bale'){\n    E(x,y+7,34,6,'rgba(40,20,8,.4)');c.save();c.translate(x-26,y+6);c.rotate(-0.1);bale(0,0);c.restore();straw(x+24,y+7,1,3);straw(x-34,y+8,1,8);\n  }else if(o.kind==='board'){\n    E(x,y+6,42,5,'rgba(40,20,8,.4)');c.save();c.translate(x,y+3);c.rotate(0.13);board(-0.05,0.6,'#c22f2a');c.restore();\n  }\n}\n// Long features lie on the track, under the riders\nfunction feature(o,cam,gy,part){\n  var a=o.x,b=o.x+o.L,i,x,u,k,y,ly=-15+o.lane*33;\n  if(b-cam<-80){return;}if(a-cam>W+80){return;}\n  if(o.kind==='berm'){\n    if(part!=='back'){return;}\n    c.beginPath();c.moveTo(a-cam,gy(a)-26);\n    for(x=a;x<=b;x+=10){u=Math.min(1,Math.min(x-a,b-x)/110);c.lineTo(x-cam,gy(x)-28-44*u*(2-u));}\n    c.lineTo(b-cam,gy(b)-26);for(x=b;x>=a;x-=10){c.lineTo(x-cam,gy(x)-12);}c.closePath();\n    c.fillStyle='#8f5b2e';c.fill();c.lineWidth=5;c.strokeStyle='#d39b5c';c.stroke();\n    for(k=0;k<3;k++){c.strokeStyle=k%2?'#c48c51':'#74451f';c.lineWidth=2;c.beginPath();for(x=a+30;x<=b-30;x+=10){u=Math.min(1,Math.min(x-a,b-x)/110);y=gy(x)-22-(9+k*10)*u;if(x===a+30){c.moveTo(x-cam,y);}else{c.lineTo(x-cam,y);}}c.stroke();}\n    for(x=a+130;x<b-90;x+=120){y=gy(x)-76;R(x-cam+18,y,3,14,'#2a221c');RR(x-cam,y-22,40,24,3,'#18130f');P('#f3b33e',[x-cam+9,y-18,x-cam+18,y-18,x-cam+28,y-10,x-cam+18,y-2,x-cam+9,y-2,x-cam+19,y-10]);}\n  }else if(o.kind==='whoops'){\n    if(part!=='back'){return;}\nfor(x=a+16;x<b;x+=38){y=gy(x);LN([x-cam+5,y-21,x-cam-5,y+27],21,'#6f4322');LN([x-cam+1,y-23,x-cam-9,y+24],15,'#bd844a');LN([x-cam-2,y-24,x-cam-12,y+22],5,'#e6ba80');}\n  }else if(o.kind==='rut'){\n    if(part!=='back'){return;}\n    for(i=0;i<3;i++){c.lineCap='round';c.lineWidth=i===1?8:5;c.strokeStyle='#4a2a17';c.beginPath();for(x=a;x<=b;x+=12){y=gy(x)+ly-8+i*8+Math.sin(x*0.05+i*2)*2.4;if(x===a){c.moveTo(x-cam,y);}else{c.lineTo(x-cam,y);}}c.stroke();c.lineWidth=1.8;c.strokeStyle='#dfa968';c.translate(0,i===1?5:3.6);c.stroke();c.translate(0,i===1?-5:-3.6);}\n  }else if(o.kind==='box'){\n    if(part==='back'){\n      // the go-around is loose and slow\n      y=-15+(1-o.lane)*33;for(x=a-10;x<b;x+=11){k=hash(x);E(x-cam,gy(x)+y-9+k*20,8+k*6,4+k*3,k<0.5?'#d8a769':'#8a5a30');}\n      return;\n    }\n    if(part!==o.lane){return;}\n    var ya=gy(a)+ly+9,yb=gy(b)+ly+9,ym=gy(a+48)+ly+9;\n    P('#18130f',[a-cam,ya,a+48-cam,ym-34,b-cam,yb-34,b-cam,yb]);\n    P('#4a3f36',[a-cam,ya,a+48-cam,ym-34,b-cam,yb-34,b-cam-5,yb-52,a+50-cam,ym-52,a+5-cam,ya-18]);\n    for(x=a+60;x<b-6;x+=16){LN([x-cam,gy(x)+ly-25,x-cam-2,gy(x)+ly-42],1.2,'#2f2720');}\n    LN([a-cam,ya,a+48-cam,ym-34,b-cam,yb-34],3,'#f3b33e');\n    c.font='17px '+BIG;c.textAlign='left';c.fillStyle='#fff';c.save();c.translate(a+62-cam,gy(a+62)+ly+2);c.rotate(Math.atan((yb-ym)/(b-a-48)));c.fillText('BATTLE FOR THE BERM',-12,-2,114);c.restore();\n  }\n}\nvar clk=0;\nfunction draw(){\n  var t=clk,ride=G.mode!=='start',gx=G.x,rx=W*(W<560?0.24:0.27),cam=gx-rx,base=H-(H<380?92:112),camH=height(gx)*0.8;\n  var gy=function(x){return base-height(x)+camH;},i,x,y,g,pr=Math.max(0,Math.min(1,gx/END));\n  c.setTransform(S,0,0,S,0,0);\n  g=c.createLinearGradient(0,0,0,base);g.addColorStop(0,'#8fa9b0');g.addColorStop(0.45,'#d5cbb6');g.addColorStop(0.85,'#f0cf96');c.fillStyle=g;c.fillRect(0,0,W,H);\n  y=base-120-pr*45;c.globalAlpha=0.35;C(W*0.72,y,58,'#fff1cf');c.globalAlpha=1;C(W*0.72,y,30,'#fff6df');\n  each(300,0.05,cam+t*(calm?0:16),150,function(x,k){c.globalAlpha=0.7;E(x,100+k*36,80,15,'#fff');E(x+22,88+k*36,42,20,'#fff');E(x-26,92+k*36,32,14,'#fff');c.globalAlpha=1;});\n  var ridge=function(o,par,amp,fr,col){c.fillStyle=col;c.beginPath();c.moveTo(0,H);for(var x=0;x<=W+20;x+=16){var u=(x+cam*par)*fr;c.lineTo(x,o-Math.sin(u)*amp-Math.sin(u*2.7+1)*amp*0.42-Math.sin(u*7.3)*amp*0.09);}c.lineTo(W+20,H);c.fill();};\n  var f=base-74+camH*0.1;\n  ridge(f-26,0.05,20,0.0075,'#c3a47c');ridge(f,0.1,15,0.011,'#a98254');\n  each(120,0.1,cam,60,function(x,k){c.globalAlpha=0.6;E(x,f+6-k*8,17+k*15,8+k*4,'#6d6338');c.globalAlpha=1;});\n  f=base-50+camH*0.25;ridge(f,0.25,10,0.009,'#c4934f');\n  each(64,0.25,cam,40,function(x,k){E(x,f+17+k*14,30,2,k<0.5?'#a87839':'#dcb06a');});\n  each(230,0.25,cam,60,function(x,k){oak(x,f+7,k*0.5);});\n  var hy=base-31+camH*0.55;\n  R(0,hy-4,W,H,'#99682f');\n  each(190,0.55,cam,170,function(x,k,i,wx){\n    if(wx>END+700){return;}\n    if(k<0.3){tent(x,hy);fan(x+124,hy,hash(i*9),t);}else if(k<0.62){oak(x+46,hy,k);oak(x+128,hy,1-k);}else{banner(x,hy,hash(i*4));for(var j=0;j<4;j++){if(hash(i*13+j)<0.8){fan(x+22+j*34,hy-39,hash(i*17+j),t);}}banner(x,hy,hash(i*4));}\n  });\n  // dirt track\n  var edge=function(o,col){c.fillStyle=col;c.beginPath();c.moveTo(0,H+5);for(var x=0;x<=W+12;x+=12){c.lineTo(x,gy(cam+x)+o);}c.lineTo(W+12,H+5);c.fill();};\n  var seam=function(o,w,col,dash,sh){c.strokeStyle=col;c.lineWidth=w;c.lineCap='round';c.setLineDash(dash);c.lineDashOffset=cam+sh;c.beginPath();for(var x=-12;x<=W+12;x+=12){c.lineTo(x,gy(cam+x)+o);}c.stroke();c.setLineDash([]);};\n  edge(-41,'#7d5226');\n  each(330,1,cam,60,function(x,k,i,wx){var y=gy(cam+x)-33;if(Math.abs(wx-END)<230){return;}if(wx<260){return;}if(k<0.5){flag(x,y,t,k*2);}else{bale(x,y+2);bale(x+53,y+2);if(k>0.75){bale(x+27,y-23);}}});\n  edge(-34,'#5b361b');edge(-30,'#b27a43');\n  c.save();c.beginPath();c.moveTo(0,gy(cam)-30);for(x=0;x<=W+12;x+=12){c.lineTo(x,gy(cam+x)-30);}c.lineTo(W+12,H+5);c.lineTo(0,H+5);c.clip();\n  [[-22,10,'#bd864c',[150,46,60,70],0],[14,13,'#bd864c',[120,64,90,50],70]].forEach(function(o){seam(o[0],o[1],o[2],o[3],o[4]);});\n  // uneven patches, short tyre marks and pebbles\n  each(31,1,cam,60,function(x,k,i){var h=hash(i*2.3),y=gy(cam+x)-26+h*58;c.globalAlpha=0.5;E(x,y,15+k*24,2.5+k*3.5,['#9a6432','#cf9a5e','#a56d39'][i%3<0?0:i%3]);c.globalAlpha=1;});\n  each(43,1,cam,40,function(x,k,i){var y=gy(cam+x)-24+hash(i*4.1)*54,n;for(n=0;n<4;n++){LN([x+n*6,y,x+n*6+3,y+3],1.5,'#8a5830');}});\n  each(19,1,cam,20,function(x,k,i){var y=gy(cam+x)-27+hash(i*5.7)*60;E(x,y,1.5+k*2,1+k*1.2,i%2?'#6f4322':'#e0b177');});\n  // loose dirt between the two lines\n  each(15,1,cam,20,function(x,k,i){var y=gy(cam+x)+2;E(x,y+k*3,3+k*5,1.6+k*1.8,i%2?'#6f4322':'#8d5b31');if(k>0.6){E(x-1,y-0.6+k*3,2+k*2,1,'#d8a466');}});\n  edge(36,'#3a2314');\n  each(11,1,cam,20,function(x,k,i){var y=gy(cam+x)+37;E(x,y+k*3,5+k*5,3+k*3.4,i%3?'#4b2d19':'#5f3a20');if(k>0.55){E(x+1,y-2+k*3,2.6,1.2,'#94623a');}});\n  each(27,1,cam,20,function(x,k,i){E(x,gy(cam+x)+56+k*42,6+k*9,2.5+k*3.5,i%2?'#4b2d19':'#2b190e');});\n  x=-(cam%256);c.translate(x,0);c.fillStyle=c.createPattern(grain,'repeat');c.fillRect(0,0,W+260,H+5);c.restore();\n  each(9,1,cam,20,function(x,k,i){var y=gy(cam+x)-33;E(x,y+k*2,3+k*4,2+k*2,i%2?'#6b4122':'#4d2d17');});\n  zones.forEach(function(o){feature(o,cam,gy,'back');});\n  each(120,1,cam,30,function(x,k,i){straw(x,gy(cam+x)-34,1,i);});\n  [[60,'START'],[END,'FINISH']].forEach(function(o){var x=o[0]-cam;if(x>-170){if(x<W+40){for(var i=0;i<8;i++){R(x+(i%2)*8,gy(o[0])-30+i*8,8,8,'#fff');R(x+((i+1)%2)*8,gy(o[0])-30+i*8,8,8,'#171714');}gantry(x-60,gy(o[0])-32,o[1]);}}});\n  var laneY=function(l){return -15+l*33;};\n  var put=function(l){zones.forEach(function(o){feature(o,cam,gy,l);});items.forEach(function(o){if(!o.L){var x=o.x-cam;if(o.lane===l){if(x>-60){if(x<W+60){thing(o,x,gy(o.x)+laneY(l),t);}}}}});};\n  var one=function(r,i){\n    var x=r.x-cam;if(x<-80){return;}if(x>W+80){return;}\n    var mine=r===G,p=r.pos,K=r.kit||ME,z=zoneAt(r.x),y=gy(r.x)+laneY(p)+(mine?0:(i-1)*3),a=-Math.atan(slope(r.x)),sc=0.93+p*0.09,off,k,up=Math.max(0,r.z||0),bank=0;\n    if(z){if(z.kind==='whoops'){up+=Math.abs(Math.sin((r.x-z.x-16)/38*3.1416+1.5708))*9;}if(z.kind==='berm'){if(r.lane===0){bank=edgeOf(z,r.x);up+=16*bank;}}}\n    c.save();c.translate(x,y);c.scale(sc,sc);\n    if(r.crash>0){\n      k=1.5-r.crash;off=Math.min(74,k*110);\n      c.save();c.rotate(a);E(-off*0.5,3,40,5,'rgba(30,15,8,.35)');c.translate(-off*0.5,0);board(r.why==='nose'?-0.42:0.1*Math.sin(k*20)*Math.max(0,1-k),0,K.f);c.restore();\n      c.save();c.translate(off*0.45,0);E(0,3,22,4,'rgba(30,15,8,.35)');rider(0.5+0.4*Math.max(0,1-k),0,t,1,0.9,K);c.restore();\n    }else{\n      var n=r.nose||0,push=mine?(G.mode==='ride'?G.load>SET.push:false):false,shake=push?(calm?0:Math.sin(t*70)*1.1):0;\n      if(mine){if(G.safe>0){if(!calm){if(Math.floor(t*9)%2){c.globalAlpha=0.55;}}}}\n      c.rotate(a);E(0,3,42-up*0.2,5,'rgba(30,15,8,.35)');c.translate(0,-up);c.rotate((r.lane-p)*0.12+(up>20?-0.08:0));\n      board(n,r.x/15,K.f);c.translate(shake,0);rider(r.lean*0.8+bank*0.3+Math.max(0,-n),n,t+(i||0),0,Math.min(1,Math.abs(r.lane-p)*1.2+(push?0.7:0)+(r.z>4?0.8:0)+0.12),K);\n    }\n    c.restore();c.globalAlpha=1;\n  };\n  var haze=function(){dust.forEach(function(o){c.globalAlpha=Math.max(0,o.a);c.drawImage(puff,o.x-cam-o.r,gy(o.x)+o.y-o.r*0.9,o.r*2,o.r*1.7);});c.globalAlpha=1;};\n  var all=ride?rivals.concat([G]):[G];\n  put(0);haze();all.forEach(function(r,i){if(r.pos<0.5){one(r,i);}});put(1);all.forEach(function(r,i){if(r.pos>=0.5){one(r,i);}});\n  each(74,1.15,cam,30,function(x,k,i){straw(x,H+4-k*12,1.5,i);});\n  g=c.createLinearGradient(0,0,W,0);g.addColorStop(0,'rgba(60,28,8,.2)');g.addColorStop(0.55,'rgba(255,196,110,.05)');g.addColorStop(1,'rgba(255,214,140,.16)');c.fillStyle=g;c.fillRect(0,0,W,H);\n  if(ride){hud(rx,gy(gx)+laneY(G.pos),t);}\n}\nfunction hud(rx,ry,t){\n  var i,k,x,bw=Math.min(210,W*0.42),ld=Math.min(1.08,G.load)/1.08,p=G.mode==='ride'?(G.crash>0?false:G.load>SET.push):false,z=zoneAt(G.x+60),note='How hard the board works';\n  c.fillStyle='#14100d';c.fillRect(0,0,W,58);\n  c.font='43px '+BIG;c.textAlign='left';c.fillStyle='#fff';i=String(Math.round(G.v*SET.show*0.6214));c.fillText(i,12,42);i=c.measureText(i).width;\n  T('mph',18+i,26,13,700,'#f3b33e');T(Math.round(G.v*SET.show)+' km/h',18+i,42,13,500,'#e9e5d8');\n  x=122;RR(x,14,bw,14,7,'#4b4a45');\n  c.save();c.beginPath();c.rect(x,14,Math.max(0,bw*ld),14);c.clip();RR(x,14,bw,14,7,p?'#ff4d2e':'#f3b33e');c.restore();\n  R(x+bw*SET.push/1.08,10,2.5,22,'#fff');\n  if(slope(G.x)>0.09){note='Uphill, less power left';}\n  if(z){note={box:G.lane===z.lane?'Ramp, land it easy':'Go-around, loose and slow',berm:G.lane===0?'High on the berm, push!':'Flat corner, ease off',whoops:'Whoops, ease off',rut:G.lane===z.lane?'Ruts, get out':'Smooth line'}[z.kind];}\n  T(p?'Pushback, ease off':note,x,46,13,600,p?'#ff9c89':'#e9e5d8');\n  c.font='30px '+BIG;c.textAlign='right';c.fillStyle='#fff';c.fillText(clock(G.t),W-12,32);T(ROUND[round],W-12,48,13,600,'#e9e5d8','right');\n  // the whole field on the progress bar\n  R(0,58,W,12,'#2a221c');for(i=0;i<7;i++){R(W-10,58+i*2,i%2?4:8,2,'#fff');}\n  rivals.concat([G]).forEach(function(r){var u=8+(W-26)*Math.max(0,Math.min(1,r.x/END));C(u,64,r===G?6:4.5,'#14100d');C(u,64,r===G?5:3.5,(r.kit||ME).m);});\n  if(G.mode!=='grid'){c.font='36px '+BIG;i=c.measureText(PLACE[G.place]).width;RR(8,78,i+20,40,7,G.place<3?'#f3b33e':'rgba(20,16,13,.88)');c.textAlign='left';c.fillStyle=G.place<3?'#14100d':'#fff';c.fillText(PLACE[G.place],18,110);}\n  if(G.mode==='grid'){k=Math.ceil(G.wait/0.9);c.font='92px '+BIG;c.textAlign='center';c.lineWidth=10;c.lineJoin='round';c.strokeStyle='#14100d';c.strokeText(String(k),W*0.72,150);c.fillStyle='#f3b33e';c.fillText(String(k),W*0.72,150);}\n  if(p){k=ry-150-G.z;RR(rx-48,k-21,108,30,8,'#d93a26');P('#d93a26',[rx-6,k+8,rx+12,k+8,rx+3,k+17]);T('Ease off!',rx+6,k,18,800,'#fff','center');}\n  else{G.pop.forEach(function(o){c.globalAlpha=Math.min(1,o.a*2);k=ry-148-G.z-(1.2-o.a)*22;c.font='800 20px '+FONT;i=c.measureText(o.s).width;x=Math.max(8,rx-i/2);RR(x-9,k-22,i+18,31,8,'#fffdf6');T(o.s,x,k,20,800,o.col);c.globalAlpha=1;});}\n  if(round===0){if(G.falls===0){\n    k=G.mode==='grid'?'Hold Lean to get going':(G.mode==='ride'?(G.x>550?(G.x<1000?'Tap Carve to change line':''):''):'');\n    if(k){c.font='700 19px '+FONT;i=c.measureText(k).width+26;RR(W/2-i/2,G.mode==='grid'?178:126,i,36,9,'#171714');T(k,W/2,G.mode==='grid'?202:150,19,700,'#fff','center');}\n  }}\n}\nvar last=0,acc=0,seen=true;\nfunction frame(ms){\n  requestAnimationFrame(frame);\n  if(!seen){return;}\n  var d=last?Math.min(0.1,(ms-last)/1000):0,run=G.mode==='ride'||G.mode==='grid'||G.mode==='home';\n  last=ms;\n  if(run){acc+=d;while(acc>=1/120){if(G.mode==='ride'||G.mode==='grid'||G.mode==='home'){clk+=1/120;step(1/120);}acc-=1/120;}}\n  else if(G.mode!=='pause'){if(!calm){clk+=d*0.6;}}\n  if(loud){if(G.mode==='ride'){osc.frequency.setTargetAtTime(70+G.v*9+(G.load>SET.push?40:0),A.currentTime,0.04);hum(0.02+G.v*0.0012);}else{hum(0);}}\n  draw();\n}\nif(window.IntersectionObserver){var io=new IntersectionObserver(function(e){seen=e[e.length-1].isIntersecting;last=0;if(!seen){pause();}});io.observe(cv);}\nif(window.ResizeObserver){var ro=new ResizeObserver(size);ro.observe(cv.parentNode.parentNode);}\nwindow.addEventListener('resize',size);\nsize();requestAnimationFrame(frame);\n})();\n</script>\n\n\n\n<h2 class=\"wp-block-heading\">How to play</h2>\n\n\n\n<ul class=\"wp-block-list\">\n<li><strong>Lean:</strong> hold to speed up. On a computer, hold the right arrow.</li>\n\n\n\n<li><strong>Carve:</strong> tap to change line. On a computer, press space.</li>\n\n\n\n<li><strong>Ease off</strong> when the nose comes up. If you keep leaning you will nosedive.</li>\n\n\n\n<li><strong>Take the ramps</strong> and ride high on the berms.</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\">The track is new every day and the same for everyone, so you can compare your time with a friend.</p>\n\n\n\n<h2 class=\"wp-block-heading\">Is it like the real thing?</h2>\n\n\n\n<p class=\"wp-block-paragraph\">Not really, the numbers are simplified for the game. But one thing is the same, when the board pushes back you should slow down. Here is how a <a href=\"https://fallman.tech/onewheel-nosedive/\">Onewheel nosedive</a> works, and <a href=\"https://fallman.tech/safety-gear-for-commuting-with-a-last-mile-device/\">the safety gear I use</a>.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><em>Battle for the Berm is a fan-made game. It has nothing to do with Future Motion or any real race.</em></p>",
+      "url": "https://fallman.tech/onewheel-game/",
+      "publishedAt": "2026-12-26T20:39:06.000Z",
+      "author": "Oskar Fällman",
+      "videoId": "",
+      "image": "",
+      "sourceId": "fallmantech-1ir0tvi",
+      "source": "FallmanTech",
+      "sourceDomain": "fallman.tech",
+      "sourceKind": "feed",
+      "deck": "onewheel",
+      "feedUrl": "https://fallman.tech/feed/",
+      "duplicateSourceIds": [
+        "fallmantech-1ir0tvi",
+        "fallman-tech-onewheel-search-feed-1dn64sj",
+        "fallmantech-1dn64sj"
+      ],
+      "mergedItemCount": 3
+    },
     {
       "id": "1myblo5-48s3eu",
       "title": "Onewheel tricks on frozen obstacles ❄️",
@@ -21488,7 +21511,7 @@
       "feedUrl": "https://thesidewaysmovement.com/feed/",
       "duplicateSourceIds": [
         "the-sideways-movement-4mideq",
-        "10-the-sideways-movement-https-thesidewaysmovement-com-onewheel-blog-sites-4mideq",
+        "10-the-sideways-movement-https-thesidewaysmovement-com-onewheel-blog-sites-1031nqx",
         "the-sideways-movement-1031nqx"
       ],
       "mergedItemCount": 3
@@ -23217,7 +23240,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2025/02/Onewheels-In-Snow.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-tips-archives-the-sideways-movement-stokpg",
-      "source": "Onewheel Tips Archives - The Sideways Movement",
+      "source": "Onewheel Tips Archives - The Sideways Movement (Category)",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -23225,9 +23248,7 @@
       "duplicateSourceIds": [
         "onewheel-tips-archives-the-sideways-movement-stokpg",
         "onewheel-tips-archives-the-sideways-movement-1e8oa5v",
-        "the-sideways-movement-4mideq",
-        "10-the-sideways-movement-https-thesidewaysmovement-com-onewheel-blog-sites-4mideq",
-        "the-sideways-movement-1031nqx"
+        "the-sideways-movement-4mideq"
       ],
       "mergedItemCount": 3
     },
@@ -24005,7 +24026,7 @@
       "feedUrl": "https://thesidewaysmovement.com/feed/",
       "duplicateSourceIds": [
         "the-sideways-movement-4mideq",
-        "10-the-sideways-movement-https-thesidewaysmovement-com-onewheel-blog-sites-4mideq",
+        "10-the-sideways-movement-https-thesidewaysmovement-com-onewheel-blog-sites-1031nqx",
         "the-sideways-movement-1031nqx"
       ],
       "mergedItemCount": 3
@@ -25628,7 +25649,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2024/09/Onewheel-Maintenance.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-tips-archives-the-sideways-movement-stokpg",
-      "source": "Onewheel Tips Archives - The Sideways Movement",
+      "source": "Onewheel Tips Archives - The Sideways Movement (Category)",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -34736,7 +34757,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2022/12/3-ton-Arbor-Press-Onewheel-Bearing-Press-.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "source": "Onewheel DIY Mods Archives - The Sideways Movement",
+      "source": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -36895,7 +36916,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2022/02/Onewheel-Trial-Etiquette.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-tips-archives-the-sideways-movement-stokpg",
-      "source": "Onewheel Tips Archives - The Sideways Movement",
+      "source": "Onewheel Tips Archives - The Sideways Movement (Category)",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -37770,7 +37791,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2021/10/Onewheel-Balance-Board-1.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "source": "Onewheel DIY Mods Archives - The Sideways Movement",
+      "source": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -38464,7 +38485,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2022/02/How-Much-Does-A-Onewheel-Weigh.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-tips-archives-the-sideways-movement-stokpg",
-      "source": "Onewheel Tips Archives - The Sideways Movement",
+      "source": "Onewheel Tips Archives - The Sideways Movement (Category)",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -38785,7 +38806,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2021/02/ChiBatterySystems-Chargers-and-Battery-Upgrade-For-Onewheel.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "source": "Onewheel DIY Mods Archives - The Sideways Movement",
+      "source": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -39080,7 +39101,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2021/01/Waterproofing-Onewheel-Shoes.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "source": "Onewheel DIY Mods Archives - The Sideways Movement",
+      "source": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -39444,7 +39465,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/10/Installing-FlightFins-FlightFrame.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "source": "Onewheel DIY Mods Archives - The Sideways Movement",
+      "source": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -39529,7 +39550,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/09/Building-A-Onewheel-Fun-Box.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "source": "Onewheel DIY Mods Archives - The Sideways Movement",
+      "source": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -39656,7 +39677,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/08/Fluxskinz-Design-Your-Own-Onewheel-Sole-Tape-Grip-Art.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "source": "Onewheel DIY Mods Archives - The Sideways Movement",
+      "source": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -39798,7 +39819,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/07/Onewheel-Rail-Badge-%E2%80%93-Logo-%E2%80%93-Emblem.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "source": "Onewheel DIY Mods Archives - The Sideways Movement",
+      "source": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -40054,7 +40075,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/05/Onewheel-Lights-Not-Working-%E2%80%93-Flickering.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "source": "Onewheel DIY Mods Archives - The Sideways Movement",
+      "source": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -40062,8 +40083,7 @@
       "duplicateSourceIds": [
         "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
         "onewheel-diy-mods-archives-the-sideways-movement-15w4pkd",
-        "onewheel-tips-archives-the-sideways-movement-stokpg",
-        "onewheel-tips-archives-the-sideways-movement-1e8oa5v"
+        "onewheel-tips-archives-the-sideways-movement-stokpg"
       ],
       "mergedItemCount": 3
     },
@@ -40078,7 +40098,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2020/04/Wood-Stain-Painting-Your-Onewheel-Footpad.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-diy-mods-archives-the-sideways-movement-1uoa0o6",
-      "source": "Onewheel DIY Mods Archives - The Sideways Movement",
+      "source": "Onewheel DIY Mods Archives - The Sideways Movement (Category)",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -40190,7 +40210,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2019/11/Onewheel-Blogs.jpg?resize=2000%2C1600&ssl=1",
       "sourceId": "onewheel-tips-archives-the-sideways-movement-stokpg",
-      "source": "Onewheel Tips Archives - The Sideways Movement",
+      "source": "Onewheel Tips Archives - The Sideways Movement (Category)",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -40277,7 +40297,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2019/08/Unboxing-And-First-Look-At-The-New-Onewheel-Pint-.jpg?resize=945%2C756&ssl=1",
       "sourceId": "onewheel-tips-archives-the-sideways-movement-stokpg",
-      "source": "Onewheel Tips Archives - The Sideways Movement",
+      "source": "Onewheel Tips Archives - The Sideways Movement (Category)",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -40389,7 +40409,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2019/06/Early-Hands-On-Reviews-Of-The.jpg?resize=945%2C756&ssl=1",
       "sourceId": "onewheel-tips-archives-the-sideways-movement-stokpg",
-      "source": "Onewheel Tips Archives - The Sideways Movement",
+      "source": "Onewheel Tips Archives - The Sideways Movement (Category)",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -40411,7 +40431,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2019/05/Different-Terrain-You-Can-Ride-On-A-Onewheel.jpg?resize=945%2C756&ssl=1",
       "sourceId": "onewheel-tips-archives-the-sideways-movement-stokpg",
-      "source": "Onewheel Tips Archives - The Sideways Movement",
+      "source": "Onewheel Tips Archives - The Sideways Movement (Category)",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -40479,7 +40499,7 @@
       "videoId": "",
       "image": "https://i0.wp.com/thesidewaysmovement.com/wp-content/uploads/2019/05/Why-You-Need-A-Onewheel-Pint.jpg?resize=945%2C756&ssl=1",
       "sourceId": "onewheel-tips-archives-the-sideways-movement-stokpg",
-      "source": "Onewheel Tips Archives - The Sideways Movement",
+      "source": "Onewheel Tips Archives - The Sideways Movement (Category)",
       "sourceDomain": "thesidewaysmovement.com",
       "sourceKind": "feed",
       "deck": "onewheel",
@@ -42081,14 +42101,14 @@
       "title": "Latest",
       "url": "/feeds/all.xml",
       "sourceCount": 133,
-      "articleCount": 1754
+      "articleCount": 1755
     },
     {
       "id": "onewheel",
       "title": "ONEWHEEL FEED",
       "url": "/feeds/onewheel.xml",
       "sourceCount": 15,
-      "articleCount": 127
+      "articleCount": 128
     },
     {
       "id": "news",
