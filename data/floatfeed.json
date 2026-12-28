@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T12:31:21.615Z",
+  "generatedAt": "2026-12-28T18:28:26.022Z",
   "siteUrl": "https://gigorbust.github.io/FloatFeed-Pages/",
   "stats": {
-    "currentArticles": 301,
-    "archiveArticles": 1457
+    "currentArticles": 302,
+    "archiveArticles": 1458
   },
   "decks": [
     {
@@ -14,7 +14,7 @@
       "description": "Current Onewheel-community stories across every publishing topic.",
       "sourceCount": 133,
       "feedSourceCount": 131,
-      "articleCount": 1758,
+      "articleCount": 1760,
       "rssUrl": "/feeds/all.xml"
     },
     {
@@ -36,7 +36,7 @@
       "description": "Onewheel news, community discoveries, and publisher stories.",
       "sourceCount": 13,
       "feedSourceCount": 13,
-      "articleCount": 341,
+      "articleCount": 342,
       "rssUrl": "/feeds/news.xml"
     },
     {
@@ -47,7 +47,7 @@
       "description": "YouTube, media feeds, podcasts, and riding videos.",
       "sourceCount": 65,
       "feedSourceCount": 65,
-      "articleCount": 727,
+      "articleCount": 728,
       "rssUrl": "/feeds/video.xml"
     },
     {
@@ -297,7 +297,7 @@
       "articleCount": 59,
       "sourceStatus": {
         "publisher": "unverified",
-        "endpoint": "not_found",
+        "endpoint": "rate_limited",
         "ingestion": "failed",
         "cache": "fallback",
         "content": "nonempty",
@@ -319,7 +319,7 @@
       "articleCount": 49,
       "sourceStatus": {
         "publisher": "unverified",
-        "endpoint": "rate_limited",
+        "endpoint": "not_found",
         "ingestion": "failed",
         "cache": "fallback",
         "content": "nonempty",
@@ -910,7 +910,7 @@
       "kind": "feed",
       "sourcePlatform": "Publisher",
       "hasFeed": true,
-      "articleCount": 241,
+      "articleCount": 242,
       "sourceStatus": {
         "publisher": "unverified",
         "endpoint": "valid_feed",
@@ -2494,7 +2494,7 @@
       "kind": "video",
       "sourcePlatform": "YouTube",
       "hasFeed": true,
-      "articleCount": 89,
+      "articleCount": 90,
       "sourceStatus": {
         "publisher": "unverified",
         "endpoint": "valid_feed",
@@ -3014,6 +3014,50 @@
   ],
   "articles": [
     {
+      "id": "3q3k7i-1mfabo8",
+      "title": "How To Drop Down Curbs On A Onewheel #Onewheel #OnewheelTutorial",
+      "description": "",
+      "contentHtml": "",
+      "url": "https://www.youtube.com/shorts/R7ZU4RDs3wo",
+      "publishedAt": "2026-12-28T18:05:32.000Z",
+      "author": "Onewheel",
+      "videoId": "R7ZU4RDs3wo",
+      "image": "https://i3.ytimg.com/vi/R7ZU4RDs3wo/hqdefault.jpg",
+      "sourceId": "onewheel-youtube-feed-fm-6kqsk4",
+      "source": "Onewheel",
+      "sourceDomain": "youtube.com",
+      "sourceKind": "video",
+      "deck": "video",
+      "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCCZMFqngWIbTcX_zPWPIJkg",
+      "duplicateSourceIds": [
+        "onewheel-youtube-feed-fm-6kqsk4"
+      ],
+      "mergedItemCount": 1
+    },
+    {
+      "id": "1akrso9-1joxsrd",
+      "title": "Onewheel Pint X Lawsuit Claims Defective Electric Skateboard Ejected Rider, Causing Permanent Injuries - AboutLawsuits.com",
+      "description": "Onewheel Pint X Lawsuit Claims Defective Electric Skateboard Ejected Rider, Causing Permanent Injuries AboutLawsuits.com",
+      "contentHtml": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOWEpnSlhDMktRMDNYQVgtMmRMREVmYncxQjRyZk9sM1dfTWk2THFvTDRrRzdqZnFMand3VGNqTkVacDNGWjVzNE1mOXVpN3RkMU96ZWRtcTRZeFhzb2VxdUREODVBVy10R29KMkk4dFROOVBDYmYtQk5qYWp4R3FyYlRRdmNNNHl3Vl9RcnpwZE02NDh1NGNqdEpTTTN0UGNHV1FfVmNn?oc=5\" target=\"_blank\">Onewheel Pint X Lawsuit Claims Defective Electric Skateboard Ejected Rider, Causing Permanent Injuries</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AboutLawsuits.com</font>",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWEpnSlhDMktRMDNYQVgtMmRMREVmYncxQjRyZk9sM1dfTWk2THFvTDRrRzdqZnFMand3VGNqTkVacDNGWjVzNE1mOXVpN3RkMU96ZWRtcTRZeFhzb2VxdUREODVBVy10R29KMkk4dFROOVBDYmYtQk5qYWp4R3FyYlRRdmNNNHl3Vl9RcnpwZE02NDh1NGNqdEpTTTN0UGNHV1FfVmNn?oc=5",
+      "publishedAt": "2026-12-28T13:00:00.000Z",
+      "author": "",
+      "videoId": "",
+      "image": "",
+      "sourceId": "onewheel-google-news-xwe1wh",
+      "source": "\"onewheel\" - Google News",
+      "sourceDomain": "news.google.com",
+      "sourceKind": "feed",
+      "deck": "news",
+      "feedUrl": "https://news.google.com/rss/search?q=%22onewheel%22&hl=en-US&gl=US&ceid=US:en",
+      "duplicateSourceIds": [
+        "onewheel-google-news-xwe1wh",
+        "onewheel-google-news-1xmgk0a",
+        "onewheel-google-news-p1u7u8"
+      ],
+      "mergedItemCount": 3
+    },
+    {
       "id": "iwoo3y-pr77lg",
       "title": "These Trucks Look Bigger Until You See How I’m Filming… 👀",
       "description": "#RCTrucks #CinematicRollers #Insta360 Three electric RC semi trucks hauling Christmas toys, captured from a unique ground-level perspective. The main footage makes you feel like you're rolling alongside a full-size truck convoy, while the Insta360 in the top-right corner reveals how I'm actually capturing the shot on my Onewheel in a Grinch costume. Small-scale trucks, full-scale cinematography! Take action and stay motivated. #RCCommunity #ToyDrive https://www.instagram.com/magic_sk8board_media/ https://www.tiktok.com/@magic_sk8board_media",
@@ -3032,7 +3076,7 @@
       "duplicateSourceIds": [
         "magic-skateboard-media-1ivrf8g"
       ],
-      "mergedItemCount": 1
+      "mergedItemCount": 2
     },
     {
       "id": "g9xgoh-9o596",
@@ -42171,7 +42215,7 @@
       "title": "Latest",
       "url": "/feeds/all.xml",
       "sourceCount": 133,
-      "articleCount": 1758
+      "articleCount": 1760
     },
     {
       "id": "onewheel",
@@ -42185,14 +42229,14 @@
       "title": "Onewheel news + blogs",
       "url": "/feeds/news.xml",
       "sourceCount": 13,
-      "articleCount": 341
+      "articleCount": 342
     },
     {
       "id": "video",
       "title": "Video + podcasts",
       "url": "/feeds/video.xml",
       "sourceCount": 65,
-      "articleCount": 727
+      "articleCount": 728
     },
     {
       "id": "gear",
